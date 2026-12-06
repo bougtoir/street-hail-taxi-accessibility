@@ -1,0 +1,162 @@
+{
+ "smith2006": [
+  "10.1287/mnsc.1050.0451",
+  "optimizer's curse: selected alternative's estimated value is biased upward"
+ ],
+ "thaler1988": [
+  "10.1257/jep.2.1.191",
+  "winner's curse"
+ ],
+ "capen1971": [
+  "10.2118/2993-pa",
+  "winner's curse in competitive bidding"
+ ],
+ "ioannidis2008": [
+  "10.1097/ede.0b013e31818131e7",
+  "discovered effects inflated by selection"
+ ],
+ "varma2006": [
+  "10.1186/1471-2105-7-91",
+  "selection bias when the same data select and evaluate"
+ ],
+ "kriegeskorte2009": [
+  "10.1038/nn.2303",
+  "circular analysis / double dipping"
+ ],
+ "efron2011": [
+  "10.1198/jasa.2011.tm11181",
+  "selection bias of the largest of many estimates"
+ ],
+ "andrews2024": [
+  "10.1093/qje/qjad043",
+  "inference on winners"
+ ],
+ "barnett2005": [
+  "10.1093/ije/dyh299",
+  "regression to the mean"
+ ],
+ "david2003": [
+  "10.1002/0471722162",
+  "order statistics"
+ ],
+ "roberts2017": [
+  "10.1111/ecog.02881",
+  "structured cross-validation for spatial data"
+ ],
+ "ploton2020": [
+  "10.1038/s41467-020-18321-y",
+  "spatial validation reveals poor predictive performance"
+ ],
+ "meyer2021": [
+  "10.1111/2041-210x.13650",
+  "area of applicability of spatial prediction models"
+ ],
+ "wenger2012": [
+  "10.1111/j.2041-210x.2011.00170.x",
+  "model transferability"
+ ],
+ "steyerberg2016": [
+  "10.1016/j.jclinepi.2015.04.005",
+  "internal vs external validation"
+ ],
+ "altman2000": [
+  "10.1002/(sici)1097-0258(20000229)19:4<453::aid-sim350>3.0.co;2-5",
+  "what validating a model means"
+ ],
+ "kwan2012": [
+  "10.1080/00045608.2012.687349",
+  "uncertain geographic context problem"
+ ],
+ "church1974": [
+  "10.1007/bf01942293",
+  "maximal covering location problem"
+ ],
+ "hakimi1964": [
+  "10.1287/opre.12.3.450",
+  "optimal locations on networks"
+ ],
+ "murray2010": [
+  "10.1007/s10109-009-0105-9",
+  "location modeling and GIS"
+ ],
+ "powell2011": [
+  "10.1007/978-3-642-22922-0_15",
+  "taxi profitability maps for cruising"
+ ],
+ "li2011": [
+  "10.1109/percomw.2011.5766967",
+  "hunting or waiting taxi strategies"
+ ],
+ "ge2010": [
+  "10.1145/1835804.1835893",
+  "energy-efficient taxi recommender"
+ ],
+ "buchholz2022": [
+  "10.1093/restud/rdab050",
+  "spatial equilibrium and search frictions in taxi markets"
+ ],
+ "frechette2019": [
+  "10.1257/aer.20161720",
+  "frictions in taxi markets"
+ ],
+ "ferreira2013": [
+  "10.1109/tvcg.2013.226",
+  "NYC taxi trip data exploration"
+ ],
+ "liu2012": [
+  "10.1007/s10109-012-0166-z",
+  "intra-urban trip patterns from taxi data"
+ ],
+ "boeing2017": [
+  "10.1016/j.compenvurbsys.2017.05.004",
+  "OSMnx"
+ ],
+ "haklay2010": [
+  "10.1068/b35097",
+  "OSM data quality"
+ ],
+ "barrington2017": [
+  "10.1371/journal.pone.0180698",
+  "OSM road completeness"
+ ],
+ "daniels2013": [
+  "10.5198/jtlu.v6i2.308",
+  "walking distance to public transport"
+ ],
+ "yang2012walk": [
+  "10.1016/j.amepre.2012.03.015",
+  "walking distance by trip purpose"
+ ],
+ "wagner2015": [
+  "10.1111/2041-210x.12407",
+  "spatially constrained null models"
+ ],
+ "nosek2018": [
+  "10.1073/pnas.1708274114",
+  "preregistration"
+ ],
+ "munafo2018": [
+  "10.1038/d41586-018-01023-3",
+  "triangulation, many lines of evidence"
+ ],
+ "lawlor2016": [
+  "10.1093/ije/dyw314",
+  "triangulation in aetiological epidemiology"
+ ],
+ "efron1993": [
+  "10.1201/9780429246593",
+  "bootstrap"
+ ],
+ "cameron2011": [
+  "10.1198/jbes.2010.07136",
+  "multiway clustering"
+ ],
+ "strathern1997": [
+  "10.1002/(sici)1234-981x(199707)5:3<305::aid-euro184>3.0.co;2-4",
+  "Goodhart's law in audit"
+ ],
+ "yates2018": [
+  "10.1016/j.tree.2018.08.001",
+  "transferability of spatial/ecological models to new settings"
+ ]
+}

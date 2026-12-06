@@ -1,0 +1,27 @@
+{
+ "month": "2016-04",
+ "windows_expected": 150,
+ "windows_missing": [],
+ "complete": true,
+ "rows_raw": 3012223,
+ "R1_malformed_timestamp": 0,
+ "R2_outside_window": 0,
+ "R3_missing_or_zero_coord": 42739,
+ "R4_outside_nyc_bbox": 453,
+ "R5_exact_duplicate": 0,
+ "R6_bad_duration": 8420,
+ "R7_bad_distance": 10650,
+ "R8_negative_fare": 767,
+ "R9_bad_ratecode": 38,
+ "rows_clean_nyc": 2949156,
+ "R10_outside_study_area": 300342,
+ "rows_in_study_area": 2648814,
+ "R11_beyond_50m_of_drive_edge": 5844,
+ "rows_snapped_50m": 2642970,
+ "rows_snapped_25m": 2497829,
+ "snap_distance_quantiles_m": {
+  "0.5": 6.0332239741182985,
+  "0.9": 19.581824084923724,
+  "0.99": 36.42965130010037
+ }
+}

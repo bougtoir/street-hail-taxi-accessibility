@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block body %}
+<h1>監査完了（Audit complete）</h1>
+<p>{{ n_total }}件すべてに判定が保存されました。監査がロックされるまでは、下の一覧から症例を開いて修正できます。変更はすべて履歴に残ります。</p>
+<p>書き出し：<a href="{{ url_for('export_csv') }}">CSV</a> | <a href="{{ url_for('export_json') }}">JSON</a></p>
+<p>以前の分類との比較は、このアプリでは表示しません。比較は完了後に、研究チームが別のスクリプトで実行します。</p>
+<p>症例を見直す：{% for i in range(1, n_total + 1) %}<a href="{{ url_for('case', d=i) }}">{{ '%03d' % i }}</a> {% endfor %}</p>
+{% endblock %}

@@ -1,0 +1,531 @@
+{
+  "id" : "c5iv-bn4s",
+  "name" : "Pickups and Drop-offs by Taxi Zone and Industry",
+  "assetType" : "dataset",
+  "attribution" : "Taxi and Limousine Commission (TLC)",
+  "averageRating" : 0,
+  "category" : "Transportation",
+  "createdAt" : 1749654552,
+  "description" : "These records are generated from trip record submissions made by FHV - High Volume companies and green and yellow taxi Technology Service Providers. This dataset aggregates the trip records to monthly pickup and drop-off counts for different TLC-regulated industries (FHV - High Volume, Green Cab, Yellow Taxi) by taxi zone. It is designed to make this information accessible to a wider audience, including those without the technical expertise to work with raw trip record data.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 2236,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 41374414,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1749654953,
+  "publicationGroup" : 19921311,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1795583633,
+  "rowsUpdatedBy" : "9mxx-2km6",
+  "tableId" : 19921311,
+  "totalTimesRated" : 0,
+  "viewCount" : 5145,
+  "viewLastModified" : 1795583628,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1751471671,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 6948005,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1751471655,
+    "targetAudience" : "public",
+    "workflowId" : 2285,
+    "reviewer" : {
+      "id" : "d5dp-fses",
+      "displayName" : "afinkel"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1751471671,
+      "failureCount" : 0,
+      "startedAt" : 1751471671,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "d5dp-fses",
+      "displayName" : "afinkel"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 611696833,
+    "name" : "Metric Month",
+    "dataTypeName" : "text",
+    "description" : "The year and month of the report",
+    "fieldName" : "metric_month",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 159178073,
+    "cachedContents" : {
+      "non_null" : "143296",
+      "largest" : "2026-10-01",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2019-09-01",
+        "count" : "1558"
+      }, {
+        "item" : "2021-10-01",
+        "count" : "1556"
+      }, {
+        "item" : "2019-10-01",
+        "count" : "1554"
+      }, {
+        "item" : "2019-06-01",
+        "count" : "1554"
+      }, {
+        "item" : "2019-12-01",
+        "count" : "1553"
+      }, {
+        "item" : "2019-11-01",
+        "count" : "1553"
+      }, {
+        "item" : "2021-12-01",
+        "count" : "1553"
+      }, {
+        "item" : "2021-09-01",
+        "count" : "1552"
+      }, {
+        "item" : "2019-05-01",
+        "count" : "1552"
+      }, {
+        "item" : "2021-04-01",
+        "count" : "1551"
+      }, {
+        "item" : "2019-08-01",
+        "count" : "1551"
+      }, {
+        "item" : "2021-11-01",
+        "count" : "1550"
+      }, {
+        "item" : "2021-06-01",
+        "count" : "1548"
+      }, {
+        "item" : "2020-03-01",
+        "count" : "1547"
+      }, {
+        "item" : "2020-02-01",
+        "count" : "1547"
+      }, {
+        "item" : "2020-01-01",
+        "count" : "1547"
+      }, {
+        "item" : "2021-07-01",
+        "count" : "1547"
+      }, {
+        "item" : "2021-03-01",
+        "count" : "1547"
+      }, {
+        "item" : "2021-05-01",
+        "count" : "1546"
+      }, {
+        "item" : "2021-08-01",
+        "count" : "1545"
+      } ],
+      "smallest" : "2019-01-01",
+      "count" : "143296",
+      "cardinality" : "143296"
+    },
+    "format" : { }
+  }, {
+    "id" : 611696834,
+    "name" : "Industry",
+    "dataTypeName" : "text",
+    "description" : "The broad license class used to describe the industry",
+    "fieldName" : "industry",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 159178074,
+    "cachedContents" : {
+      "non_null" : "143296",
+      "largest" : "Yellow Taxi",
+      "null" : "0",
+      "top" : [ {
+        "item" : "FHV - High Volume",
+        "count" : "49037"
+      }, {
+        "item" : "Yellow Taxi",
+        "count" : "48554"
+      }, {
+        "item" : "Green Cab",
+        "count" : "45705"
+      } ],
+      "smallest" : "FHV - High Volume",
+      "count" : "143296",
+      "cardinality" : "143296"
+    },
+    "format" : { }
+  }, {
+    "id" : 611696836,
+    "name" : "Pickup/Dropoff",
+    "dataTypeName" : "text",
+    "description" : "Whether the counts reflect pickups or drop-offs",
+    "fieldName" : "pickup_dropoff",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 159178076,
+    "cachedContents" : {
+      "non_null" : "143296",
+      "largest" : "Pick-up",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Drop-off",
+        "count" : "72754"
+      }, {
+        "item" : "Pick-up",
+        "count" : "70542"
+      } ],
+      "smallest" : "Drop-off",
+      "count" : "143296",
+      "cardinality" : "143296"
+    },
+    "format" : { }
+  }, {
+    "id" : 611696835,
+    "name" : "Location ID",
+    "dataTypeName" : "number",
+    "description" : "Taxi zone number",
+    "fieldName" : "locationid",
+    "position" : 4,
+    "renderTypeName" : "number",
+    "tableColumnId" : 159178075,
+    "cachedContents" : {
+      "non_null" : "143296",
+      "largest" : "265",
+      "null" : "0",
+      "top" : [ {
+        "item" : "32",
+        "count" : "564"
+      }, {
+        "item" : "33",
+        "count" : "564"
+      }, {
+        "item" : "28",
+        "count" : "564"
+      }, {
+        "item" : "29",
+        "count" : "564"
+      }, {
+        "item" : "25",
+        "count" : "564"
+      }, {
+        "item" : "26",
+        "count" : "564"
+      }, {
+        "item" : "22",
+        "count" : "564"
+      }, {
+        "item" : "9",
+        "count" : "564"
+      }, {
+        "item" : "10",
+        "count" : "564"
+      }, {
+        "item" : "21",
+        "count" : "564"
+      }, {
+        "item" : "3",
+        "count" : "564"
+      }, {
+        "item" : "24",
+        "count" : "564"
+      }, {
+        "item" : "14",
+        "count" : "564"
+      }, {
+        "item" : "7",
+        "count" : "564"
+      }, {
+        "item" : "16",
+        "count" : "564"
+      }, {
+        "item" : "17",
+        "count" : "564"
+      }, {
+        "item" : "18",
+        "count" : "564"
+      }, {
+        "item" : "19",
+        "count" : "564"
+      }, {
+        "item" : "20",
+        "count" : "564"
+      }, {
+        "item" : "34",
+        "count" : "564"
+      } ],
+      "smallest" : "1",
+      "count" : "143296",
+      "cardinality" : "143296"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 611696837,
+    "name" : "Borough",
+    "dataTypeName" : "text",
+    "description" : "NYC borough",
+    "fieldName" : "borough",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 159178077,
+    "cachedContents" : {
+      "non_null" : "143296",
+      "largest" : "Unknown",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Queens",
+        "count" : "38552"
+      }, {
+        "item" : "Manhattan",
+        "count" : "36797"
+      }, {
+        "item" : "Brooklyn",
+        "count" : "34327"
+      }, {
+        "item" : "Bronx",
+        "count" : "23737"
+      }, {
+        "item" : "Staten Island",
+        "count" : "9096"
+      }, {
+        "item" : "N/A",
+        "count" : "282"
+      }, {
+        "item" : "EWR",
+        "count" : "282"
+      }, {
+        "item" : "Unknown",
+        "count" : "223"
+      } ],
+      "smallest" : "Bronx",
+      "count" : "143296",
+      "cardinality" : "143296"
+    },
+    "format" : { }
+  }, {
+    "id" : 611696838,
+    "name" : "Zone",
+    "dataTypeName" : "text",
+    "description" : "Taxi zone name",
+    "fieldName" : "zone",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 159178078,
+    "cachedContents" : {
+      "non_null" : "143296",
+      "largest" : "Yorkville West",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Corona",
+        "count" : "1127"
+      }, {
+        "item" : "Brooklyn Heights",
+        "count" : "564"
+      }, {
+        "item" : "Bedford Park",
+        "count" : "564"
+      }, {
+        "item" : "Boerum Hill",
+        "count" : "564"
+      }, {
+        "item" : "Briarwood/Jamaica Hills",
+        "count" : "564"
+      }, {
+        "item" : "Brighton Beach",
+        "count" : "564"
+      }, {
+        "item" : "Baisley Park",
+        "count" : "564"
+      }, {
+        "item" : "Allerton/Pelham Gardens",
+        "count" : "564"
+      }, {
+        "item" : "Astoria",
+        "count" : "564"
+      }, {
+        "item" : "Bloomingdale",
+        "count" : "564"
+      }, {
+        "item" : "Bay Ridge",
+        "count" : "564"
+      }, {
+        "item" : "Bayside",
+        "count" : "564"
+      }, {
+        "item" : "Auburndale",
+        "count" : "564"
+      }, {
+        "item" : "Bedford",
+        "count" : "564"
+      }, {
+        "item" : "Borough Park",
+        "count" : "564"
+      }, {
+        "item" : "Bellerose",
+        "count" : "564"
+      }, {
+        "item" : "Belmont",
+        "count" : "564"
+      }, {
+        "item" : "Bensonhurst East",
+        "count" : "564"
+      }, {
+        "item" : "Bensonhurst West",
+        "count" : "564"
+      }, {
+        "item" : "Bronxdale",
+        "count" : "564"
+      } ],
+      "smallest" : "Allerton/Pelham Gardens",
+      "count" : "143296",
+      "cardinality" : "143296"
+    },
+    "format" : { }
+  }, {
+    "id" : 611696839,
+    "name" : "Trip Count",
+    "dataTypeName" : "number",
+    "description" : "Count of trips",
+    "fieldName" : "trip_count",
+    "position" : 7,
+    "renderTypeName" : "number",
+    "tableColumnId" : 159178079,
+    "cachedContents" : {
+      "non_null" : "143296",
+      "largest" : "1090794",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1",
+        "count" : "2089"
+      }, {
+        "item" : "2",
+        "count" : "1384"
+      }, {
+        "item" : "3",
+        "count" : "1119"
+      }, {
+        "item" : "4",
+        "count" : "915"
+      }, {
+        "item" : "5",
+        "count" : "822"
+      }, {
+        "item" : "6",
+        "count" : "743"
+      }, {
+        "item" : "8",
+        "count" : "682"
+      }, {
+        "item" : "9",
+        "count" : "642"
+      }, {
+        "item" : "11",
+        "count" : "636"
+      }, {
+        "item" : "10",
+        "count" : "626"
+      }, {
+        "item" : "7",
+        "count" : "621"
+      }, {
+        "item" : "12",
+        "count" : "619"
+      }, {
+        "item" : "14",
+        "count" : "616"
+      }, {
+        "item" : "13",
+        "count" : "591"
+      }, {
+        "item" : "15",
+        "count" : "580"
+      }, {
+        "item" : "17",
+        "count" : "576"
+      }, {
+        "item" : "18",
+        "count" : "556"
+      }, {
+        "item" : "20",
+        "count" : "536"
+      }, {
+        "item" : "16",
+        "count" : "517"
+      }, {
+        "item" : "21",
+        "count" : "514"
+      } ],
+      "smallest" : "1",
+      "count" : "143296",
+      "cardinality" : "143296"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "attachments" : [ {
+      "filename" : "Pickups_Drop-offs_Data_Dictionary.xlsx",
+      "assetId" : "3956e5e8-f72b-4ecd-8ead-7fe173a791c3",
+      "name" : "Pickups_Drop-offs_Data_Dictionary.xlsx"
+    } ],
+    "custom_fields" : {
+      "Update" : {
+        "Automation" : "No",
+        "Date Made Public" : "7/2/2025",
+        "Update Frequency" : "Monthly",
+        "Data Change Frequency" : "Monthly"
+      },
+      "Dataset Information" : {
+        "Agency" : "Taxi and Limousine Commission (TLC)"
+      }
+    },
+    "rowLabel" : "The month and industry for different taxi zone pickup/drop-off locations",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "taxi", "tazi zone", "yellow", "green", "fhv" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

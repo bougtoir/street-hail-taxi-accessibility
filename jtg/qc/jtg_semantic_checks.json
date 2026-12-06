@@ -1,0 +1,86 @@
+{
+ "T1_candidate_reconstruction": {
+  "pass": true,
+  "rows": 317840,
+  "eid_in_reach": 317840,
+  "walk_match": 317840
+ },
+ "T2_search_space_expectation_matches_kcount": {
+  "pass": true,
+  "abs_dev": {
+   "100": 0.0,
+   "200": 0.0,
+   "300": 0.0,
+   "500": 0.0
+  }
+ },
+ "T3_permutation_null_source": {
+  "pass": true,
+  "periods": [
+   "weekday_17",
+   "weekend_23"
+  ]
+ },
+ "T4_kcount_outcome_free": {
+  "pass": true,
+  "note": "k counting reads only graphs, candidates and stored selection rows"
+ },
+ "N1_S1_selection_code_outcome_free": {
+  "pass": true,
+  "files": 14,
+  "hits": {}
+ },
+ "N2_S2_preregistration_precedes_outcomes": {
+  "pass": true,
+  "chronology": {
+   "nyc": {
+    "preregistration": "9eb015c85",
+    "first_results_commit": "3ff3e560c",
+    "prereg_precedes_results": true
+   },
+   "singapore": {
+    "preregistration": "fdb9aa807",
+    "first_results_commit": "868432d86",
+    "prereg_precedes_results": true
+   }
+  }
+ },
+ "N3_stay_option_in_random_expectation": {
+  "pass": true,
+  "registry_stay_option": true
+ },
+ "N4_outcome_definition": {
+  "pass": true,
+  "source": "nyc_gate1/scripts/outcome_nyc.py",
+  "unit": "pickups per hour per 100 m of street"
+ },
+ "S3_crossed_day_origin_bootstrap": {
+  "pass": true,
+  "B": 2000,
+  "seed": 20261130
+ },
+ "S4_repaired_geometry_primary": {
+  "pass": true,
+  "retained_primary": 1620,
+  "retained_gate2": 1930,
+  "hail": {
+   "H": 1953,
+   "H0": 2287,
+   "tunnel": 1,
+   "access_no_private": 2,
+   "cbd_named": 334
+  }
+ },
+ "X1_no_pooled_effects_in_registry": {
+  "pass": true,
+  "hits": []
+ },
+ "X2_no_arithmetic_across_cities": {
+  "pass": true,
+  "lines": []
+ },
+ "X3_no_outcome_definition_mixing_or_forbidden_claims": {
+  "pass": true,
+  "hits": []
+ }
+}

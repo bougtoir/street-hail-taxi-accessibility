@@ -1,0 +1,25 @@
+{
+ "stage_scripts": {
+  "download_osm_attic.py": [],
+  "build_study_area.py": [
+   [
+    8,
+    "z = gpd.read_file(f\"zip://{RAW}/tlc/taxi_zones.zip!taxi_zones/taxi_zones.shp\") if \"taxi_zones/taxi_zones.shp\" in zipfile.ZipFile(f\"{RAW}/tlc/taxi_zones.zip\").namelist() else gpd.read_file(f\"zip://{RAW}/tlc/taxi_zones.zip\")"
+   ],
+   [
+    9,
+    "lk = pd.read_csv(f\"{RAW}/tlc/taxi_zone_lookup.csv\")"
+   ]
+  ],
+  "build_segments_nyc.py": [],
+  "select_nyc.py": []
+ },
+ "stage_scripts_ok": true,
+ "selection_unchanged": true,
+ "preregistration_commit": "9eb015c8539b2ccb51dde3338e510234a56471e7 2026-12-05T00:35:53Z",
+ "amendment_A1_commit": "50631f40761fdba7724550ceacbf89ce9e7d8d06 2026-12-05T00:46:39Z",
+ "canonical_generated_utc": "2026-12-05T01:03:38+00:00",
+ "commits_precede_evaluation": true,
+ "primary_temporal_profile": "frozen Tokyo (build_segments_nyc.py constants), no NYC data",
+ "statement": "NO TLC OUTCOME INFORMATION USED IN PRIMARY PROXY CONSTRUCTION"
+}

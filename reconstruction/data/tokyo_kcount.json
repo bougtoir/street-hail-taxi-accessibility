@@ -1,0 +1,48 @@
+{
+ "n_cand": 27887,
+ "n_walk_nodes": 60804,
+ "n_walk_edges": 182538,
+ "n_origins_by_radius": {
+  "100": 1961,
+  "200": 1989,
+  "300": 1997,
+  "500": 1999
+ },
+ "ablation_rows": 317840,
+ "ablation_eid_in_reach": 317840,
+ "ablation_walk_match": 317840,
+ "by_radius": {
+  "100": {
+   "n_origins": 1961,
+   "k_mean": 13.245792962774095,
+   "k_median": 11.0,
+   "k0_share": 0.006119326874043855,
+   "origin_in_set_share": 0.7832738398776135,
+   "theory_improve_k_over_k1": 0.8735929342856398
+  },
+  "200": {
+   "n_origins": 1989,
+   "k_mean": 37.93112116641528,
+   "k_median": 33.0,
+   "k0_share": 0.0,
+   "origin_in_set_share": 0.7722473604826546,
+   "theory_improve_k_over_k1": 0.9572251504337934
+  },
+  "300": {
+   "n_origins": 1997,
+   "k_mean": 74.74111166750126,
+   "k_median": 67.0,
+   "k0_share": 0.0,
+   "origin_in_set_share": 0.7691537305958939,
+   "theory_improve_k_over_k1": 0.9789399814968559
+  },
+  "500": {
+   "n_origins": 1999,
+   "k_mean": 181.39419709854928,
+   "k_median": 167.0,
+   "k0_share": 0.0,
+   "origin_in_set_share": 0.768384192096048,
+   "theory_improve_k_over_k1": 0.992132486772321
+  }
+ }
+}

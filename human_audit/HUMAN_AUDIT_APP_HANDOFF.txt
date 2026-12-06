@@ -1,0 +1,27 @@
+HUMAN GEOMETRY AUDIT APP - HANDOFF
+
+1. App status: READY
+2. Launch command: cd street-hail-taxi/human_audit/human_geometry_audit_app && python app.py   (requires: pip install flask)
+3. Local URL: http://127.0.0.1:8765
+4. Case count: 188 (exact Singapore Gate 2.5 audit sample, A000-A187)
+5. Randomization seed: 20261206 (numpy default_rng permutation; same order in every session)
+6. Prior labels hidden: YES (Devin manual label, automated Gate 2 flag, stratum, canonical case ID are not available in the app)
+7. Outcome values hidden: YES (no taxi-availability, net-improvement, proxy, null or manuscript information is read by the build or the app)
+8. Storage backend: SQLite, append-only history table (UPDATE/DELETE blocked by triggers): human_geometry_audit_app/state/human_audit.sqlite3
+9. Resume support: YES (reopens at the first unanswered case; survives browser and app restart)
+10. Edit history support: YES (every save is a new revision; human_audit_response_history.csv)
+11. Export support: YES (/export.csv, /export.json; outputs/human_audit_responses.csv, human_audit_response_history.csv, human_audit_metadata.json written after every save)
+12. Tests: PASS (17/17, tests/test_human_geometry_audit_app.py)
+13. UI blinding audit: PASS (NO PRIOR LABEL AVAILABLE TO NORMAL REVIEWER UI)
+14. Case integrity: PASS (188/188 on all checks; 3 source pairs with identical geometry kept as separate cases, as in the source sample)
+15. Preregistration commit SHA: 6197b85f175a21ebdec512f0312929fa67c4556c (2026-12-05T09:46:53Z; fourth freeze, before any rating; earlier freezes 7a7d73172, 5d1cf2cd8 and abb0c2482 superseded)
+16. Instructions for the human reviewer (shown in Japanese; same wording as the app and README):
+    - ブラウザで http://127.0.0.1:8765 を開いてください。リポジトリのファイルは開かないでください（以前のラベルと症例の対応表が含まれています）。
+    - 各症例について、次の問いに答えてください：緑の丸（歩行ネットワークのノード）にいる歩行者が、マゼンタの接続線を通って、オレンジの候補道路に立ち、タクシーを拾う（流し乗車）ことは妥当に可能ですか？
+    - VALID（妥当）、INVALID（妥当でない）、UNCERTAIN（判断できない）のいずれかを選びます。INVALID の場合は主な失敗カテゴリを1つ選び、OTHER の場合は短い説明を記入します。メモは任意です。
+    - 接続の判断には 50 m 範囲の地図を、周辺の確認には 200 m の地図を使ってください。地図をクリックすると拡大します。
+    - 地図から判断できない場合は UNCERTAIN を選んでください。いつでも中断・再開でき、以前の症例の回答も修正できます。
+    - 188件すべてを終えるまで、他の人に相談したり、以前の監査ファイルや結果を見たりせず、独立に判定してください。
+17. Command to run AFTER all 188 ratings are complete:
+    cd street-hail-taxi && python analysis/compare_human_vs_devin_geometry_audit.py
+    (refuses to run before 188 final judgments; locks the app; writes human_audit/comparison/)

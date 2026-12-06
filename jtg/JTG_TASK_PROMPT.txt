@@ -1,0 +1,1501 @@
+You are operating in the SAME SINGLE VM and SAME canonical working tree used for the fully reconstructed street-hail spatial-selector manuscript.
+
+CURRENT SCIENTIFIC MANUSCRIPT
+
+Current reconstructed title:
+
+“Search creates apparent gain: separating search-space effects from independent outcome validation in constructed spatial selectors”
+
+Current reconstructed manuscript:
+
+RECONSTRUCTED_MANUSCRIPT.docx
+
+Current scientific reconstruction status:
+
+MANUSCRIPT RECONSTRUCTION GO
+
+Current evidence architecture:
+
+TOKYO
+
+* proxy construction
+* search-space/self-optimization analysis
+* analytical k/(k+1) reference
+* permutation/internal diagnostics
+
+NYC
+
+* independent external validation
+* realized yellow-taxi pickup intensity
+* April/June 2016
+* representation robustness
+* random/permutation/heuristic controls
+
+SINGAPORE
+
+* independent supply-side validation
+* November 2026 available-taxi positions
+* prospectively fixed temporal design
+* barrier-aware geometry repair
+* blinded human geometry audit
+* random/permutation/heuristic controls
+
+The scientific analysis is now FROZEN.
+
+DO NOT:
+
+* redesign the study,
+* add a city,
+* add a dataset,
+* retune the proxy,
+* change outcome definitions,
+* change canonical numerical results,
+* remove unfavorable findings,
+* manufacture transport-specific findings,
+* expand robotaxi/safety/destination-alignment speculation,
+* return to the old “standard tests combined into a framework” novelty claim.
+
+==================================================
+TARGET JOURNAL
+
+Journal of Transport Geography
+
+Elsevier
+
+Target article type:
+
+Full Length Article / Research Article
+(use the CURRENT journal terminology)
+
+Publication route:
+
+STANDARD SUBSCRIPTION ROUTE
+
+Do NOT select paid Open Access / author-paid OA unless explicitly required.
+
+==================================================
+PRIMARY JTG POSITIONING
+
+The reconstructed manuscript must be positioned as a TRANSPORT GEOGRAPHY paper.
+
+The central scientific problem remains:
+
+WHEN DOES SPATIAL SEARCH CREATE APPARENT GAIN, AND WHEN DOES A SPATIAL SELECTOR CONTAIN INFORMATION THAT SURVIVES INTO INDEPENDENT TRANSPORT OUTCOMES?
+
+The JTG-specific geographical contribution is:
+
+* candidate sets are spatially constrained,
+* search radius changes the geographical opportunity set,
+* network representation changes feasible movement,
+* external validity depends on spatial ordering of nearby street segments,
+* the relationship between mobility opportunity and walking/search distance is explicitly geographical,
+* the same frozen selector is evaluated against complementary mobility outcomes in three different urban spatial systems.
+
+The paper must answer:
+
+WHY DOES WHERE MATTER?
+
+and:
+
+WHAT IS THE SPATIAL “SO WHAT”?
+
+Do NOT treat geography as merely:
+
+* coordinates,
+* a map,
+* GIS implementation,
+* three named cities.
+
+==================================================
+PHASE 0 — CURRENT OFFICIAL JTG REQUIREMENTS
+
+Before changing any submission file, retrieve the CURRENT official Journal of Transport Geography:
+
+* Aims and Scope
+* Guide for Authors
+* article types
+* peer-review model
+* anonymization requirements
+* abstract requirements
+* keyword requirements
+* word guidance/limits
+* Highlights requirement
+* graphical abstract requirement if any
+* title page requirements
+* figure requirements
+* table requirements
+* map/cartographic requirements
+* reference/citation style
+* data availability requirements
+* code-sharing expectations
+* AI-use disclosure requirements
+* declaration requirements
+* funding/COI requirements
+* supplementary-material requirements
+* submission file requirements
+* ethics requirements
+* Open Access / subscription options
+
+Use CURRENT official Elsevier / ScienceDirect / Editorial Manager sources as authoritative.
+
+Do NOT rely on an old editor guidance document if the current Guide for Authors conflicts with it.
+
+Create:
+
+JTG_CURRENT_REQUIREMENTS.md
+
+For every requirement report:
+
+* official URL
+* access date
+* requirement
+* current manuscript status
+* action required
+
+If current JTG instructions conflict with this prompt:
+
+FOLLOW CURRENT OFFICIAL JTG INSTRUCTIONS.
+
+==================================================
+PHASE 1 — REVIEW-MODE GATE
+
+Determine CURRENT JTG review mode.
+
+Historical JTG guidance described blinded/double-blind submission.
+
+Current generic Elsevier policies may differ.
+
+Do NOT assume either.
+
+Classify:
+
+DOUBLE-ANONYMIZED
+SINGLE-ANONYMIZED
+OTHER
+
+Then prepare files accordingly.
+
+If double-anonymized:
+
+create:
+
+A. JTG_MAIN_MANUSCRIPT_BLINDED.docx
+B. JTG_TITLE_PAGE.docx
+
+Remove from blinded manuscript:
+
+* author name
+* affiliation
+* e-mail
+* ORCID
+* acknowledgments identifying author
+* author-identifying GitHub URL if required
+* document properties
+* tracked changes/comments
+* identifying filenames/metadata
+
+If single-anonymized:
+
+follow current JTG requirements exactly.
+
+Create:
+
+JTG_ANONYMIZATION_AUDIT.md
+
+==================================================
+PHASE 2 — JTG SCOPE / FIT AUDIT
+
+Create:
+
+JTG_SCOPE_FIT_AUDIT.md
+
+Evaluate the paper against current scope.
+
+At minimum address:
+
+1. geographical dimensions of transport
+2. travel and mobility
+3. built environment / accessibility
+4. spatial operation of transport provision
+5. geospatial methods / GIS / digital data
+6. methodological developments with explicit geographical implications
+7. spatial change across cities
+8. urban mobility / street network structure
+
+Explicitly answer:
+
+“What geographical question does this paper answer that a generic optimization or statistics journal would not?”
+
+If this cannot be answered convincingly:
+
+JTG RETARGETING NO-GO.
+
+==================================================
+PHASE 3 — “WHY OF WHERE” AUDIT
+
+This is MANDATORY.
+
+The manuscript must not merely say:
+
+“we analyzed Tokyo, NYC and Singapore.”
+
+Audit every major section for explicit geographical reasoning.
+
+Introduction should establish:
+
+* feasible candidate sets are spatially bounded,
+* street networks determine which alternatives are reachable,
+* network density and hierarchy alter the number and identity of candidate locations,
+* search radius changes both opportunity and mobility cost,
+* transport opportunity is geographically heterogeneous.
+
+Methods should show:
+
+* why network representation matters,
+* why city morphology/regulation affects feasible movement,
+* why the cities serve complementary spatial roles rather than nominal replications.
+
+Results should emphasize:
+
+* how radius changes the spatial search set,
+* how network representation affects effect magnitude,
+* how road hierarchy carries substantial external signal,
+* how cross-city outcomes differ geographically.
+
+Discussion should explicitly answer:
+
+* what the result means for transport geography,
+* why spatial search and spatial representation matter for mobility decision support.
+
+Create:
+
+JTG_WHY_OF_WHERE_AUDIT.md
+
+Required:
+
+PASS
+
+==================================================
+PHASE 4 — TITLE RETARGETING
+
+The current general-methods title is scientifically good but may understate transport geography.
+
+Evaluate at least these candidates:
+
+A.
+Search creates apparent gain: separating search-space effects from independent outcome validation in constructed spatial selectors
+
+B.
+Search-space effects and external validation in street-hail relocation: evidence from Tokyo, New York City and Singapore
+
+C.
+When spatial search creates apparent gain: external validation of street-hail relocation across three cities
+
+D.
+Spatial search, walking distance and external validity in street-hail relocation across three cities
+
+E.
+From search-space gain to observed taxi opportunity: spatial validation across Tokyo, New York City and Singapore
+
+Generate additional candidates if warranted.
+
+Do NOT optimize for clickbait.
+
+The final title should communicate:
+
+* transport/mobility context
+* spatial search
+* external validation
+* cross-city evidence
+
+while retaining enough generality for methodological relevance.
+
+Create:
+
+JTG_TITLE_AUDIT.md
+
+==================================================
+PHASE 5 — ONE-PAPER / ONE-MESSAGE AUDIT
+
+JTG historically emphasizes:
+
+ONE PAPER, ONE MESSAGE.
+
+Audit whether the manuscript currently contains too many competing messages:
+
+* search-space analytical null
+* external validation
+* cross-city triangulation
+* geometry robustness
+* distance frontier
+* representation hierarchy
+* taxi application
+* future generalized applications
+
+Choose ONE central message:
+
+Preferred:
+
+SEARCH-GENERATED SELF-IMPROVEMENT IS NOT EVIDENCE OF TRANSPORT USEFULNESS; INDEPENDENT MOBILITY OUTCOMES SHOW WHETHER SPATIAL INFORMATION SURVIVES BEYOND THE SEARCH EFFECT.
+
+Everything else must support this.
+
+Create:
+
+JTG_ONE_MESSAGE_AUDIT.md
+
+Remove or compress secondary material that competes with this message.
+
+==================================================
+PHASE 6 — WORD-COUNT AUDIT
+
+Current reconstructed main text:
+
+approximately 6,853 words.
+
+Historical JTG editorial guidance suggests full-length papers around 6,000 words, with longer treatment accepted when justified.
+
+Check CURRENT instructions.
+
+Do NOT truncate Methods/Results artificially.
+
+Preferred target if scientifically feasible:
+
+approximately 6,000–6,500 main-text words.
+
+Reduce only:
+
+* repetitive conceptual explanation
+* repeated limitations
+* duplicated robustness prose
+* lengthy methodological detail better represented in repository/audit files
+
+Do NOT delete:
+
+* p-values
+* unfavorable results
+* external validation caveats
+* representation sensitivity
+* Singapore human-audit disagreement
+* preregistration limitations
+
+Create:
+
+JTG_WORDCOUNT_AUDIT.md
+
+Report before/after section counts.
+
+==================================================
+PHASE 7 — INTRODUCTION RETARGETING
+
+Preserve the reconstructed intellectual logic.
+
+Shift the opening slightly toward transport geography.
+
+Suggested sequence:
+
+1. Transport decision support often ranks spatial alternatives:
+    pickup locations, access points, station catchments, service locations, walking connections.
+2. Expanding a reachable geographical search set mechanically increases the chance of finding a higher-scoring location.
+3. Therefore internal optimization gain is partly a spatial-search property.
+4. Transport geography adds two critical dimensions:
+    * candidate opportunities are constrained by networks and distance,
+    * movement to exploit them incurs spatial cost.
+5. The unresolved question:
+    does a selector that improves its own constructed score also move travelers toward independently better transport outcomes?
+6. Present evidence hierarchy.
+7. Introduce Tokyo/NYC/Singapore complementary architecture.
+8. State contributions.
+
+Do NOT begin with abstract GIScience theory alone.
+
+==================================================
+PHASE 8 — TRANSPORT-GEOGRAPHY CONTRIBUTIONS
+
+Rewrite contributions so they are explicitly spatial/transport-geographical.
+
+Preferred contributions:
+
+1. show how reachable-set size mechanically shapes apparent relocation gain;
+2. separate search-generated gain from transport information using search-matched external outcomes;
+3. show that network representation and geographic feasibility materially affect relocation estimates;
+4. demonstrate complementary external transport validation using realized pickups and vacant supply;
+5. characterize the spatial frontier between greater opportunity and additional walking distance.
+
+Do NOT present:
+
+“combining standard tests”
+
+as a contribution.
+
+==================================================
+PHASE 9 — DISTANCE FRONTIER
+
+Retain the 100/200/300/500 m frontier.
+
+Make clear:
+
+SEARCH RADIUS ≠ ACTUAL WALKING DISTANCE.
+
+Report actual selected walking distance.
+
+Do NOT claim a universal optimal radius.
+
+Do NOT convert pickup/vacant-taxi outcomes into waiting-time minutes.
+
+Use:
+
+transport-geographical tradeoff between:
+
+* expanded spatial opportunity
+* pedestrian movement cost
+
+This is highly relevant to JTG.
+
+==================================================
+PHASE 10 — CITY ROLES
+
+Preserve:
+
+Tokyo:
+construction + search-space/internal case
+
+NYC:
+realized-pickup external validation
+
+Singapore:
+vacant-supply external validation
+
+Do NOT call them replications.
+
+Preferred phrase:
+
+COMPLEMENTARY CROSS-CITY VALIDATION
+
+or:
+
+COMPLEMENTARY URBAN TRANSPORT OUTCOMES
+
+Do not pool NYC and Singapore effects.
+
+==================================================
+PHASE 11 — ROAD HIERARCHY
+
+Do NOT hide that road hierarchy carries much of the external signal.
+
+This is actually transport-geographically meaningful.
+
+Strengthen interpretation:
+
+road hierarchy is not merely a nuisance baseline;
+it represents spatial organization of movement, circulation and street accessibility.
+
+But distinguish:
+
+road hierarchy alone
+
+from:
+
+incremental information in COMB.
+
+Report honestly that COMB’s incremental advantage is limited at some radii.
+
+==================================================
+PHASE 12 — SINGAPORE HUMAN AUDIT WORDING FIX
+
+Current wording that calls the rule-based classification:
+
+“the reference standard”
+
+is too strong given low human agreement.
+
+Replace everywhere with wording such as:
+
+“the prespecified conservative operational definition used for the primary analysis”
+
+or:
+
+“the stricter rule-based definition retained for the primary analysis.”
+
+Do NOT call either:
+
+* ground truth
+* gold standard
+* reference standard
+
+unless independently justified.
+
+Preserve:
+
+* 188 blinded cases
+* human invalid count
+* earlier automated count
+* raw agreement
+* Cohen’s kappa
+* direction of disagreements
+* limitation that there was only one human rater and no field check.
+
+==================================================
+PHASE 13 — ABSTRACT WORDING FIX
+
+Remove:
+
+“although it confirms that the selector works”
+
+or equivalent broad wording.
+
+Preferred conceptual statement:
+
+“Self-improvement under the constructing score is an internal property of optimization, not evidence of transport usefulness.”
+
+Then:
+
+“Independent outcomes, compared against search-matched nulls, test whether useful spatial information survives beyond the search effect.”
+
+Ensure abstract fits current JTG word limit.
+
+==================================================
+PHASE 14 — JTG CITATION ECOLOGY
+
+Perform a NEW citation-ecology audit.
+
+Do NOT simply carry all 51 references forward without review.
+
+Search current JTG literature for directly relevant work on:
+
+* transport geography of taxi systems
+* urban mobility opportunity
+* walking access
+* spatial search
+* street networks
+* built environment and mobility
+* geospatial transport methods
+* accessibility
+* taxi pickup geography
+* taxi supply geography
+* search/repositioning
+* transport spatial heterogeneity
+
+Add JTG citations ONLY where they support:
+
+* a factual claim
+* a novelty boundary
+* a methodological comparison
+* transport-geography interpretation
+
+Do NOT cite JTG merely for target-journal signaling.
+
+Create:
+
+JTG_CITATION_ECOLOGY_AUDIT.md
+
+For every added candidate:
+
+* full citation
+* DOI
+* exact claim supported
+* location in manuscript
+* KEEP / REJECT
+* reason
+
+==================================================
+PHASE 15 — REFERENCE VERIFICATION
+
+Perform full reference verification again.
+
+For every reference:
+
+* title
+* authors
+* year
+* journal/book
+* volume
+* issue if appropriate
+* pages/article number
+* DOI
+* official URL for grey/data literature
+
+Crossref-verify every DOI.
+
+For official datasets/web sources:
+
+verify current official source.
+
+Required:
+
+* no fabricated reference
+* no DOI mismatch
+* no duplicate
+* every reference cited
+* every citation resolves
+
+Create:
+
+JTG_REFERENCE_AUDIT.md
+
+==================================================
+PHASE 16 — CURRENT JTG REFERENCE STYLE
+
+Use current JTG citation/reference style.
+
+Historical JTG guidance uses author-date parenthetical citations and alphabetic bibliography.
+
+Verify current rule.
+
+If author-date is required:
+
+convert all citations and bibliography programmatically.
+
+Do NOT leave Vancouver [#] references.
+
+Audit:
+
+* citation punctuation
+* et al.
+* multiple citations
+* alphabetical reference ordering
+* duplicate-year suffixes
+* full author metadata
+
+==================================================
+PHASE 17 — SELF-PLAGIARISM / PRIOR-VERSION SIMILARITY AUDIT
+
+This is a STANDARD QC that has not yet been fully performed for the reconstructed JTG version.
+
+Compare the JTG manuscript against:
+
+* CEUS manuscript
+* IJGIS manuscript
+* Transactions in GIS manuscript
+* reconstructed pre-JTG manuscript
+* public repository manuscript/history where accessible
+
+Identify long unchanged passages.
+
+The scientific history is legitimate, but high textual overlap with rejected submissions may trigger similarity screening.
+
+Do NOT rewrite merely to evade plagiarism software.
+
+Instead:
+
+* identify legitimate methodological reuse
+* rewrite stale journal-targeted prose
+* remove duplicated cover-letter language
+* ensure reconstructed intellectual framing is genuinely new
+* estimate similarity risk
+
+Create:
+
+JTG_TEXTUAL_OVERLAP_AUDIT.md
+
+Classify:
+
+LOW
+MODERATE
+HIGH
+
+Do NOT fabricate an iThenticate percentage if the software is unavailable.
+
+==================================================
+PHASE 18 — MAP / CARTOGRAPHIC CONVENTION QC
+
+Historical JTG guidance explicitly emphasizes proper cartographic presentation.
+
+Inspect every map/geospatial figure.
+
+Where applicable verify:
+
+* scale
+* north arrow
+* legend
+* coordinate/reference context
+* study-area labels
+* source attribution
+* readable place names
+* consistent cartographic symbols
+
+Do NOT add a north arrow to a non-map statistical figure.
+
+Create:
+
+JTG_CARTOGRAPHIC_QC.md
+
+==================================================
+PHASE 19 — FIGURE ARCHITECTURE
+
+Audit all 6 reconstructed figures.
+
+Every figure must directly support the one-message argument.
+
+Expected roles:
+
+Figure 1:
+evidence hierarchy
+
+Figure 2:
+Tokyo search-space expectation
+
+Figure 3:
+NYC/Singapore external validation
+
+Figure 4:
+heuristic/null comparison
+
+Figure 5:
+representation robustness
+
+Figure 6:
+distance/search-cost frontier
+
+Do NOT preserve any figure that does not earn its place.
+
+Verify:
+
+* all figures cited
+* citation order
+* figure numbering
+* legends self-contained
+* numerical consistency
+* no stale journal terminology
+* resolution
+* readable fonts
+* black text where appropriate
+
+Create:
+
+JTG_FIGURE_AUDIT.md
+
+==================================================
+PHASE 20 — TABLE ARCHITECTURE
+
+Audit all current tables.
+
+Check:
+
+* all cited
+* sequential citation
+* numbering by first mention
+* no duplicate information better shown graphically
+* no excessive table size
+* all values canonical
+* p-values retained
+* footnotes define metrics
+
+Create:
+
+JTG_TABLE_AUDIT.md
+
+==================================================
+PHASE 21 — SUPPLEMENT AUDIT
+
+Apply the established user preference:
+
+NO Supplement unless scientifically necessary or required by the journal.
+
+Audit whether any content currently proposed for supplement can instead live in:
+
+* main manuscript
+* public reproducibility repository
+* machine-readable result files
+
+Do NOT create a supplementary manuscript merely for:
+
+* QC logs
+* seeds
+* environment
+* detailed diagnostics
+* acquisition ledgers
+* full sensitivity grids
+
+These belong in the reproducibility repository unless JTG requires otherwise.
+
+Create:
+
+JTG_SUPPLEMENT_AUDIT.md
+
+==================================================
+PHASE 22 — SEMANTIC CODE AUDIT
+
+Re-run the COMPLETE Semantic Code Audit after JTG retargeting.
+
+Do NOT inherit prior PASS.
+
+Verify:
+
+TOKYO
+
+* candidate reconstruction
+* k
+* k/(k+1)
+* score permutations
+* self-improvement
+* p-values
+
+NYC
+
+* frozen proxy
+* zero outcome leakage
+* stay option
+* final 15 m attachment
+* walk densification
+* TLC cleaning
+* external outcome
+* April replication
+* null/random/heuristic comparison
+
+SINGAPORE
+
+* preregistered November 2026 design
+* 1,800 acquisition schedule
+* aggregation
+* day × origin bootstrap
+* barrier-aware repair
+* hail feasibility
+* human audit incorporation
+* final repaired external outcome
+* null/random/ROAD/heuristic comparisons
+
+CROSS-CITY
+
+* outcomes not pooled
+* units not conflated
+* no causal interpretation
+* no waiting-time conversion
+
+Create:
+
+JTG_SEMANTIC_CODE_AUDIT.md
+
+Required:
+
+PASS
+
+==================================================
+PHASE 23 — MANUSCRIPT CANONICAL REGISTRY
+
+Use:
+
+analysis/manuscript_reconstruction_canonical_results.json
+
+as the authoritative numerical source.
+
+If JTG edits change wording only:
+
+do NOT alter canonical results.
+
+Generate all manuscript/table/figure/cover-letter analytical values from registry.
+
+Audit every numerical claim.
+
+Create:
+
+JTG_CANONICAL_NUMERIC_AUDIT.md
+
+Required:
+
+ZERO unexplained analytical numbers.
+
+==================================================
+PHASE 24 — HARDCODE AUDIT
+
+Perform a fresh hardcode audit.
+
+Search:
+
+* manuscript builders
+* cover-letter builder
+* figure scripts
+* table scripts
+* abstract
+* highlights if required
+
+for manually maintained analytical values.
+
+All scientific results must trace to canonical sources.
+
+Create:
+
+JTG_HARDCODE_AUDIT.md
+
+==================================================
+PHASE 25 — P-VALUE AUDIT
+
+User rule:
+
+DO NOT DELETE P-VALUES.
+
+Audit:
+
+* every previously reported p-value
+* permutation p-values
+* inferential p-values
+* table p-values
+* prose p-values
+
+Verify against canonical registry.
+
+Do NOT simplify by removing nonsignificant p-values.
+
+Create:
+
+JTG_PVALUE_AUDIT.md
+
+==================================================
+PHASE 26 — CLEAN-CLONE PUBLIC REPRODUCTION
+
+This is MANDATORY.
+
+Perform clean reproduction from the PUBLIC repository / intended public release state.
+
+Do NOT rely on the private working tree.
+
+Use a fresh empty directory.
+
+Verify:
+
+* repository clone
+* dependencies
+* canonical registry
+* key tables
+* key figures
+* manuscript-derived numerical outputs
+* NYC outputs
+* Singapore outputs
+
+Document any source-data limitations honestly.
+
+Required distinction:
+
+FULL REPRODUCTION
+
+vs
+
+PARTIAL PUBLIC REPRODUCTION
+
+Do not overclaim.
+
+Create:
+
+JTG_PUBLIC_CLEAN_CLONE_REPRODUCTION.md
+
+==================================================
+PHASE 27 — PUBLIC REPOSITORY SECURITY AUDIT
+
+Re-run security audit because this repository previously exposed a dead Zenodo review token/cookies.
+
+Verify CURRENT public tree contains:
+
+NO:
+
+* active tokens
+* cookies
+* private journal captures
+* reviewer links
+* credentials
+* .env secrets
+
+Verify master sync exclusion remains effective for:
+
+data/raw/zenodo_review
+data/raw/journal
+
+Do NOT rewrite historical commits merely to remove dead credentials.
+
+Create:
+
+JTG_PUBLIC_REPOSITORY_SECURITY_AUDIT.md
+
+==================================================
+PHASE 28 — DATA AVAILABILITY
+
+Prepare JTG-compliant Data Availability Statement.
+
+Accurately distinguish:
+
+* OpenStreetMap
+* Tokyo public inputs
+* NYC TLC
+* Singapore LTA/data.gov.sg
+* derived data
+* canonical results
+* code
+* acquisition ledgers
+* raw-stage limitations
+
+Do NOT claim all third-party raw data are redistributed if licenses do not allow that.
+
+==================================================
+PHASE 29 — AI DISCLOSURE
+
+Check CURRENT Elsevier/JTG AI policy.
+
+Accurately disclose use of Devin for:
+
+* code development
+* analysis execution
+* document generation
+* language editing
+* earlier Singapore visual audit
+
+Also state:
+
+* blinded human geometry audit was performed by the author
+* author reviewed outputs
+* author takes responsibility
+
+Do NOT describe AI as autonomous author.
+
+Do NOT hide AI role in scientific code.
+
+==================================================
+PHASE 30 — WORD / DOCX QC
+
+Apply established Word requirements unless current JTG rules override them:
+
+* Times New Roman 12 pt main text
+* captions/legends approximately 10 pt
+* visible text black
+* native OMML equations
+* no plain-text substitute for mathematics where OMML is appropriate
+* no literal Markdown *
+* no manual line wrapping
+* no hidden comments
+* no tracked changes
+* no stale metadata
+* no author identity in blinded file if double-anonymized
+
+Audit styles as well as runs.
+
+Create:
+
+JTG_WORD_FORMAT_QC.md
+
+==================================================
+PHASE 31 — EQUATION QC
+
+All mathematical expressions intended as equations must remain native Word OMML.
+
+Audit:
+
+* Equations 1–4 and any added expression
+* variables
+* Greek characters
+* subscripts
+* fractions
+* inequality symbols
+
+Do NOT convert equations to images or plain Unicode strings.
+
+Create:
+
+JTG_EQUATION_AUDIT.md
+
+==================================================
+PHASE 32 — STALE-ARTIFACT AUDIT
+
+Search final JTG materials for:
+
+* Computers, Environment and Urban Systems
+* CEUS
+* International Journal of Geographical Information Science
+* IJGIS
+* Transactions in GIS
+* TGIS
+* prior cover letters
+* prior submission numbers
+* old title
+* outdated Data Availability text
+* anonymous-review artifacts no longer appropriate
+* superseded Singapore Gate 2 values
+* superseded geometry terminology
+
+Create:
+
+JTG_STALE_ARTIFACT_AUDIT.md
+
+Required:
+
+ZERO inappropriate stale artifacts.
+
+==================================================
+PHASE 33 — HOSTILE JTG REVIEW
+
+Conduct a NEW hostile review from the perspective of:
+
+A. JTG editor
+B. transport geographer
+C. urban mobility researcher
+D. spatial-methods reviewer
+
+Attack at minimum:
+
+1. This is still a GIS/methodology paper, not transport geography.
+2. There is no real transport-geographical question.
+3. The analytical search-space result is trivial.
+4. The three cities are incomparable.
+5. External outcomes differ across cities.
+6. NYC pickup intensity is not waiting time.
+7. Singapore available taxis are not realized passenger access.
+8. Road hierarchy explains most of the result.
+9. COMB adds little beyond a simple road heuristic.
+10. Cross-city design was post hoc.
+11. Singapore geometry repair was post hoc.
+12. Singapore human audit has low kappa.
+13. NYC magnitude depends on network representation.
+14. Walking-distance frontier has no utility calibration.
+15. No actual behavioral response to recommendations is observed.
+16. There is no causal inference.
+17. Transport policy implication is weak.
+18. Generalization beyond taxis is speculative.
+19. The paper is too long / too methodological for JTG.
+20. A simpler taxi-geography paper would communicate the result better.
+
+For every criticism classify:
+
+FATAL
+MAJOR
+MANAGEABLE
+RESOLVED
+
+Give exact manuscript evidence or a justified revision.
+
+Do NOT add new analyses merely to answer hypothetical reviewers.
+
+Create:
+
+HOSTILE_REVIEW_JTG_FINAL.md
+
+==================================================
+PHASE 34 — ADVERSARIAL INTERPRETATION AUDIT
+
+Separately inspect every strong sentence containing:
+
+* validates
+* predicts
+* improves
+* opportunity
+* usefulness
+* generalizes
+* external
+* robust
+* independent
+* causal
+* optimal
+* better
+
+Check whether the evidence actually supports it.
+
+Create:
+
+JTG_CLAIM_CALIBRATION_AUDIT.md
+
+Required:
+
+NO unsupported strong claim.
+
+==================================================
+PHASE 35 — COVER LETTER
+
+Create a JTG-specific cover letter.
+
+Single-author paper:
+
+use first person singular.
+
+Target:
+
+approximately 550–700 words.
+
+High persuasive energy, but no exaggeration.
+
+The letter must explain:
+
+1. the transport-geographical problem,
+2. why expanding spatial search produces apparent gains,
+3. why internal score improvement is insufficient,
+4. Tokyo search-space finding,
+5. NYC independent realized-pickup result,
+6. Singapore independent vacant-supply result,
+7. distance/walking frontier,
+8. why the paper belongs specifically in JTG,
+9. how the paper addresses the spatial organization of mobility,
+10. public reproducibility,
+11. originality / no concurrent submission,
+12. COI/funding,
+13. standard subscription route if relevant.
+
+Do NOT mention previous rejections unless the portal explicitly requires disclosure.
+
+Do NOT use:
+“We”
+
+Use:
+“I”
+
+Create:
+
+JTG_COVER_LETTER_FINAL.docx
+
+==================================================
+PHASE 36 — COVER LETTER HEAT AUDIT
+
+Apply the established high-priority cover-letter QC.
+
+Evaluate:
+
+* novelty communicated clearly
+* scientific significance
+* why now
+* why JTG
+* why readers care
+* negative findings not hidden
+* cross-city evidence conveyed efficiently
+* no defensive discussion of rejection history
+* no generic “fits the scope” language
+
+Create:
+
+JTG_COVER_LETTER_AUDIT.md
+
+==================================================
+PHASE 37 — HIGHLIGHTS / GRAPHICAL ABSTRACT
+
+Check current JTG requirements.
+
+If Highlights are required:
+
+generate journal-compliant Highlights.
+
+Every highlight must derive from manuscript evidence.
+
+Do NOT use unsupported marketing language.
+
+If graphical abstract is optional:
+
+do not create one unless it materially improves submission.
+
+If required:
+
+generate from existing scientific figures; do not invent new results.
+
+==================================================
+PHASE 38 — FINAL FIXED STANDARD QC
+
+Before GO, run ALL established standard QC.
+
+Do NOT inherit any previous PASS automatically.
+
+Required gates:
+
+1. current journal requirements verified
+2. journal-scope fit
+3. “why of where” / transport-geography audit
+4. one-paper/one-message audit
+5. hostile JTG review
+6. adversarial claim calibration
+7. Semantic Code Audit
+8. canonical provenance audit
+9. hardcoded analytical-number audit
+10. public clean-clone reproduction
+11. public repository security audit
+12. fabrication/hallucination audit
+13. citation ecology
+14. reference existence
+15. DOI/Crossref verification
+16. every bibliography item cited
+17. every in-text citation resolves
+18. citation/reference style compliance
+19. textual-overlap/self-plagiarism risk audit
+20. all figures cited
+21. all tables cited
+22. figure numbering in first-citation order
+23. table numbering in first-citation order
+24. figure numerical consistency
+25. table numerical consistency
+26. manuscript numerical consistency
+27. abstract numerical consistency
+28. cover-letter numerical consistency
+29. p-value retention and correctness
+30. OMML/equation audit
+31. Word style/font audit
+32. visible text black
+33. literal Markdown asterisk count
+34. manual line-break count
+35. tracked changes/comments count
+36. document metadata/anonymity
+37. map/cartographic convention
+38. Data Availability accuracy
+39. AI declaration
+40. COI/funding
+41. Supplement necessity
+42. stale prior-journal artifact audit
+43. manuscript word count
+44. abstract word count
+45. keyword count
+46. final figure-file integrity
+47. final table-file integrity
+48. submission-file manifest
+49. final ZIP hash verification
+50. final clean rebuild after all edits
+
+If any gate fails:
+
+DO NOT declare submission-ready.
+
+==================================================
+PHASE 39 — FINAL REBUILD RULE
+
+After ALL wording and formatting edits:
+
+1. rebuild manuscript
+2. rebuild figures/tables if required
+3. rerun all numerical QC
+4. rerun Word QC
+5. rerun clean package audit
+6. ensure no file changed after QC
+
+The package builder must fail loudly if a submission file differs from the version that passed QC.
+
+==================================================
+PHASE 40 — FINAL DECISION
+
+Use exactly one:
+
+JTG SUBMISSION GO
+
+JTG SUBMISSION CONDITIONAL GO
+
+JTG SUBMISSION NO-GO
+
+GO requires:
+
+* clear transport-geography contribution
+* current journal compliance
+* no unresolved fatal/major scientific issue that prevents submission
+* all standard QC passed
+* public reproduction appropriately documented
+* final package internally consistent
+
+CONDITIONAL GO:
+
+only a clearly identified author/portal action remains.
+
+NO-GO:
+
+use if:
+
+* paper still lacks a transport-geography core,
+* current JTG requirements cannot be met,
+* or a scientific integrity issue emerges.
+
+==================================================
+PHASE 41 — REQUIRED OUTPUTS
+
+Generate at minimum:
+
+1. JTG_CURRENT_REQUIREMENTS.md
+2. JTG_SCOPE_FIT_AUDIT.md
+3. JTG_WHY_OF_WHERE_AUDIT.md
+4. JTG_ONE_MESSAGE_AUDIT.md
+5. JTG_TITLE_AUDIT.md
+6. JTG_WORDCOUNT_AUDIT.md
+7. JTG_CITATION_ECOLOGY_AUDIT.md
+8. JTG_REFERENCE_AUDIT.md
+9. JTG_TEXTUAL_OVERLAP_AUDIT.md
+10. JTG_CARTOGRAPHIC_QC.md
+11. JTG_FIGURE_AUDIT.md
+12. JTG_TABLE_AUDIT.md
+13. JTG_SUPPLEMENT_AUDIT.md
+14. JTG_SEMANTIC_CODE_AUDIT.md
+15. JTG_CANONICAL_NUMERIC_AUDIT.md
+16. JTG_HARDCODE_AUDIT.md
+17. JTG_PVALUE_AUDIT.md
+18. JTG_PUBLIC_CLEAN_CLONE_REPRODUCTION.md
+19. JTG_PUBLIC_REPOSITORY_SECURITY_AUDIT.md
+20. JTG_WORD_FORMAT_QC.md
+21. JTG_EQUATION_AUDIT.md
+22. JTG_STALE_ARTIFACT_AUDIT.md
+23. HOSTILE_REVIEW_JTG_FINAL.md
+24. JTG_CLAIM_CALIBRATION_AUDIT.md
+25. JTG_COVER_LETTER_AUDIT.md
+26. JTG_FINAL_QC_REPORT.md
+27. JTG_FINAL_HANDOFF.txt
+
+Submission files:
+
+28. JTG_MAIN_MANUSCRIPT_FINAL.docx
+29. JTG_MAIN_MANUSCRIPT_FINAL.pdf
+30. JTG_TITLE_PAGE_FINAL.docx if required
+31. JTG_COVER_LETTER_FINAL.docx
+32. separate final figure files as required
+33. editable table file if required
+34. Highlights file if required
+35. JTG_submission_FINAL_LOCKED.zip
+
+==================================================
+PHASE 42 — FINAL HANDOFF
+
+JTG_FINAL_HANDOFF.txt must report:
+
+1. final decision
+2. final title
+3. article type
+4. peer-review mode
+5. main-text word count
+6. abstract word count
+7. keyword count
+8. reference count
+9. final central transport-geography claim
+10. exact “why of where” statement
+11. Tokyo role
+12. NYC role
+13. Singapore role
+14. search-space result
+15. NYC external result
+16. Singapore external result
+17. distance-frontier conclusion
+18. road-hierarchy interpretation
+19. Singapore human-audit status
+20. current JTG citation ecology
+21. hostile-review status
+22. Semantic Code Audit
+23. hardcode audit
+24. canonical numeric audit
+25. p-value audit
+26. clean-clone reproduction
+27. public repository security
+28. textual-overlap risk
+29. cartographic QC
+30. Supplement status
+31. OMML status
+32. literal asterisk count
+33. manual line-break count
+34. visible text color
+35. stale-artifact status
+36. cover-letter audit
+37. subscription/no-APC route
+38. remaining author actions
+39. exact files to upload
+40. exact files NOT to upload
+41. PR URL
+42. final head SHA
+43. merge status
+
+==================================================
+FINAL PRINCIPLE
+
+Do not turn the reconstructed paper back into a generic GIS methods paper merely because JTG accepts geospatial methods.
+
+The paper belongs in Journal of Transport Geography only if its spatial transport question is central:
+
+THE VALUE OF SEARCHING FARTHER DEPENDS ON THE GEOGRAPHY OF REACHABLE MOBILITY OPPORTUNITIES, THE NETWORK THAT CONNECTS THEM, AND WHETHER A SPATIAL SELECTOR IMPROVES INDEPENDENT TRANSPORT OUTCOMES RATHER THAN MERELY ITS OWN SCORE.
+
+Tokyo shows why search itself creates apparent gain.
+
+NYC and Singapore show whether geographically ordered transport information survives beyond that search effect.
+
+The distance frontier shows the mobility cost of accessing that information.
+
+Make the transport-geographical “why of where” explicit throughout.
+
+Proceed autonomously until an evidence-backed JTG SUBMISSION GO / CONDITIONAL GO / NO-GO decision and fully audited submission package are produced.

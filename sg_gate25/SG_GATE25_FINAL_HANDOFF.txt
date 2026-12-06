@@ -1,0 +1,21 @@
+SINGAPORE GATE 2.5 — FINAL HANDOFF
+Decision: SINGAPORE GATE 2.5 GO
+MANUSCRIPT RECONSTRUCTION — GO
+(decision if clean reproduction passes: SINGAPORE GATE 2.5 GO)
+
+Criteria: C1_mechanism_diagnosed=PASS, C2_repair_justified=PASS, C3_pedestrian_feasibility=PASS, C4_hail_feasibility=PASS, C5_supply_validation_survives=PASS, C6_common_sample_agrees=PASS, C7_controls_inferior=PASS, C8_clean_reproduction=PASS, C9_no_fatal_hostile_issue=PASS
+
+Mechanism: Gate 2 attached each segment to ANY walk node within T of its midpoint and let the origin's shortest path choose; the chosen node was often on an opposite carriageway, cross street or next segment.
+Audit (188 links, single AI rater): flagged selected links truly invalid 45/50; unflagged selected invalid 4/25; flagged origin links truly invalid 21/38.
+Repair: on-segment access, or separately mapped sidewalk without crossing/barrier/grade conflict; cost includes walk to the segment midpoint; hail set H. Rejects 121/122 audited invalid links (in-sample).
+
+Net improvement (P[improve]-P[worse]), 100/200/300/500 m, 95% CI:
+  Gate 2 original: 0.191 [0.155, 0.213] | 0.269 [0.227, 0.292] | 0.324 [0.281, 0.347] | 0.408 [0.371, 0.435]
+  Repaired primary: 0.116 [0.086, 0.140] | 0.262 [0.215, 0.284] | 0.367 [0.314, 0.390] | 0.374 [0.330, 0.406]
+  Common sample repaired - Gate 2: -0.090 [-0.111, -0.062], -0.031 [-0.057, -0.006], 0.010 [-0.020, 0.033], -0.068 [-0.098, -0.038]
+  Random expectation (repaired): 0.010, 0.022, 0.020, 0.020; permutation p global 0.002, 0.002, 0.002, 0.002, within-subzone 0.002, 0.002, 0.002, 0.002
+  Tolerance 10/25 m: STABLE/STABLE; H0: STABLE
+
+Unchanged: proxy, scores, origin sample, outcome (taxis within 100 m of midpoint), observation window, aggregation, bootstrap, radii.
+Claim boundary: available taxi supply only; not demand, waiting time, hail success or completed trips; not pooled with NYC.
+Not done: manuscript (not touched). PRs: #921 https://github.com/bougtoir/wip/pull/921, #922 https://github.com/bougtoir/wip/pull/922, #923 https://github.com/bougtoir/wip/pull/923, #924 https://github.com/bougtoir/wip/pull/924, #925 https://github.com/bougtoir/wip/pull/925 (base of this branch).

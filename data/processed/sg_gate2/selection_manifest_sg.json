@@ -1,0 +1,756 @@
+{
+ "stage": "SG Gate 2 B selection (outcome-blind)",
+ "created_utc": "2026-12-05T04:25:33+00:00",
+ "seed": 42,
+ "n_perm": 500,
+ "tolerances_m": [
+  10,
+  15,
+  25
+ ],
+ "primary_tol_m": 15,
+ "n_origins": 2000,
+ "n_candidates": 2290,
+ "spacing_m": 10,
+ "radii": [
+  100,
+  200,
+  300,
+  500
+ ],
+ "periods": [
+  "weekday_08",
+  "weekday_13",
+  "weekday_17",
+  "weekday_21",
+  "weekday_23",
+  "weekend_08",
+  "weekend_13",
+  "weekend_17",
+  "weekend_21",
+  "weekend_23"
+ ],
+ "walk_cutoff_m": 500,
+ "inputs_sha256": {
+  "segments_sg.parquet": "18f4eecd304f8f4f511d4ed8077775add9b0a2fe1407706388cc2af4437e0ec6",
+  "origin_eid.npy": "48d34cb6b044793ba0a8953eb3ece7f9e649628e6e270c77fc788d9f2a1bb596",
+  "study_polygon.geojson": "ccb7c228b9521816896f5227e704b4845cb962bdcff89c12432b549e7c43f788"
+ },
+ "representation": {
+  "10": {
+   "n_origins": 2000,
+   "attached_origins": 1835,
+   "unattached_origins": 165,
+   "origin_attach_rate": 0.9175,
+   "origin_attach_m": {
+    "median": 2.8827985177046105,
+    "p90": 6.215621036014342,
+    "p95": 7.819399692152808,
+    "max": 9.99062045282042
+   },
+   "n_candidates": 2290,
+   "candidate_ever_eligible": 2107,
+   "candidate_ever_eligible_share": 0.9200873362445415,
+   "candidates_in_any_decision_set": 2107,
+   "useg_represented": 1744,
+   "useg_total": 1920,
+   "candidate_nearest_node_m": {
+    "median": 2.857800254275957,
+    "p90": 6.190951393058028,
+    "p95": 7.741818063883095,
+    "max": 9.99062045282042
+   },
+   "decision_link_leg_m": {
+    "median": 7.175322724151134,
+    "p90": 9.620413440264286,
+    "p95": 9.810181999990876,
+    "max": 9.995492764751626
+   },
+   "selected_link_leg_m": {
+    "median": 7.276983727942966,
+    "p90": 9.591820828895216,
+    "p95": 9.797974503414009,
+    "max": 9.995492764751626
+   },
+   "n_decision_entries": 129014,
+   "n_distinct_links": 6744,
+   "max_candidates": 164,
+   "plausibility_entry_share": {
+    "crosses_street": 0.08034011812671493,
+    "crosses_divided_highway": 0.004247601035546529,
+    "crosses_same_name_carriageway": 0.03021377524919776,
+    "leaves_study_area": 0.0028291503247709552,
+    "nonadjacent_street": 0.039034523385058986,
+    "implausible": 0.10343063543491404
+   },
+   "plausibility_selected_share": {
+    "crosses_street": 0.05583109404990403,
+    "crosses_divided_highway": 0.005973128598848369,
+    "crosses_same_name_carriageway": 0.01690595009596929,
+    "leaves_study_area": 0.003040307101727447,
+    "nonadjacent_street": 0.03969289827255278,
+    "implausible": 0.07570057581573897
+   },
+   "n_selected_relocations": 65125,
+   "candidate_not_on_walk_edge_share_2m": 0.19743711438063596,
+   "k_alt_mean": {
+    "100": 5.893732970027248,
+    "200": 15.148773841961853,
+    "300": 28.699182561307904,
+    "500": 69.30735694822889
+   },
+   "seconds": 155.8
+  },
+  "15": {
+   "n_origins": 2000,
+   "attached_origins": 1930,
+   "unattached_origins": 70,
+   "origin_attach_rate": 0.965,
+   "origin_attach_m": {
+    "median": 3.0877982940353736,
+    "p90": 7.694089118610478,
+    "p95": 9.954374811014935,
+    "max": 14.945923018457972
+   },
+   "n_candidates": 2290,
+   "candidate_ever_eligible": 2214,
+   "candidate_ever_eligible_share": 0.9668122270742358,
+   "candidates_in_any_decision_set": 2214,
+   "useg_represented": 1850,
+   "useg_total": 1920,
+   "candidate_nearest_node_m": {
+    "median": 3.0392578269287327,
+    "p90": 7.517765373021444,
+    "p95": 9.913860899257399,
+    "max": 14.945923018457972
+   },
+   "decision_link_leg_m": {
+    "median": 11.845799117180569,
+    "p90": 14.465215253082873,
+    "p95": 14.747101799411565,
+    "max": 14.998575473756002
+   },
+   "selected_link_leg_m": {
+    "median": 12.058593022595518,
+    "p90": 14.470689859439794,
+    "p95": 14.719001195509625,
+    "max": 14.99157338182642
+   },
+   "n_decision_entries": 144592,
+   "n_distinct_links": 10339,
+   "max_candidates": 169,
+   "plausibility_entry_share": {
+    "crosses_street": 0.1717937368595773,
+    "crosses_divided_highway": 0.01204769281841319,
+    "crosses_same_name_carriageway": 0.06532173287595441,
+    "leaves_study_area": 0.0030015491866769947,
+    "nonadjacent_street": 0.0739045037069824,
+    "implausible": 0.20325467522407878
+   },
+   "plausibility_selected_share": {
+    "crosses_street": 0.10939198078133043,
+    "crosses_divided_highway": 0.017674312188983583,
+    "crosses_same_name_carriageway": 0.031730824229251275,
+    "leaves_study_area": 0.002173540010295716,
+    "nonadjacent_street": 0.06490590859692273,
+    "implausible": 0.14445461305267976
+   },
+   "n_selected_relocations": 69932,
+   "candidate_not_on_walk_edge_share_2m": 0.23622402890695574,
+   "k_alt_mean": {
+    "100": 6.515025906735751,
+    "200": 16.456476683937822,
+    "300": 30.86424870466321,
+    "500": 73.9181347150259
+   },
+   "seconds": 159.9
+  },
+  "25": {
+   "n_origins": 2000,
+   "attached_origins": 1949,
+   "unattached_origins": 51,
+   "origin_attach_rate": 0.9745,
+   "origin_attach_m": {
+    "median": 3.1450340809435313,
+    "p90": 8.064085496054519,
+    "p95": 10.34262643032821,
+    "max": 24.810828037405383
+   },
+   "n_candidates": 2290,
+   "candidate_ever_eligible": 2234,
+   "candidate_ever_eligible_share": 0.9755458515283842,
+   "candidates_in_any_decision_set": 2234,
+   "useg_represented": 1870,
+   "useg_total": 1920,
+   "candidate_nearest_node_m": {
+    "median": 3.071605695306123,
+    "p90": 7.866428059093874,
+    "p95": 10.301090674843605,
+    "max": 24.810828037405383
+   },
+   "decision_link_leg_m": {
+    "median": 21.552558044115298,
+    "p90": 24.408189810943945,
+    "p95": 24.698091981456866,
+    "max": 24.99992660533134
+   },
+   "selected_link_leg_m": {
+    "median": 21.57199352430663,
+    "p90": 24.386918030844523,
+    "p95": 24.671806796935734,
+    "max": 24.995981372291173
+   },
+   "n_decision_entries": 154689,
+   "n_distinct_links": 13583,
+   "max_candidates": 180,
+   "plausibility_entry_share": {
+    "crosses_street": 0.31088829845690386,
+    "crosses_divided_highway": 0.019122238814653917,
+    "crosses_same_name_carriageway": 0.13339668625435552,
+    "leaves_study_area": 0.004964800341330023,
+    "nonadjacent_street": 0.16008248808900438,
+    "implausible": 0.3474907718066572
+   },
+   "plausibility_selected_share": {
+    "crosses_street": 0.2790022399823014,
+    "crosses_divided_highway": 0.023962279804208956,
+    "crosses_same_name_carriageway": 0.11858079146041316,
+    "leaves_study_area": 0.009015237410469843,
+    "nonadjacent_street": 0.16123724454522828,
+    "implausible": 0.3243273139570255
+   },
+   "n_selected_relocations": 72322,
+   "candidate_not_on_walk_edge_share_2m": 0.2430617726051925,
+   "k_alt_mean": {
+    "100": 7.7106208311954845,
+    "200": 18.317598768599282,
+    "300": 33.6069779374038,
+    "500": 78.36839404822986
+   },
+   "seconds": 154.8
+  }
+ },
+ "worst_implausible_selected_links": {
+  "10": [
+   {
+    "cand": 859,
+    "useg": "621083492_5817288340_0.0",
+    "highway": "secondary",
+    "name": "McCallum Street",
+    "cand_lonlat": [
+     103.84843359999999,
+     1.27905445
+    ],
+    "node_lonlat": [
+     103.84849558038077,
+     1.279119764753705
+    ],
+    "leg_m": 9.985388234169273,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 1790,
+    "useg": "4745272381_4745441756_0.0",
+    "highway": "secondary",
+    "name": "Maxwell Road",
+    "cand_lonlat": [
+     103.84521205,
+     1.27900755
+    ],
+    "node_lonlat": [
+     103.84513584999999,
+     1.27895995
+    ],
+    "leg_m": 9.980144883990349,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 1545,
+    "useg": "4602210046_4732548617_0.0",
+    "highway": "secondary",
+    "name": "Jalan Sultan",
+    "cand_lonlat": [
+     103.8616698,
+     1.30248945
+    ],
+    "node_lonlat": [
+     103.8616255,
+     1.302411025
+    ],
+    "leg_m": 9.9729843022491,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 323,
+    "useg": "237170380_237170391_0.0",
+    "highway": "primary",
+    "name": "New Bridge Road",
+    "cand_lonlat": [
+     103.84611695000001,
+     1.2873329999999998
+    ],
+    "node_lonlat": [
+     103.84605900309711,
+     1.2872642787889832
+    ],
+    "leg_m": 9.964724137020793,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": true,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 1894,
+    "useg": "233801222_5243492222_0.0",
+    "highway": "secondary",
+    "name": "Middle Road",
+    "cand_lonlat": [
+     103.85236505,
+     1.2997797
+    ],
+    "node_lonlat": [
+     103.8523951,
+     1.2996948
+    ],
+    "leg_m": 9.962921183891295,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 1153,
+    "useg": "60662451_1687936700_0.0",
+    "highway": "primary",
+    "name": "Newton Circus",
+    "cand_lonlat": [
+     103.83943551961296,
+     1.3127544009830099
+    ],
+    "node_lonlat": [
+     103.83950338627268,
+     1.312812838271354
+    ],
+    "leg_m": 9.93856205392639,
+    "crosses_street": true,
+    "crosses_divided_highway": true,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": true,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 1259,
+    "useg": "1864383395_4598515847_0.0",
+    "highway": "primary",
+    "name": "River Valley Road",
+    "cand_lonlat": [
+     103.83766539464247,
+     1.2955630288220028
+    ],
+    "node_lonlat": [
+     103.83765113183854,
+     1.2956517557468141
+    ],
+    "leg_m": 9.935493117892321,
+    "crosses_street": false,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   },
+   {
+    "cand": 2252,
+    "useg": "11465244446_12615243874_0.0",
+    "highway": "tertiary",
+    "name": "Marina South Avenue",
+    "cand_lonlat": [
+     103.8656369,
+     1.2784678999999999
+    ],
+    "node_lonlat": [
+     103.86572125846286,
+     1.2784395879912924
+    ],
+    "leg_m": 9.896291498834541,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   }
+  ],
+  "15": [
+   {
+    "cand": 945,
+    "useg": "237055115_1318544659_0.0",
+    "highway": "secondary",
+    "name": "Maxwell Road",
+    "cand_lonlat": [
+     103.84718671340711,
+     1.276882463336506
+    ],
+    "node_lonlat": [
+     103.84706919999999,
+     1.2768161666666666
+    ],
+    "leg_m": 14.99157338182642,
+    "crosses_street": false,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   },
+   {
+    "cand": 241,
+    "useg": "235071053_1538307293_0.0",
+    "highway": "primary",
+    "name": "Republic Boulevard",
+    "cand_lonlat": [
+     103.86268805,
+     1.29708475
+    ],
+    "node_lonlat": [
+     103.86269708474157,
+     1.297219927106759
+    ],
+    "leg_m": 14.97626941236674,
+    "crosses_street": true,
+    "crosses_divided_highway": true,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 1356,
+    "useg": "2596273193_2596273195_0.0",
+    "highway": "secondary",
+    "name": "Marina Gardens Drive",
+    "cand_lonlat": [
+     103.87016640145112,
+     1.2792058020650487
+    ],
+    "node_lonlat": [
+     103.87020246616939,
+     1.27907528914733
+    ],
+    "leg_m": 14.974819764277871,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": true,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 488,
+    "useg": "246800406_1633162341_0.0",
+    "highway": "primary",
+    "name": "Finlayson Green",
+    "cand_lonlat": [
+     103.8510462063009,
+     1.282595991932565
+    ],
+    "node_lonlat": [
+     103.85105270845368,
+     1.2827310757688224
+    ],
+    "leg_m": 14.949691248500661,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 500,
+    "useg": "246800771_5809892935_0.0",
+    "highway": "secondary",
+    "name": "South Bridge Road",
+    "cand_lonlat": [
+     103.84451535241475,
+     1.281001966612271
+    ],
+    "node_lonlat": [
+     103.84450955487844,
+     1.2808668595476642
+    ],
+    "leg_m": 14.948665949415634,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": true,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 382,
+    "useg": "240686919_6438089513_0.0",
+    "highway": "primary",
+    "name": "Orchard Road",
+    "cand_lonlat": [
+     103.83751845,
+     1.3019279
+    ],
+    "node_lonlat": [
+     103.83739427828822,
+     1.3018763627404057
+    ],
+    "leg_m": 14.947502038848809,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 191,
+    "useg": "206833639_233432379_0.0",
+    "highway": "primary",
+    "name": "Bras Basah Road",
+    "cand_lonlat": [
+     103.8519603,
+     1.2959824
+    ],
+    "node_lonlat": [
+     103.8520916,
+     1.2959545
+    ],
+    "leg_m": 14.93451972174614,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 1659,
+    "useg": "4724570673_5282854973_0.0",
+    "highway": "primary",
+    "name": "Marina Boulevard",
+    "cand_lonlat": [
+     103.85348072084872,
+     1.281220209291044
+    ],
+    "node_lonlat": [
+     103.85340294124373,
+     1.281110116460459
+    ],
+    "leg_m": 14.934222415451016,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   }
+  ],
+  "25": [
+   {
+    "cand": 2106,
+    "useg": "4724923626_7097470164_0.0",
+    "highway": "secondary",
+    "name": "Maxwell Road",
+    "cand_lonlat": [
+     103.84628505,
+     1.27768045
+    ],
+    "node_lonlat": [
+     103.84648845,
+     1.2775845499999998
+    ],
+    "leg_m": 24.995981372291173,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": true,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   },
+   {
+    "cand": 554,
+    "useg": "247749636_7170940589_0.0",
+    "highway": "residential",
+    "name": "Claymore Hill",
+    "cand_lonlat": [
+     103.83123909111767,
+     1.306957004336978
+    ],
+    "node_lonlat": [
+     103.83114012996819,
+     1.3067540950860603
+    ],
+    "leg_m": 24.9876973115191,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": true,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 2020,
+    "useg": "246806303_6552271865_0.0",
+    "highway": "primary",
+    "name": "Cross Street",
+    "cand_lonlat": [
+     103.84737820000001,
+     1.2828803999999998
+    ],
+    "node_lonlat": [
+     103.8474447,
+     1.2830963
+    ],
+    "leg_m": 24.986787949831196,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   },
+   {
+    "cand": 936,
+    "useg": "1275666714_1790124158_0.0",
+    "highway": "primary",
+    "name": "Clemenceau Avenue",
+    "cand_lonlat": [
+     103.84301840203352,
+     1.2916867794913363
+    ],
+    "node_lonlat": [
+     103.84281899999999,
+     1.2915830499999998
+    ],
+    "leg_m": 24.979019938855657,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": true,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   },
+   {
+    "cand": 1732,
+    "useg": "311763744_4738159974_0.0",
+    "highway": "primary",
+    "name": "Serangoon Road",
+    "cand_lonlat": [
+     103.85446825986871,
+     1.3105877432595023
+    ],
+    "node_lonlat": [
+     103.85468552709152,
+     1.3105313913572247
+    ],
+    "leg_m": 24.969528416598497,
+    "crosses_street": false,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": true,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 62,
+    "useg": "74375784_243214238_0.0",
+    "highway": "primary",
+    "name": "Paterson Hill",
+    "cand_lonlat": [
+     103.83006660000001,
+     1.2993185999999999
+    ],
+    "node_lonlat": [
+     103.8298529,
+     1.2992499
+    ],
+    "leg_m": 24.966057308224617,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": true,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   },
+   {
+    "cand": 54,
+    "useg": "74371529_1704227665_0.0",
+    "highway": "primary",
+    "name": "Orchard Boulevard",
+    "cand_lonlat": [
+     103.8299080858683,
+     1.3043816793024083
+    ],
+    "node_lonlat": [
+     103.8298653,
+     1.3041601
+    ],
+    "leg_m": 24.951941983310622,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 83,
+    "useg": "74442029_11359537763_0.0",
+    "highway": "primary",
+    "name": "River Valley Road",
+    "cand_lonlat": [
+     103.8441966,
+     1.29261425
+    ],
+    "node_lonlat": [
+     103.84438704244633,
+     1.2927333406878734
+    ],
+    "leg_m": 24.950207464449498,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": true,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   }
+  ]
+ },
+ "sha256": {
+  "perm_t10.npy": "663315c49969fbbc805bd735863d239bcdcce4844277534fd1dc7d7e13627c01",
+  "permzone_t10.npy": "5bf99ae3d54e78e8d9a45ba4f6b51ae823be7690e6afacb98c0841afb3e10ff8",
+  "sel_t10.npz": "66a43e8982d2787d30cdeac32a255b4a8f19fd8cd46e35eb7e84e44d03b5e064",
+  "perm_t15.npy": "856433ae1e113dbb424a09f85b59fcc257a575f5d52ee31c741978961345d401",
+  "permzone_t15.npy": "7fdd9c88770e194c38819ca2b045f7b8b9e995656dfae5d9bcf20d560d2fc8f8",
+  "sel_t15.npz": "b2d04f834c91973b7d34587a35f94ecef06433825bb4bb16cdf0e1c048006055",
+  "perm_t25.npy": "84275a723887bcddd4aaac428d3a2b663201f3275a6b8c87e40acd00b26b8504",
+  "permzone_t25.npy": "d91f6ac72451265862ac7833d58984a4a395fa0cf1e0fce9c854f29c5ad57168",
+  "sel_t25.npz": "3b8569768101bcbc2a8ae277e66493f177f9fa0bdcea167fbd0ab7a5d101e338"
+ }
+}

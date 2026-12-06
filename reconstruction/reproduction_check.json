@@ -1,0 +1,30 @@
+{
+ "analysis/manuscript_reconstruction_canonical_results.json": {
+  "values_compared": 2143,
+  "differences": 0,
+  "examples": []
+ },
+ "reconstruction/data/tokyo_kcount.json": {
+  "values_compared": 34,
+  "differences": 0,
+  "examples": []
+ },
+ "reconstruction/manuscript_value_trace.json": {
+  "values_compared": 1238,
+  "differences": 0,
+  "examples": []
+ },
+ "reconstruction/lit/crossref_verified.json": {
+  "values_compared": 1639,
+  "differences": 0,
+  "examples": []
+ },
+ "reconstruction/manuscript_qc_results.json": {
+  "values_compared": 92,
+  "differences": 0,
+  "examples": []
+ },
+ "figures_sha256_equal": true,
+ "plain_text_identical": true,
+ "verdict": "PASS"
+}

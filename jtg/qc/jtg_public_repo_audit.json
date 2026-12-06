@@ -1,0 +1,114 @@
+{
+ "audited_utc": "2026-12-06T12:54:00Z",
+ "url": "https://github.com/bougtoir/street-hail-taxi-accessibility",
+ "public_api_private_flag": null,
+ "visibility": null,
+ "api_error": "HTTP Error 403: rate limit exceeded",
+ "logged_out_web_status": 200,
+ "logged_out_clone": true,
+ "head": "8d7103940976e22e627f7d5ce484b3201f766fb5 2026-12-06T11:09:11Z sync: devin/1790678085-street-hail-taxi (subdir: street-hail-taxi)",
+ "n_files": 1481,
+ "license_present": true,
+ "readme_present": true,
+ "readme_describes_jtg_article": true,
+ "required_content_present": {
+  "manuscript builder": true,
+  "canonical registry (JTG article)": true,
+  "JTG build wrapper": true,
+  "NYC external validation code/results": true,
+  "Singapore supply validation code/results": true,
+  "Singapore geometry repair": true,
+  "human geometry audit": true
+ },
+ "acquisition_ledgers": 16,
+ "secret_pattern_hits": [],
+ "private_paths": [],
+ "review_links": [
+  [
+   "FINAL_HANDOFF_IJGIS_FINAL_v2.txt",
+   "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+  ],
+  [
+   "IJGIS_ANON_GITHUB_EXTERNAL_VIEW_AUDIT.md",
+   "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+  ],
+  [
+   "IJGIS_ANON_GITHUB_FEASIBILITY.md",
+   "https://anonymous.4open.science/r/<id>`;"
+  ],
+  [
+   "IJGIS_DATA_CODE_AVAILABILITY_PLAN.md",
+   "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+  ],
+  [
+   "IJGIS_FIGSHARE_PRIVATE_LINK_AUDIT.md",
+   "https://zenodo.org/records/24106479/files/IJGIS_ANON_REVIEW_"
+  ],
+  [
+   "IJGIS_FINAL_ANONYMITY_AUDIT_v2.md",
+   "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+  ],
+  [
+   "IJGIS_FINAL_ANONYMITY_AUDIT_v2.md",
+   "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+  ],
+  [
+   "IJGIS_FINAL_QC_REPORT_v3.md",
+   "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+  ],
+  [
+   "data/raw/anon_github/acquisition_ledger.jsonl",
+   "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+  ],
+  [
+   "data/raw/anon_github/acquisition_ledger.jsonl",
+   "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+  ],
+  [
+   "data/raw/anon_github/acquisition_ledger.jsonl",
+   "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+  ],
+  [
+   "data/raw/anon_github/acquisition_ledger.jsonl",
+   "https://anonymous.4open.science/api/repo/anonymous-spatial-p"
+  ],
+  [
+   "data/raw/anon_github/acquisition_ledger.jsonl",
+   "https://anonymous.4open.science/api/repo/anonymous-spatial-p"
+  ],
+  [
+   "data/raw/anon_github/acquisition_ledger.jsonl",
+   "https://anonymous.4open.science/api/repo/anonymous-spatial-p"
+  ],
+  [
+   "data/raw/anon_github/acquisition_ledger.jsonl",
+   "https://anonymous.4open.science/robots.txt"
+  ],
+  [
+   "data/raw/anon_github/acquisition_ledger.jsonl",
+   "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+  ],
+  [
+   "data/raw/anon_github/acquisition_ledger.jsonl",
+   "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+  ],
+  [
+   "data/raw/anon_github/acquisition_ledger.jsonl",
+   "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+  ],
+  [
+   "data/raw/anon_github/acquisition_ledger.jsonl",
+   "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+  ],
+  [
+   "data/raw/anon_github/acquisition_ledger.jsonl",
+   "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+  ]
+ ],
+ "n_review_links": 100,
+ "master_exclude_map": "data/raw/journal data/raw/zenodo_review",
+ "publicly_accessible": true,
+ "security_pass": true,
+ "content_pass": true,
+ "pass": true
+}

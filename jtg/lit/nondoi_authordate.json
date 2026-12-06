@@ -1,0 +1,44 @@
+{
+ "openshaw1984": {
+  "cite": "Openshaw",
+  "year": "1984",
+  "url": null,
+  "ref": "Openshaw, S., {YEAR}. The Modifiable Areal Unit Problem. Concepts and Techniques in Modern Geography 38. Geo Books, Norwich."
+ },
+ "osm": {
+  "cite": "OpenStreetMap contributors",
+  "year": "2026",
+  "url": "https://www.openstreetmap.org/copyright",
+  "ref": "[dataset] OpenStreetMap contributors, {YEAR}. OpenStreetMap. Open Database License. https://www.openstreetmap.org (historical snapshots retrieved through the Overpass API and OSMnx; accessed 5 December 2026)."
+ },
+ "monitor": {
+  "cite": "Tokyo Taxi Center",
+  "year": "2024",
+  "url": "https://www.tokyo-tc.or.jp/center/uploads/monitor_2024.pdf",
+  "ref": "Tokyo Taxi Center, {YEAR}. Taxi User Monitor Survey: FY2023 Tabulation Report. Tokyo Taxi Center, Tokyo. https://www.tokyo-tc.or.jp/center/uploads/monitor_2024.pdf (accessed 5 December 2026)."
+ },
+ "nlni": {
+  "cite": "Ministry of Land, Infrastructure, Transport and Tourism",
+  "year": "2023",
+  "url": "https://nlftp.mlit.go.jp/ksj/",
+  "ref": "[dataset] Ministry of Land, Infrastructure, Transport and Tourism, Japan, {YEAR}. National Land Numerical Information: Railway Data (N02), FY2023. https://nlftp.mlit.go.jp/ksj/ (accessed 5 December 2026)."
+ },
+ "tlc": {
+  "cite": "New York City Taxi and Limousine Commission",
+  "year": "2016",
+  "url": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+  "ref": "[dataset] New York City Taxi and Limousine Commission, {YEAR}. TLC Trip Record Data: Yellow Taxi Trip Records, April and June 2016. NYC Open Data. https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page (accessed 5 December 2026)."
+ },
+ "sgtaxi": {
+  "cite": "Land Transport Authority",
+  "year": "2026a",
+  "url": "https://api.data.gov.sg/v1/transport/taxi-availability",
+  "ref": "[dataset] Land Transport Authority, Singapore, {YEAR}. Taxi Availability (real-time application programming interface). data.gov.sg, Singapore Open Data Licence. https://api.data.gov.sg/v1/transport/taxi-availability (snapshots for November 2026; accessed 5 December 2026)."
+ },
+ "lta": {
+  "cite": "Land Transport Authority",
+  "year": "2026b",
+  "url": "https://www.lta.gov.sg/content/ltagov/en/getting_around/point_to_point_transport_and_cross_border_services/getting_a_ride.html",
+  "ref": "Land Transport Authority, Singapore, {YEAR}. Getting a Ride. https://www.lta.gov.sg/content/ltagov/en/getting_around/point_to_point_transport_and_cross_border_services/getting_a_ride.html (accessed 6 December 2026)."
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "source": "https://github.com/bougtoir/street-hail-taxi-accessibility",
+ "excluded_paths": "as published",
+ "jtg/build/JTG_MANUSCRIPT_PLAIN.txt": true,
+ "jtg/build/manuscript_value_trace.json": true,
+ "jtg/build/final/JTG_FINAL_MANUSCRIPT_PLAIN.txt": true,
+ "figures_sha256_equal": true,
+ "registry_sha256_equal": true,
+ "raw_data_present_in_public_state": false,
+ "verdict": "PASS"
+}

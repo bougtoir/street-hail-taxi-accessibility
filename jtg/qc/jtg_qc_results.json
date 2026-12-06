@@ -1,0 +1,664 @@
+{
+ "word_format": {
+  "pass": true,
+  "files": {
+   "JTG_MANUSCRIPT.docx": {
+    "runs": 406,
+    "non_tnr": [],
+    "non_black": [],
+    "breaks_in_runs": 0,
+    "w_br": 0,
+    "comments_part": false,
+    "tracked_changes": 0,
+    "asterisks": false,
+    "core_author": "",
+    "core_last_modified_by": ""
+   },
+   "JTG_TITLE_PAGE.docx": {
+    "runs": 12,
+    "non_tnr": [],
+    "non_black": [],
+    "breaks_in_runs": 0,
+    "w_br": 0,
+    "comments_part": false,
+    "tracked_changes": 0,
+    "asterisks": false,
+    "core_author": "",
+    "core_last_modified_by": ""
+   },
+   "JTG_highlights.docx": {
+    "runs": 6,
+    "non_tnr": [],
+    "non_black": [],
+    "breaks_in_runs": 0,
+    "w_br": 0,
+    "comments_part": false,
+    "tracked_changes": 0,
+    "asterisks": false,
+    "core_author": "",
+    "core_last_modified_by": ""
+   },
+   "JTG_COVER_LETTER_FINAL.docx": {
+    "runs": 13,
+    "non_tnr": [],
+    "non_black": [],
+    "breaks_in_runs": 0,
+    "w_br": 0,
+    "comments_part": false,
+    "tracked_changes": 0,
+    "asterisks": false,
+    "core_author": "",
+    "core_last_modified_by": ""
+   },
+   "JTG_TABLES_EDITABLE.docx": {
+    "runs": 191,
+    "non_tnr": [],
+    "non_black": [],
+    "breaks_in_runs": 0,
+    "w_br": 0,
+    "comments_part": false,
+    "tracked_changes": 0,
+    "asterisks": false,
+    "core_author": "",
+    "core_last_modified_by": ""
+   }
+  }
+ },
+ "omml_equations": {
+  "pass": true,
+  "oMath": 50,
+  "display_equations": {
+   "selection": 1,
+   "kk1": 2,
+   "detour": 3,
+   "net": 4
+  },
+  "equation_images": 0
+ },
+ "markdown_artifacts": {
+  "pass": true
+ },
+ "figures_cited_and_ordered": {
+  "pass": true,
+  "captions": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "first_citation_order": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "tables_cited_and_ordered": {
+  "pass": true,
+  "captions": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "first_citation_order": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "inline_figures": {
+  "pass": true,
+  "pictures": 6
+ },
+ "references": {
+  "pass": true,
+  "n_reference_entries": 58,
+  "n_cited_keys": 58,
+  "doi_refs": 51,
+  "non_doi_refs": [
+   "sgtaxi",
+   "lta",
+   "nlni",
+   "tlc",
+   "openshaw1984",
+   "osm",
+   "monitor"
+  ],
+  "duplicate_dois": [],
+  "doi_missing_from_list": [],
+  "crossref_not_ok": [],
+  "unresolvable_citations": [],
+  "uncited_entries": [],
+  "citation_units": 78
+ },
+ "reference_corrections": {
+  "pass": true,
+  "keys_with_correction_cited": [
+   "simonsohn2020",
+   "barrington2017"
+  ]
+ },
+ "hardcoded_numbers": {
+  "pass": true,
+  "registry_values_rendered": 244,
+  "explained_constants": {
+   "83": "analytical illustration 5/6",
+   "98": "analytical illustration 50/51",
+   "501": "number of permutations plus one (p-value denominator)",
+   "95": "confidence level",
+   "0.002": "smallest attainable permutation p (1/501), Section 3.8"
+  },
+  "unexplained": [],
+  "explained_hits": [
+   [
+    "83",
+    "of origins that self-improve is already 83%; with 50 it is 98%."
+   ],
+   [
+    "98",
+    "f-improve is already 83%; with 50 it is 98%. Because k is set b"
+   ],
+   [
+    "95",
+    "e same improvement.   In Tokyo and NYC, 95% confidence interval"
+   ],
+   [
+    "501",
+    "ues are one-sided, (1+#{null≥observed})/501; the smallest attai"
+   ],
+   [
+    "95",
+    "Tokyo k/(k + 1) | Tokyo observed share [95% CI] | Tokyo permuta"
+   ],
+   [
+    "95",
+    "n increased the frozen COMB score, with 95% origin-clustered bo"
+   ],
+   [
+    "95",
+    "d 27.8%. The net improvement was 0.176 (95% CI [0.148, 0.202]) "
+   ],
+   [
+    "95",
+    " m was 0.53 pickups per hour per 100 m (95% CI [0.40, 0.65]). A"
+   ],
+   [
+    "95",
+    "026, repaired geometry). Error bars are 95% bootstrap intervals"
+   ],
+   [
+    "95",
+    "earch radius. Radius | Net improvement [95% CI] | Random feasib"
+   ],
+   [
+    "95",
+    " was better at 300 m (difference 0.079, 95% CI [0.035, 0.118]) "
+   ]
+  ]
+ },
+ "canonical_provenance": {
+  "pass": true,
+  "trace_items": 244,
+  "trace_mismatches": [],
+  "cover_letter_values": 6,
+  "cover_mismatches": []
+ },
+ "p_values": {
+  "pass": true,
+  "jtg": [
+   "p = 0.002",
+   "p = 1.000",
+   "p-values between 0.002 and 0.086",
+   "p = 1.000",
+   "p = 0.002",
+   "p = 0.002",
+   "p = 0.002"
+  ],
+  "reconstruction": [
+   "p = 1.000",
+   "p-values between 0.002 and 0.086",
+   "p = 1.000",
+   "p = 0.002",
+   "p = 0.002",
+   "p = 0.002"
+  ],
+  "removed": []
+ },
+ "anonymity": {
+  "pass": true,
+  "docx_text_hits": [],
+  "pdf_text_hits": [],
+  "package_xml_hits": [],
+  "png_metadata_hits": [],
+  "pdf_info_hits": [],
+  "acknowledgments_section": false,
+  "core_author": "",
+  "title_page_has_author": true
+ },
+ "stale_or_forbidden_wording": {
+  "pass": true,
+  "hits": {
+   "reference standard": [],
+   "ground truth": [],
+   "gold standard": [],
+   "confirms that the selector works": [],
+   "superseded": [],
+   "replication (as city role)": [
+    "y urban transport outcomes rather than as nominal replications.  The paper makes four contributions. It show"
+   ],
+   "old journals": [],
+   "submission history": [],
+   "novelty: standard tests combined": [],
+   "robotaxi/safety speculation": [],
+   "numbered citation": []
+  }
+ },
+ "claim_words": {
+  "pass": true,
+  "counts": {
+   "validat": 15,
+   "predict": 4,
+   "improv": 59,
+   "opportunit": 4,
+   "useful": 6,
+   "generali": 0,
+   "external": 35,
+   "robust": 5,
+   "independent": 16,
+   "causal": 4,
+   "optimal": 1,
+   "better": 9
+  },
+  "sentences": {
+   "validat": [
+    "Search-space effects and external validation in street-hail relocation: evidence from Tokyo, New York City and Singapore  Abstract  Mobility decision-support tools rank the locations a traveler can reach and recommend the best one.",
+    "external validation;",
+    "Spatial prediction models that look accurate under random validation often perform poorly against spatially independent data (Roberts et al., 2017;",
+    "Level 4 is independent outcome validation: chosen locations are better on a transport outcome that was not used to build, tune or select the score.",
+    "Validation research in other fields draws the same line between internal checks and external tests in new settings (Altman and Royston, 2000;",
+    "27,887 hail-feasible segments | Usefulness beyond the score NYC | External validation (Level 4) | Realized yellow-taxi pickups per hour per 100 m of street | June 2016 (April 2016 as second month) | 2,000 origins;",
+    "waiting time Singapore | External validation (Level 4) | Vacant taxis within 100 m of the segment midpoint | November 2026 | 1,620 origins;",
+    "3.4 NYC realized-pickup external validation  The NYC study area was the Manhattan yellow-cab zone south of East 96th Street and West 110th Street (51 Taxi and Limousine Commission (TLC) taxi zones, 36.2 km²), with the proxy built on an OSM snapshot dated 15 June 2016.",
+    "3.5 Singapore vacant-supply external validation  The Singapore study area was the Urban Redevelopment Authority Central Area, with an OSM snapshot dated 15 November 2026.",
+    "4.3 NYC external outcome validation  In NYC, the segment chosen by the frozen selector had higher realized pickup intensity than the origin for 43.4% of origin-periods at 100 m and 70.8% at 500 m, and lower intensity for 25.8% and 27.8%.",
+    "External validation in NYC and Singapore, shown in separate panels because the outcomes differ.",
+    "4.5 Singapore external supply validation  In Singapore, under the repaired primary representation, the selected segment had more vacant taxis within 100 m than the origin for 35.5% of origin-periods at 100 m and 67.3% at 500 m.",
+    "This resembles external validation of prediction models (Altman and Royston, 2000;",
+    "Meyer and Pebesma, 2021), except that a decision rule rather than a prediction surface is validated.",
+    "Using them as complementary tests avoids two errors: treating internal results from the construction city as validation, and treating non-equivalent cities as if they measured the same thing."
+   ],
+   "predict": [
+    "Spatial prediction models that look accurate under random validation often perform poorly against spatially independent data (Roberts et al., 2017;",
+    "This resembles external validation of prediction models (Altman and Royston, 2000;",
+    "Meyer and Pebesma, 2021), except that a decision rule rather than a prediction surface is validated.",
+    "A relocation recommender needs this property, but it is weaker than measuring or predicting taxi availability."
+   ],
+   "improv": [
+    "Improvement in the tool's own score then arises partly from search: if an origin and k exchangeable candidates are compared, a candidate beats the origin with probability k/(k+1), whatever the score means.",
+    "In Tokyo, where no street-level outcome exists, the selector improved its own score for 84%–99.5% of origins, close to the expectation computed from reconstructed candidate counts and to a permutation null.",
+    "In New York City, selected segments had higher realized yellow-taxi pickup intensity (net improvement 0.18–0.43 across 100–500 m search radii);",
+    "in Singapore, they had more observed vacant taxis (net improvement 0.12–0.37).",
+    "Self-improvement under the constructing score is an internal property of optimization, not evidence of transport usefulness.",
+    "Once a score is optimized over a reachable set, improvement in that score is almost guaranteed: by order statistics, the maximum over several candidates usually beats the starting point (David and Nagaraja, 2003), whether or not the score reflects anything about mobility.",
+    "These literatures do not answer a practical question about spatial selectors for mobility: when a selector improves its own score, how much of the gain is information about transport opportunity and how much is the consequence of searching more reachable candidates?  This paper separates the two, using street-hail relocation: a traveler on a street segment can walk to another segment before hailing a taxi, and a constructed proxy recommends where to go.",
+    "The selector chooses the location with the highest score among the origin and the reachable alternatives, and the self-improvement is the score gain of that choice:  j*(o)=argmax_x∈{o∪ C_r(o)} A(x), G(o)=A(j*(o))−A(o)    (1)  Suppose that C_r(o) contains k alternatives and that the k+1 scores are exchangeable and continuous.",
+    "With five alternatives the expected share of origins that self-improve is already 83%;",
+    "Because k is set by the radius, the density of the street network and the rules that decide which segments are feasible, the reference is geographic: the same score searched over a dense central grid and over a sparse arterial network will show different self-improvement for reasons that have nothing to do with the score.",
+    "We use it to interpret the order of magnitude of self-improvement and rely for inference on permutation nulls, which keep the actual reachable sets and redistribute the scores (Besag and Diggle, 1977;",
+    "Level 5 is operational or causal validity: following the recommendation improves real trips, for example by shortening waits.",
+    "A larger radius adds reachable candidates, which raises both the mechanical self-improvement and the chance of reaching a location that is better on an external outcome, and it raises the walking burden.",
+    "We therefore report external improvement against the walking distance actually selected and describe marginal changes between radii.",
+    "For each origin and radius we recorded the self-improvement G of Equation (1).",
+    "The primary summary is the net improvement  NI_r=Pr[Δ Y_p>0]−Pr[Δ Y_p<0]    (4)  pooled over origins and periods with equal weight per origin-period.",
+    "Net improvement is a difference in probabilities, not a waiting-time effect.",
+    "The external change and net improvement were defined as in NYC, with A in place of Y.",
+    "The heuristics ask whether a simpler rule based on the road hierarchy alone achieves the same improvement.",
+    "The share of origins whose selection improved COMB was 0.839 at 100 m and 0.995 at 500 m.",
+    "Beyond 100 m, self-improvement was within one percentage point of the expectation;",
+    "Self-improvement in Tokyo is therefore well described by the number of reachable candidates (Figure 2a).",
+    "Self-improvement and the search-space expectation.",
+    "Tokyo self-improvement against the search-space expectation.",
+    "The NYC network gave 5.0 reachable alternatives on average at 100 m and 94.9 at 500 m (Table 3), so high self-improvement was expected in both cities at every radius.",
+    "When COMB scores were randomly redistributed across Tokyo segments, the share of origins that self-improved was 0.874 at 100 m and 0.992 at 500 m for the weekday 17:00 period, matching the analytical expectation.",
+    "The road-structure-only score self-improved for 0.715–0.983 of origins, Spearman correlations between specifications ranged from 0.55 to 0.97, and changing the kernel bandwidth from 300 m to 150 m or 500 m left COMB highly correlated with the base score (ρ = 0.984 and 0.995).",
+    "The net improvement was 0.176 (95% CI [0.148, 0.202]) at 100 m, 0.327 [0.296, 0.358] at 200 m, 0.369 [0.338, 0.399] at 300 m and 0.429 [0.399, 0.458] at 500 m (Figure 3a).",
+    "Net improvement is P(better) − P(worse) on (a) realized yellow-taxi pickup intensity (June 2016) and (b) vacant taxis within 100 m (November 2026, repaired geometry).",
+    "A uniformly random member of the same decision set had a net improvement between −0.005 and 0.024, and permuted scores gave mean net improvements between −0.004 and 0.025;",
+    "The nearest-major-road heuristic also improved the outcome (net 0.157–0.284).",
+    "Radius | Net improvement [95% CI] | Random feasible | Permutation mean | Nearest major road | Stay share | Mean walk (m) NYC |  |  |  |  |  |  100 m | 0.176 [0.148, 0.202] | −0.005 | −0.004 | 0.157 | 0.282 | 52 200 m | 0.327 [0.296, 0.358] | 0.024 | 0.025 | 0.265 | 0.039 | 143 300 m | 0.369 [0.338, 0.399] | 0.007 | 0.009 | 0.267 | 0.013 | 230 500 m | 0.429 [0.399, 0.458] | 0.003 | 0.008 | 0.284 | 0.006 | 397 Singapore |  |  |  |  |  |  100 m | 0.116 [0.086, 0.140] | 0.010 | 0.009 | 0.083 | 0.381 | 42 200 m | 0.262 [0.215, 0.284] | 0.022 | 0.023 | 0.219 | 0.127 | 121 300 m | 0.367 [0.314, 0.390] | 0.020 | 0.021 | 0.288 | 0.054 | 199 500 m | 0.374 [0.330, 0.406] | 0.020 | 0.019 | 0.280 | 0.020 | 355 Net improvement, P(better) − P(worse) on the city outcome;",
+    "Under the literal Tokyo rule, without densification and without a stay option, net improvement was −0.048 at 100 m: the origin was usually not in its own candidate set, so the selector was forced to move to the best of a few poorly attached candidates.",
+    "With densification at 5, 10, 20, 25 or 50 m and a stay option, net improvement was positive with confidence intervals above zero at every radius.",
+    "(a) NYC net improvement by attachment tolerance (primary 15 m in bold).",
+    "(b) NYC net improvement by walk-graph densification with a stay option (primary 10 m in bold).",
+    "Across attachment tolerances from 10 to 50 m, net improvement at 100 m ranged from 0.173 to 0.288;",
+    "Restricting all tolerances to a common sample of origins that were attached under every setting lowered net improvement at 200 m and beyond (to 0.368 at 500 m) but kept every interval above zero.",
+    "Net improvement was 0.116 [0.086, 0.140] at 100 m, 0.262 [0.215, 0.284] at 200 m, 0.367 [0.314, 0.390] at 300 m and 0.374 [0.330, 0.406] at 500 m (Figure 3b).",
+    "Random choice gave net improvements of 0.010–0.022, and the observed value exceeded every global and within-subzone permutation at every radius (p = 0.002).",
+    "its mean net improvement rose with radius to 0.147 at 500 m but stayed well below the observed value.",
+    "Before repair, net improvement was 0.191 at 100 m and 0.408 at 500 m;",
+    "Under the author's broader definition, the estimated share of invalid selected links before repair was 2.3%, so the unrepaired result reported above (net improvement 0.191 at 100 m) is also informative;",
+    "4.7 Distance and search-radius frontier  In both external cities, larger radii improved the external outcome at a decreasing marginal rate while the selected walking distance increased roughly in proportion to the radius (Figure 6).",
+    "net improvement rose by 0.151 between 100 and 200 m, 0.042 between 200 and 300 m, and 0.060 between 300 and 500 m.",
+    "In Singapore, mean selected walking distance rose from 42 m to 355 m, and net improvement per additional 100 m of radius fell from 0.146 to 0.003 between 300 and 500 m.",
+    "Net improvement against mean selected walking distance (stays included) in (a) NYC and (b) Singapore.",
+    "Supported means that the frozen selector improved the outcome with intervals above zero and exceeded random and permutation nulls at every radius.",
+    "5 Discussion  5.1 Self-optimization is not evidence of transport usefulness  Improvement under the score that drives a selection says little about the score.",
+    "In Tokyo the share of origins that self-improved was close to k/(k+1) and to a permutation null at every radius, and the magnitude of self-improvement was below the null because the score is spatially smooth.",
+    "A spatially informative score and an arbitrary one can both self-improve at near the search-space rate.",
+    "Self-improvement checks that an optimization is implemented correctly (Level 1), and permutation nulls show how much gain search alone produces (Level 2), but neither substitutes for a transport outcome the selector did not see (Aerts et al., 2003;",
+    "Because k depends on the radius, network density and hierarchy and feasibility rules, the expected self-improvement of the same score differs between places;",
+    "a tool reporting a high improvement rate in a dense street grid has mainly reported that many segments were reachable.",
+    "In NYC and Singapore, random selection from the same decision sets and selection by permuted scores produced net improvements close to zero, so the search itself did not generate external gains;",
+    "A nearest-major-road heuristic produced a large part of the external improvement in both cities.",
+    "Different mobility datasets describe different aspects of the same urban system (Zhang et al., 2018), and a selector that improves both outcomes is more likely to identify streets where hailing is easier than one that improves either alone, although the evidence remains indirect.",
+    "A selector that chooses the best of k reachable candidates improves its own score for roughly k/(k+1) of origins regardless of what the score means, and k is set by the radius, the street network and the rules of access.",
+    "In Tokyo the street-hail proxy's self-improvement was close to that expectation."
+   ],
+   "opportunit": [
+    "A proxy for street-level taxi opportunity was built in Tokyo from public inputs and frozen before being applied in New York City and Singapore.",
+    "Yuan et al., 2013), accessibility indices rank places by the opportunities reachable from them (Hansen, 1959;",
+    "These literatures do not answer a practical question about spatial selectors for mobility: when a selector improves its own score, how much of the gain is information about transport opportunity and how much is the consequence of searching more reachable candidates?  This paper separates the two, using street-hail relocation: a traveler on a street segment can walk to another segment before hailing a taxi, and a constructed proxy recommends where to go.",
+    "For spatial selectors in mobility, the value of searching farther depends on the geography of reachable opportunities and the network that connects them, and claims of usefulness should rest on transport outcomes the selector did not see."
+   ],
+   "useful": [
+    "Self-improvement under the constructing score is an internal property of optimization, not evidence of transport usefulness.",
+    "Independent outcomes, compared against search-matched nulls, test whether useful spatial information survives beyond the search effect.",
+    "Levels 1–3 use the score alone and cannot show that it is useful for travel.",
+    "27,887 hail-feasible segments | Usefulness beyond the score NYC | External validation (Level 4) | Realized yellow-taxi pickups per hour per 100 m of street | June 2016 (April 2016 as second month) | 2,000 origins;",
+    "5 Discussion  5.1 Self-optimization is not evidence of transport usefulness  Improvement under the score that drives a selection says little about the score.",
+    "For spatial selectors in mobility, the value of searching farther depends on the geography of reachable opportunities and the network that connects them, and claims of usefulness should rest on transport outcomes the selector did not see."
+   ],
+   "generali": [],
+   "external": [
+    "Search-space effects and external validation in street-hail relocation: evidence from Tokyo, New York City and Singapore  Abstract  Mobility decision-support tools rank the locations a traveler can reach and recommend the best one.",
+    "External gains rose with search radius at diminishing rates while selected walking distances rose, and road hierarchy carried much of the signal.",
+    "external validation;",
+    "It describes how external gains and walking burden change with search radius, distinguishing the radius searched from the walking distance chosen.",
+    "Validation research in other fields draws the same line between internal checks and external tests in new settings (Altman and Royston, 2000;",
+    "A larger radius adds reachable candidates, which raises both the mechanical self-improvement and the chance of reaching a location that is better on an external outcome, and it raises the walking burden.",
+    "We therefore report external improvement against the walking distance actually selected and describe marginal changes between radii.",
+    "New York City (NYC) provides an external test against realized pickups, and Singapore an external test against observed vacant-taxi supply (Level 4).",
+    "The proxy was frozen before either external outcome was examined, and no outcome from NYC or Singapore was used to build, weight or select it.",
+    "The project as a whole was not prospectively preregistered: the external cities were chosen after the Tokyo analyses, and their designs were written with knowledge of the Tokyo results.",
+    "27,887 hail-feasible segments | Usefulness beyond the score NYC | External validation (Level 4) | Realized yellow-taxi pickups per hour per 100 m of street | June 2016 (April 2016 as second month) | 2,000 origins;",
+    "waiting time Singapore | External validation (Level 4) | Vacant taxis within 100 m of the segment midpoint | November 2026 | 1,620 origins;",
+    "3.4 NYC realized-pickup external validation  The NYC study area was the Manhattan yellow-cab zone south of East 96th Street and West 110th Street (51 Taxi and Limousine Commission (TLC) taxi zones, 36.2 km²), with the proxy built on an OSM snapshot dated 15 June 2016.",
+    "For origin o, period p and radius r, the external change was Δ Y_p = Y_p(j*) − Y_p(o).",
+    "3.5 Singapore vacant-supply external validation  The Singapore study area was the Urban Redevelopment Authority Central Area, with an OSM snapshot dated 15 November 2026.",
+    "The external change and net improvement were defined as in NYC, with A in place of Y.",
+    "3.7 Null models and heuristics  Every external result was compared with comparators that search the same decision sets.",
+    "4.3 NYC external outcome validation  In NYC, the segment chosen by the frozen selector had higher realized pickup intensity than the origin for 43.4% of origin-periods at 100 m and 70.8% at 500 m, and lower intensity for 25.8% and 27.8%.",
+    "External validation in NYC and Singapore, shown in separate panels because the outcomes differ.",
+    "A large part of the external signal is therefore carried by road hierarchy, that is, by where taxis circulate on the larger and better connected avenues and streets;",
+    "Table 4 summarizes the external results for both cities.",
+    "External results of the frozen selector by city and search radius.",
+    "Representation robustness of the external results.",
+    "The direction of the external result and its contrast with random and permutation nulls were stable across representations;",
+    "4.5 Singapore external supply validation  In Singapore, under the repaired primary representation, the selected segment had more vacant taxis within 100 m than the origin for 35.5% of origin-periods at 100 m and 67.3% at 500 m.",
+    "4.7 Distance and search-radius frontier  In both external cities, larger radii improved the external outcome at a decreasing marginal rate while the selected walking distance increased roughly in proportion to the radius (Figure 6).",
+    "In both cities road structure explained a large share of the external signal, and the added value of the combined score was clearest at radii of 300 m and above.",
+    "In NYC and Singapore, random selection from the same decision sets and selection by permuted scores produced net improvements close to zero, so the search itself did not generate external gains;",
+    "Because the proxy was built in Tokyo from public inputs, frozen before the external outcomes were opened and not re-weighted, the gains cannot be attributed to fitting those outcomes.",
+    "This resembles external validation of prediction models (Altman and Royston, 2000;",
+    "A nearest-major-road heuristic produced a large part of the external improvement in both cities.",
+    "5.4 Search radius, representation and decision support  External gains increased with search radius at diminishing marginal rates, while selected walking distances increased with the radius but stayed well below it.",
+    "5.5 Limitations  First, neither external outcome measures the decision objective;",
+    "Third, the proxy kept the Tokyo temporal profile in both external cities, and its components may mean different things in different street networks.",
+    "Fourth, the external cities were chosen after the Tokyo analyses, and the gate designs, although fixed before each outcome evaluation, were written with knowledge of earlier gates."
+   ],
+   "robust": [
+    "We therefore compare the direction, robustness and distance pattern of results and their contrast with nulls, and do not pool effect sizes.",
+    "4.4 NYC representation robustness  The NYC result depended on how candidates were attached to the walk network (Figure 5a).",
+    "Representation robustness of the external results.",
+    "4.6 Singapore geometry repair and robustness  The repair changed the Singapore estimates in both directions.",
+    "The location of the bend was not robust."
+   ],
+   "independent": [
+    "Using street-hail relocation, in which a traveler walks to a nearby street segment before hailing a taxi, we separate this search effect from information that survives into independently observed transport outcomes.",
+    "Independent outcomes, compared against search-matched nulls, test whether useful spatial information survives beyond the search effect.",
+    "Spatial prediction models that look accurate under random validation often perform poorly against spatially independent data (Roberts et al., 2017;",
+    "New York City provides independently recorded realized pickups, which combine demand, supply and matching.",
+    "Singapore provides independently observed positions of vacant taxis, which reflect supply only.",
+    "It tests the frozen selector against independent outcomes in two other cities, with comparators that search the same reachable sets.",
+    "Level 4 is independent outcome validation: chosen locations are better on a transport outcome that was not used to build, tune or select the score.",
+    "Level 4 requires an outcome independent of the score, a selector fixed before the outcome was examined, and nulls that search the same reachable sets.",
+    "City | Role (evidence level) | Independent outcome | Period | Analytic support | Not addressed Tokyo | Proxy construction;",
+    "In Singapore, origins and days are crossed, so we used a day-by-origin crossed bootstrap with 2,000 replicates that resampled days within day type and origins independently and recomputed the outcome surfaces.",
+    "at 100 m it was lower, which is consistent with positive spatial dependence among neighboring scores, because a smooth score leaves fewer nearby candidates that beat the origin than independent draws would.",
+    "In NYC and Singapore, the frozen selector moved travelers toward segments that were better on independently recorded outcomes, while random and permuted selections from the same decision sets did not.",
+    "gain below null | Random and permuted selections near zero on outcome | Random and permuted selections near zero on outcome 3 Internal structure | Specifications and bandwidths compared | Not the purpose | Not the purpose 4 Independent outcome | Not available | Supported for realized pickups;",
+    "5.2 What survives beyond the search effect  Independent outcomes and search-matched nulls separate the search effect from information.",
+    "What survives is ordering information: the frozen score ranks nearby segments in an order that agrees more often than chance with independently observed taxi activity.",
+    "Spatial selectors for mobility should therefore report the number of reachable candidates and the search-space expectation, a null that searches the same reachable set with uninformative scores and, where possible, an independent transport outcome, with the selector fixed and the network representation audited before outcomes are examined."
+   ],
+   "causal": [
+    "Level 5 is operational or causal validity: following the recommendation improves real trips, for example by shortening waits.",
+    "Level 5 (operational or causal validity) was not established in this study.",
+    "road hierarchy carries much of it 5 Operational or causal | Not established | Not established | Not established Entries summarize Sections 4.1–4.7.",
+    "Second, the design is observational, and the comparisons establish association between selected locations and outcomes, not causal effects of relocation."
+   ],
+   "optimal": [
+    "We therefore do not identify a universal optimal radius."
+   ],
+   "better": [
+    "In transport geography it means that searching farther, on a denser network or with a looser access rule, makes a recommendation look better under its own score whether or not it helps anyone travel.",
+    "Level 4 is independent outcome validation: chosen locations are better on a transport outcome that was not used to build, tune or select the score.",
+    "A larger radius adds reachable candidates, which raises both the mechanical self-improvement and the chance of reaching a location that is better on an external outcome, and it raises the walking burden.",
+    "Net improvement is P(better) − P(worse) on (a) realized yellow-taxi pickup intensity (June 2016) and (b) vacant taxis within 100 m (November 2026, repaired geometry).",
+    "A large part of the external signal is therefore carried by road hierarchy, that is, by where taxis circulate on the larger and better connected avenues and streets;",
+    "Radius | Net improvement [95% CI] | Random feasible | Permutation mean | Nearest major road | Stay share | Mean walk (m) NYC |  |  |  |  |  |  100 m | 0.176 [0.148, 0.202] | −0.005 | −0.004 | 0.157 | 0.282 | 52 200 m | 0.327 [0.296, 0.358] | 0.024 | 0.025 | 0.265 | 0.039 | 143 300 m | 0.369 [0.338, 0.399] | 0.007 | 0.009 | 0.267 | 0.013 | 230 500 m | 0.429 [0.399, 0.458] | 0.003 | 0.008 | 0.284 | 0.006 | 397 Singapore |  |  |  |  |  |  100 m | 0.116 [0.086, 0.140] | 0.010 | 0.009 | 0.083 | 0.381 | 42 200 m | 0.262 [0.215, 0.284] | 0.022 | 0.023 | 0.219 | 0.127 | 121 300 m | 0.367 [0.314, 0.390] | 0.020 | 0.021 | 0.288 | 0.054 | 199 500 m | 0.374 [0.330, 0.406] | 0.020 | 0.019 | 0.280 | 0.020 | 355 Net improvement, P(better) − P(worse) on the city outcome;",
+    "Relative to the nearest-major-road heuristic, COMB was better at 300 m (difference 0.079, 95% CI [0.035, 0.118]) and 500 m, but not distinguishable at 100 m and 200 m.",
+    "Relative to the ROAD selector, COMB was better at every radius, with differences between 0.020 and 0.050 (Figure 4).",
+    "In NYC and Singapore, the frozen selector moved travelers toward segments that were better on independently recorded outcomes, while random and permuted selections from the same decision sets did not."
+   ]
+  }
+ },
+ "journal_limits": {
+  "pass": true,
+  "abstract_words": 244,
+  "main_text_words_incl_headings_and_citations": 6353,
+  "main_text_words_excl_parenthetical_citations_approx": 5965,
+  "jtg_article_guidance": "4000-6000 words; more occasionally accepted",
+  "keywords": [
+   "street-hail taxi",
+   "spatial search",
+   "external validation",
+   "walking distance",
+   "road hierarchy",
+   "null models",
+   "urban mobility"
+  ],
+  "highlight_chars": [
+   82,
+   80,
+   78,
+   77,
+   78
+  ],
+  "n_references": 58,
+  "n_figures": 6,
+  "n_tables": 5
+ },
+ "cover_letter": {
+  "pass": true,
+  "words": 639,
+  "first_person_plural": []
+ },
+ "unfavourable_findings_retained": {
+  "pass": true,
+  "checks": {
+   "heuristic not distinguishable at 100 m": true,
+   "Singapore heuristic only 300 m+": true,
+   "NYC representation sensitivity": true,
+   "repair designed after unrepaired result": true,
+   "not prospectively preregistered": true,
+   "kappa reported": true,
+   "human audit single rater, no field check": true,
+   "Tokyo below null at 100 m": true,
+   "no universal radius": true,
+   "waiting time not observed": true,
+   "multiple comparisons": true
+  }
+ },
+ "canonical_registry_and_default_build_unchanged": {
+  "pass": true
+ },
+ "_hashes": {
+  "jtg/build/JTG_COVER_LETTER_FINAL.docx": "fdee0c79e4f8602ff04e0d53efcebf57677468b2f0717cf10a98aa28fa36d233",
+  "jtg/build/JTG_FIGURES_TABLES_EDITABLE.pptx": "e88c7ca8775185c55b39fe7ae14a1ac779290ab4b1e6950394550a59431645d7",
+  "jtg/build/JTG_MANUSCRIPT.docx": "1b92d65a5e19f0d8f7219a03f26e8baf9e108b77a112dc70ee684aa0e89b4d65",
+  "jtg/build/JTG_MANUSCRIPT.pdf": "1a5a966173bbd42666139b0d92e582c307a5c51d2a102b08786cb18ba75a6a8f",
+  "jtg/build/JTG_TABLES_EDITABLE.docx": "b3280adc5f7dba0ae174b1091fb914a1b2c9f83efa2da9d58849a6e2ebe15d76",
+  "jtg/build/JTG_TITLE_PAGE.docx": "6f624d70d999180498c48641a6257cb9d53c91454b04a1b219a9553e45fad74b",
+  "jtg/build/JTG_highlights.docx": "14b1cfc9c2a5edf089b8420d09e30a8c708cc08377236fd80217929ae68359d3",
+  "jtg/build/figures/fig1_evidence_hierarchy.png": "cb5c3839c3349178baf581d3b7d4fb843b604bb2aa7d1d3a68660cef96927fb1",
+  "jtg/build/figures/fig2_tokyo_search_space.png": "38c6e7e0577f3387c03d84c97880ee8d55d9847759ebeaa56b144b1c44b1771a",
+  "jtg/build/figures/fig3_external_validation.png": "2a02ddb1e9bf40e2a531fb53a011320c81b13060a3eaeb4eff2fbcc09f310188",
+  "jtg/build/figures/fig4_heuristics_nulls.png": "2155d4f6408fe463133d8b06f3100c733fd6069b6c0f559c2d799efbf41ba563",
+  "jtg/build/figures/fig5_representation_robustness.png": "b4ddcbc287f008ca1b122d37c4433eb1c1aea9ad3be8d70ff583126b858d9d65",
+  "jtg/build/figures/fig6_distance_frontier.png": "105eff6a53bda662fcfd996af0b02378524f749e0c65944436b4a85a5e8ff9ff"
+ },
+ "_registry_sha256": "8b85478f2305adaee38dc1815d82264a1d0f36a3f9d7fa5acd0699325e18b20d",
+ "title_page_placeholders": {
+  "pass": true,
+  "placeholders": {},
+  "postal_address": true,
+  "acknowledgments_none": true,
+  "repository_url": true
+ },
+ "kappa_positioning": {
+  "pass": true,
+  "kappa_sentences": [
+   "Cohen's κ was 0.13 and is reported descriptively only, because the human and the earlier classifications applied different operational definitions of feasible movement."
+  ],
+  "forbidden_reliability_wording": []
+ },
+ "lta_reference": {
+  "pass": true,
+  "url": "https://www.lta.gov.sg/content/ltagov/en/getting_around/point_to_point_transport_and_cross_border_services/getting_a_ride.html",
+  "http_status": 200,
+  "in_reference_list": true
+ },
+ "public_repository_final": {
+  "audited_utc": "2026-12-06T12:54:00Z",
+  "url": "https://github.com/bougtoir/street-hail-taxi-accessibility",
+  "public_api_private_flag": null,
+  "visibility": null,
+  "api_error": "HTTP Error 403: rate limit exceeded",
+  "logged_out_web_status": 200,
+  "logged_out_clone": true,
+  "head": "8d7103940976e22e627f7d5ce484b3201f766fb5 2026-12-06T11:09:11Z sync: devin/1790678085-street-hail-taxi (subdir: street-hail-taxi)",
+  "n_files": 1481,
+  "license_present": true,
+  "readme_present": true,
+  "readme_describes_jtg_article": true,
+  "required_content_present": {
+   "manuscript builder": true,
+   "canonical registry (JTG article)": true,
+   "JTG build wrapper": true,
+   "NYC external validation code/results": true,
+   "Singapore supply validation code/results": true,
+   "Singapore geometry repair": true,
+   "human geometry audit": true
+  },
+  "acquisition_ledgers": 16,
+  "secret_pattern_hits": [],
+  "private_paths": [],
+  "review_links": [
+   [
+    "FINAL_HANDOFF_IJGIS_FINAL_v2.txt",
+    "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+   ],
+   [
+    "IJGIS_ANON_GITHUB_EXTERNAL_VIEW_AUDIT.md",
+    "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+   ],
+   [
+    "IJGIS_ANON_GITHUB_FEASIBILITY.md",
+    "https://anonymous.4open.science/r/<id>`;"
+   ],
+   [
+    "IJGIS_DATA_CODE_AVAILABILITY_PLAN.md",
+    "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+   ],
+   [
+    "IJGIS_FIGSHARE_PRIVATE_LINK_AUDIT.md",
+    "https://zenodo.org/records/24106479/files/IJGIS_ANON_REVIEW_"
+   ],
+   [
+    "IJGIS_FINAL_ANONYMITY_AUDIT_v2.md",
+    "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+   ],
+   [
+    "IJGIS_FINAL_ANONYMITY_AUDIT_v2.md",
+    "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+   ],
+   [
+    "IJGIS_FINAL_QC_REPORT_v3.md",
+    "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+   ],
+   [
+    "data/raw/anon_github/acquisition_ledger.jsonl",
+    "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+   ],
+   [
+    "data/raw/anon_github/acquisition_ledger.jsonl",
+    "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+   ],
+   [
+    "data/raw/anon_github/acquisition_ledger.jsonl",
+    "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+   ],
+   [
+    "data/raw/anon_github/acquisition_ledger.jsonl",
+    "https://anonymous.4open.science/api/repo/anonymous-spatial-p"
+   ],
+   [
+    "data/raw/anon_github/acquisition_ledger.jsonl",
+    "https://anonymous.4open.science/api/repo/anonymous-spatial-p"
+   ],
+   [
+    "data/raw/anon_github/acquisition_ledger.jsonl",
+    "https://anonymous.4open.science/api/repo/anonymous-spatial-p"
+   ],
+   [
+    "data/raw/anon_github/acquisition_ledger.jsonl",
+    "https://anonymous.4open.science/robots.txt"
+   ],
+   [
+    "data/raw/anon_github/acquisition_ledger.jsonl",
+    "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+   ],
+   [
+    "data/raw/anon_github/acquisition_ledger.jsonl",
+    "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+   ],
+   [
+    "data/raw/anon_github/acquisition_ledger.jsonl",
+    "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+   ],
+   [
+    "data/raw/anon_github/acquisition_ledger.jsonl",
+    "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+   ],
+   [
+    "data/raw/anon_github/acquisition_ledger.jsonl",
+    "https://anonymous.4open.science/r/anonymous-spatial-proxy-re"
+   ]
+  ],
+  "n_review_links": 100,
+  "master_exclude_map": "data/raw/journal data/raw/zenodo_review",
+  "publicly_accessible": true,
+  "security_pass": true,
+  "content_pass": true,
+  "pass": true
+ }
+}

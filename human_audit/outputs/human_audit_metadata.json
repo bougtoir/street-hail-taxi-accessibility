@@ -1,0 +1,12 @@
+{
+ "instrument": "blinded human geometry audit app (188 attachment cases)",
+ "n_cases": 188,
+ "n_completed": 188,
+ "complete": true,
+ "locked": false,
+ "cases_json_sha256": "fa1c0580766fc5ebe01f3be1fb0e8584a5a53ae5994ac7eefabe827b93c30faf",
+ "n_revisions": 281,
+ "n_sessions": 5,
+ "storage": "SQLite (append-only history table with UPDATE/DELETE triggers)",
+ "exported_utc": "2026-12-05T10:54:32+00:00"
+}

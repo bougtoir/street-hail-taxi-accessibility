@@ -1,0 +1,13 @@
+data/raw/
+data/processed/relocation_results.parquet
+data/processed/reach.json
+data/processed/reach_index.npy
+data/processed/segments*.parquet
+data/processed/segments.geojson
+data/processed/edge_ward.parquet
+data/processed/relocation.log
+data/processed/nyc_gate1/perm_choice_*.npy
+data/processed/nyc_gate1/reach_nyc*.json
+data/processed/nyc_gate1/*.parquet
+data/processed/nyc_gate1/osm_*.geojson
+data/processed/nyc_gate1/segments_nyc_geom.geojson

@@ -1,0 +1,29 @@
+NYC GATE 1.5 — CANDIDATE-SET VALIDITY GATE — FINAL HANDOFF
+
+1. Final decision: NYC GATE 1.5 GO (pre-registered rule R4; invariance case A: NYC EXTERNAL VALIDATION ROBUST TO CANDIDATE-SET REPRESENTATION). FATAL hostile items: 0.
+2. Primary candidate set: J_r(o) = {o} U C_r(o); j* = argmax S_COMB over J_r(o), ties to the nearest (stay); dY = Y(j*) - Y(o), with dY = 0 when j* = o.
+3. Stay always included: yes, for the primary analysis, every sensitivity analysis and every null selector.
+4. Origin legal feasibility: all 2,000 origins satisfy the frozen hail_ok road-class rule, are scoreable and are outcome-scoreable; none excluded. Curb-level rules not observed.
+5. Primary graph representation: 10 m densified OSM walk graph (R2, outcome-blind; qualifying 5 m, 10 m, 20 m).
+6. Spacings tested: literal, 5 m, 10 m, 20 m, 25 m, 50 m; reasonable under R1: 5 m, 10 m, 20 m, 25 m, 50 m.
+7. 100 m: P[dY>0] 0.484 (0.467 to 0.502), P[dY<0] 0.271 (0.256 to 0.286), net 0.213 (0.185 to 0.240), mean dY 0.704 (0.544 to 0.863), median 0.000.
+8. 200 m: P[dY>0] 0.636 (0.620 to 0.653), P[dY<0] 0.309 (0.294 to 0.325), net 0.327 (0.295 to 0.358), mean dY 1.515 (1.309 to 1.718), median 0.669.
+9. 300 m: P[dY>0] 0.676 (0.661 to 0.692), P[dY<0] 0.295 (0.281 to 0.310), net 0.381 (0.350 to 0.410), mean dY 1.760 (1.550 to 1.966), median 1.036.
+10. 500 m: P[dY>0] 0.712 (0.697 to 0.727), P[dY<0] 0.274 (0.259 to 0.288), net 0.439 (0.409 to 0.468), mean dY 2.099 (1.896 to 2.309), median 1.474.
+11. Stay fraction: 100 m 0.219, 200 m 0.034, 300 m 0.013, 500 m 0.006.
+12. Mean chosen walking distance (stays = 0): 100 m 52 m (0.7 min at 75 m/min), 200 m 140 m (1.9 min at 75 m/min), 300 m 230 m (3.1 min at 75 m/min), 500 m 396 m (5.3 min at 75 m/min). Break-even only: benefit requires an expected waiting-time saving larger than this walk; pickup intensity is not waiting time.
+13. Proxy vs random selector (same sets), net: 100 m 0.213 vs 0.006, 200 m 0.327 vs 0.017, 300 m 0.381 vs 0.009, 500 m 0.439 vs 0.003.
+14. Proxy vs permuted selector (500 global permutations, same sets): null mean net 100 m 0.006 (p 0.002), 200 m 0.018 (p 0.002), 300 m 0.011 (p 0.002), 500 m 0.008 (p 0.002).
+15. Proxy minus nearest-major-road (mean dY): 100 m -0.005 (-0.189 to 0.176), 200 m 0.224 (0.032 to 0.406), 300 m 0.375 (0.158 to 0.609), 500 m 0.784 (0.594 to 0.976). Classified MODERATELY SENSITIVE across representations at 200 m: {'5': 'better', '10': 'better', '20': 'nd', '25': 'better', '50': 'nd'}.
+16. Literal, no stay: net 100 m -0.048, 200 m -0.025, 300 m 0.014, 500 m 0.089.
+17. Literal, stay-inclusive: net 100 m 0.036, 200 m 0.067, 300 m 0.092, 500 m 0.129; proxy minus nearest-major-road -0.252, -0.209, -0.166, 0.067.
+18. Forced-move artifact: explains the negative literal sign (forced moves with all alternatives worse, share of evaluable origin-periods [all origin-periods]: 100 m 0.266 [0.150], 200 m 0.268 [0.209], 300 m 0.224 [0.200], 500 m 0.146 [0.142]). It does not explain the remaining literal-vs-densified gap, which is a candidate-attachment effect (literal reaches 0.218 of segments).
+19. Candidate-set Jaccard vs 10 m (min over radii): literal 0.21, 5 m 0.97, 10 m 1.00, 20 m 0.93, 25 m 0.91, 50 m 0.84.
+20. Same selected segment vs 10 m (min over radii): literal 0.11, 5 m 0.95, 10 m 1.00, 20 m 0.92, 25 m 0.90, 50 m 0.79.
+21. 300 m knee: not supported. The pre-registered knee is 200 m in all reasonable representations. Marginal net gain per 100 m: 200 m 0.114, 300 m 0.054, 500 m 0.029.
+22. Robust to densification: yes. Dimensions: 1_sign_net STABLE, 2_radius_ordering STABLE, 3_beats_no_relocation STABLE, 4_vs_nearest_major MODERATELY SENSITIVE, 5_magnitude_class STABLE, 6_frontier_knee STABLE.
+23. External validation remains supported: yes, for Manhattan demand-side pickup intensity. The Gate 1 claim boundary (no waiting time, hail success or destination-aligned walking; pedestrian origin unobserved in TLC) is unchanged.
+24. SINGAPORE NEXT — GO (rule R5).
+25. Next step: if the author approves, begin Singapore Gate 2 (supply-side vacant-taxi validation) with the same stay-inclusive decision set fixed in advance, and vary the 25 m attachment tolerance as a pre-registered sensitivity. Before any manuscript use, the Tokyo results should be checked for the same origin-absence issue (read-only diagnostic; Tokyo numbers not to be changed without approval).
+Reproduction: clean clone identical; automated semantic checks pass: True.
+Not done here: Singapore analysis, manuscript rewrite, submission package.

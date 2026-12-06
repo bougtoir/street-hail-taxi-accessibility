@@ -1,0 +1,28 @@
+{
+ "n_edges_downloaded_buffered": 6646,
+ "n_edges_in_study_area": 6200,
+ "n_hail_ok": 5852,
+ "n_undirected_segments": 5299,
+ "attractor_counts": {
+  "station": 117,
+  "pois_nightlife": 158,
+  "pois_hotel_hosp": 314,
+  "pois_transit": 56,
+  "pois_taxi_stands": 4
+ },
+ "highway_counts": {
+  "secondary": 2031,
+  "residential": 1969,
+  "primary": 1128,
+  "unclassified": 638,
+  "motorway_link": 147,
+  "trunk": 117,
+  "tertiary": 79,
+  "motorway": 75,
+  "trunk_link": 9,
+  "secondary_link": 4,
+  "primary_link": 3
+ },
+ "stand100_share": 0.004516129032258065,
+ "lanes_mapped_share": 0.12306451612903226
+}

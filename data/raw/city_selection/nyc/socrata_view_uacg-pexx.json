@@ -1,0 +1,1509 @@
+{
+  "id" : "uacg-pexx",
+  "name" : "2016 Yellow Taxi Trip Data",
+  "assetType" : "dataset",
+  "attribution" : "Taxi and Limousine Commission (TLC)",
+  "attributionLink" : "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+  "averageRating" : 0,
+  "category" : "Transportation",
+  "createdAt" : 1481315344,
+  "description" : "These records are generated from the trip record submissions made by yellow taxi Technology Service Providers (TSPs). Each row represents a single trip in a yellow taxi. The trip records include fields capturing pick-up and drop-off dates/times, pick-up and drop-off taxi zone locations, trip distances, itemized fares, rate types, payment types, and driver-reported passenger counts.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 7173,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "indexUpdatedAt" : 1536601906,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 25935121,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1495139714,
+  "publicationGroup" : 13942052,
+  "publicationStage" : "published",
+  "rowClass" : "",
+  "rowsUpdatedAt" : 1494466198,
+  "tableId" : 14191205,
+  "totalTimesRated" : 0,
+  "viewCount" : 9981,
+  "viewLastModified" : 1702586741,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1498152738,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 1067621,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1498152738,
+    "targetAudience" : "public",
+    "workflowId" : 2285,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "failureCount" : 0,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "ack2-qepx",
+      "displayName" : "Charles Causey"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 301222797,
+    "name" : "VendorID",
+    "dataTypeName" : "number",
+    "fieldName" : "vendorid",
+    "position" : 2,
+    "renderTypeName" : "number",
+    "tableColumnId" : 41269905,
+    "width" : 196,
+    "cachedContents" : {
+      "largest" : "3",
+      "non_null" : "131165043",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2",
+        "count" : "70074613"
+      }, {
+        "item" : "1",
+        "count" : "61084518"
+      }, {
+        "item" : "3",
+        "count" : "5912"
+      } ],
+      "smallest" : "1",
+      "count" : "131165043",
+      "cardinality" : "3"
+    },
+    "format" : { }
+  }, {
+    "id" : 301222798,
+    "name" : "tpep_pickup_datetime",
+    "dataTypeName" : "calendar_date",
+    "fieldName" : "tpep_pickup_datetime",
+    "position" : 3,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 41269906,
+    "width" : 340,
+    "cachedContents" : {
+      "largest" : "3",
+      "non_null" : "131165043",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2",
+        "count" : "70074613"
+      }, {
+        "item" : "1",
+        "count" : "61084518"
+      }, {
+        "item" : "3",
+        "count" : "5912"
+      } ],
+      "smallest" : "1",
+      "count" : "131165043",
+      "cardinality" : "3"
+    },
+    "format" : { }
+  }, {
+    "id" : 301222799,
+    "name" : "tpep_dropoff_datetime",
+    "dataTypeName" : "calendar_date",
+    "fieldName" : "tpep_dropoff_datetime",
+    "position" : 4,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 41269907,
+    "width" : 352,
+    "cachedContents" : {
+      "largest" : "2017-01-01T23:38:44.000",
+      "non_null" : "131165043",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2016-09-02T00:00:00.000",
+        "count" : "105"
+      }, {
+        "item" : "2016-04-30T00:00:00.000",
+        "count" : "101"
+      }, {
+        "item" : "2016-03-26T00:00:00.000",
+        "count" : "101"
+      }, {
+        "item" : "2016-08-27T00:00:00.000",
+        "count" : "100"
+      }, {
+        "item" : "2016-10-30T00:00:00.000",
+        "count" : "98"
+      }, {
+        "item" : "2016-05-08T00:00:00.000",
+        "count" : "97"
+      }, {
+        "item" : "2016-05-29T00:00:00.000",
+        "count" : "97"
+      }, {
+        "item" : "2016-04-10T00:00:00.000",
+        "count" : "95"
+      }, {
+        "item" : "2016-06-26T00:00:00.000",
+        "count" : "95"
+      }, {
+        "item" : "2016-06-19T00:00:00.000",
+        "count" : "94"
+      }, {
+        "item" : "2016-11-27T00:00:00.000",
+        "count" : "94"
+      }, {
+        "item" : "2016-09-24T00:00:00.000",
+        "count" : "93"
+      }, {
+        "item" : "2016-07-30T00:00:00.000",
+        "count" : "93"
+      }, {
+        "item" : "2016-07-25T00:00:00.000",
+        "count" : "93"
+      }, {
+        "item" : "2016-04-02T00:00:00.000",
+        "count" : "92"
+      }, {
+        "item" : "2016-05-15T00:00:00.000",
+        "count" : "92"
+      }, {
+        "item" : "2016-11-20T00:00:00.000",
+        "count" : "92"
+      }, {
+        "item" : "2016-10-02T00:00:00.000",
+        "count" : "92"
+      }, {
+        "item" : "2016-04-17T00:00:00.000",
+        "count" : "91"
+      }, {
+        "item" : "2016-02-20T00:00:00.000",
+        "count" : "91"
+      } ],
+      "smallest" : "1996-06-20T16:23:24.000",
+      "count" : "131165043",
+      "cardinality" : "28884106"
+    },
+    "format" : { }
+  }, {
+    "id" : 301222800,
+    "name" : "passenger_count",
+    "dataTypeName" : "number",
+    "fieldName" : "passenger_count",
+    "position" : 5,
+    "renderTypeName" : "number",
+    "tableColumnId" : 41269908,
+    "width" : 280,
+    "cachedContents" : {
+      "largest" : "9",
+      "non_null" : "131165043",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1",
+        "count" : "92987719"
+      }, {
+        "item" : "2",
+        "count" : "19038307"
+      }, {
+        "item" : "5",
+        "count" : "6773026"
+      }, {
+        "item" : "3",
+        "count" : "5456807"
+      }, {
+        "item" : "6",
+        "count" : "4234423"
+      }, {
+        "item" : "4",
+        "count" : "2660369"
+      }, {
+        "item" : "0",
+        "count" : "13454"
+      }, {
+        "item" : "7",
+        "count" : "361"
+      }, {
+        "item" : "8",
+        "count" : "316"
+      }, {
+        "item" : "9",
+        "count" : "261"
+      } ],
+      "smallest" : "0",
+      "count" : "131165043",
+      "cardinality" : "10"
+    },
+    "format" : { }
+  }, {
+    "id" : 301222801,
+    "name" : "trip_distance",
+    "dataTypeName" : "number",
+    "fieldName" : "trip_distance",
+    "position" : 6,
+    "renderTypeName" : "number",
+    "tableColumnId" : 41269909,
+    "width" : 256,
+    "cachedContents" : {
+      "largest" : "19072628.8",
+      "non_null" : "131165043",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.9",
+        "count" : "2966610"
+      }, {
+        "item" : "1",
+        "count" : "2941211"
+      }, {
+        "item" : "0.8",
+        "count" : "2926208"
+      }, {
+        "item" : "1.1",
+        "count" : "2817676"
+      }, {
+        "item" : "0.7",
+        "count" : "2768584"
+      }, {
+        "item" : "1.2",
+        "count" : "2679971"
+      }, {
+        "item" : "1.3",
+        "count" : "2529334"
+      }, {
+        "item" : "0.6",
+        "count" : "2435862"
+      }, {
+        "item" : "1.4",
+        "count" : "2379682"
+      }, {
+        "item" : "1.5",
+        "count" : "2227173"
+      }, {
+        "item" : "1.6",
+        "count" : "2092352"
+      }, {
+        "item" : "0.5",
+        "count" : "1950086"
+      }, {
+        "item" : "1.7",
+        "count" : "1940804"
+      }, {
+        "item" : "1.8",
+        "count" : "1796261"
+      }, {
+        "item" : "1.9",
+        "count" : "1650726"
+      }, {
+        "item" : "2",
+        "count" : "1525670"
+      }, {
+        "item" : "2.1",
+        "count" : "1409076"
+      }, {
+        "item" : "0.4",
+        "count" : "1337465"
+      }, {
+        "item" : "2.2",
+        "count" : "1303339"
+      }, {
+        "item" : "2.3",
+        "count" : "1196364"
+      } ],
+      "smallest" : "-3390583.8",
+      "count" : "131165043",
+      "cardinality" : "7491"
+    },
+    "format" : { }
+  }, {
+    "id" : 301222802,
+    "name" : "pickup_longitude",
+    "dataTypeName" : "number",
+    "fieldName" : "pickup_longitude",
+    "position" : 7,
+    "renderTypeName" : "number",
+    "tableColumnId" : 41269910,
+    "width" : 292,
+    "cachedContents" : {
+      "largest" : "118.40894317626953",
+      "non_null" : "69406520",
+      "null" : "61758523",
+      "top" : [ {
+        "item" : "0",
+        "count" : "988019"
+      }, {
+        "item" : "-73.982223510742188",
+        "count" : "27715"
+      }, {
+        "item" : "-73.982139587402344",
+        "count" : "27582"
+      }, {
+        "item" : "-73.98211669921875",
+        "count" : "27223"
+      }, {
+        "item" : "-73.982200622558594",
+        "count" : "27055"
+      }, {
+        "item" : "-73.982093811035156",
+        "count" : "26937"
+      }, {
+        "item" : "-73.982246398925781",
+        "count" : "26165"
+      }, {
+        "item" : "-73.982330322265625",
+        "count" : "25980"
+      }, {
+        "item" : "-73.982208251953125",
+        "count" : "25906"
+      }, {
+        "item" : "-73.982269287109375",
+        "count" : "25832"
+      }, {
+        "item" : "-73.982101440429688",
+        "count" : "25752"
+      }, {
+        "item" : "-73.982307434082031",
+        "count" : "25710"
+      }, {
+        "item" : "-73.98223876953125",
+        "count" : "25677"
+      }, {
+        "item" : "-73.982078552246094",
+        "count" : "25405"
+      }, {
+        "item" : "-73.982162475585937",
+        "count" : "25259"
+      }, {
+        "item" : "-73.982177734375",
+        "count" : "25164"
+      }, {
+        "item" : "-73.9822998046875",
+        "count" : "24584"
+      }, {
+        "item" : "-73.982261657714844",
+        "count" : "24446"
+      }, {
+        "item" : "-73.982383728027344",
+        "count" : "24055"
+      }, {
+        "item" : "-73.982063293457031",
+        "count" : "23822"
+      } ],
+      "smallest" : "-165.08189392089844",
+      "count" : "131165043",
+      "cardinality" : "53448"
+    },
+    "format" : { }
+  }, {
+    "id" : 301222803,
+    "name" : "pickup_latitude",
+    "dataTypeName" : "number",
+    "fieldName" : "pickup_latitude",
+    "position" : 8,
+    "renderTypeName" : "number",
+    "tableColumnId" : 41269911,
+    "width" : 280,
+    "cachedContents" : {
+      "largest" : "66.856819152832031",
+      "non_null" : "69406520",
+      "null" : "61758523",
+      "top" : [ {
+        "item" : "0",
+        "count" : "988019"
+      }, {
+        "item" : "40.77410888671875",
+        "count" : "19781"
+      }, {
+        "item" : "40.774120330810547",
+        "count" : "19676"
+      }, {
+        "item" : "40.774070739746094",
+        "count" : "18214"
+      }, {
+        "item" : "40.774101257324219",
+        "count" : "17784"
+      }, {
+        "item" : "40.774078369140625",
+        "count" : "17318"
+      }, {
+        "item" : "40.774051666259766",
+        "count" : "17316"
+      }, {
+        "item" : "40.774089813232422",
+        "count" : "17139"
+      }, {
+        "item" : "40.774158477783203",
+        "count" : "16916"
+      }, {
+        "item" : "40.774131774902344",
+        "count" : "16806"
+      }, {
+        "item" : "40.774139404296875",
+        "count" : "16369"
+      }, {
+        "item" : "40.773738861083984",
+        "count" : "15363"
+      }, {
+        "item" : "40.774028778076172",
+        "count" : "15149"
+      }, {
+        "item" : "40.774181365966797",
+        "count" : "14414"
+      }, {
+        "item" : "40.774150848388672",
+        "count" : "14139"
+      }, {
+        "item" : "40.773761749267578",
+        "count" : "13975"
+      }, {
+        "item" : "40.751178741455078",
+        "count" : "13639"
+      }, {
+        "item" : "40.774040222167969",
+        "count" : "13479"
+      }, {
+        "item" : "40.751121520996094",
+        "count" : "13439"
+      }, {
+        "item" : "40.773788452148438",
+        "count" : "13324"
+      } ],
+      "smallest" : "-77.03948974609375",
+      "count" : "131165043",
+      "cardinality" : "83076"
+    },
+    "format" : { }
+  }, {
+    "id" : 301222804,
+    "name" : "RatecodeID",
+    "dataTypeName" : "number",
+    "fieldName" : "ratecodeid",
+    "position" : 9,
+    "renderTypeName" : "number",
+    "tableColumnId" : 41269912,
+    "width" : 220,
+    "cachedContents" : {
+      "largest" : "99",
+      "non_null" : "131165043",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1",
+        "count" : "127524384"
+      }, {
+        "item" : "2",
+        "count" : "2886607"
+      }, {
+        "item" : "5",
+        "count" : "420170"
+      }, {
+        "item" : "3",
+        "count" : "260694"
+      }, {
+        "item" : "4",
+        "count" : "61004"
+      }, {
+        "item" : "99",
+        "count" : "10929"
+      }, {
+        "item" : "6",
+        "count" : "1255"
+      } ],
+      "smallest" : "1",
+      "count" : "131165043",
+      "cardinality" : "7"
+    },
+    "format" : { }
+  }, {
+    "id" : 301222805,
+    "name" : "store_and_fwd_flag",
+    "dataTypeName" : "text",
+    "fieldName" : "store_and_fwd_flag",
+    "position" : 10,
+    "renderTypeName" : "text",
+    "tableColumnId" : 41269913,
+    "width" : 316,
+    "cachedContents" : {
+      "largest" : "Y",
+      "non_null" : "131165043",
+      "null" : "0",
+      "top" : [ {
+        "item" : "N",
+        "count" : "130417250"
+      }, {
+        "item" : "Y",
+        "count" : "747793"
+      } ],
+      "smallest" : "N",
+      "count" : "131165043",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 301222806,
+    "name" : "dropoff_longitude",
+    "dataTypeName" : "number",
+    "fieldName" : "dropoff_longitude",
+    "position" : 11,
+    "renderTypeName" : "number",
+    "tableColumnId" : 41269914,
+    "width" : 304,
+    "cachedContents" : {
+      "largest" : "106.24687957763672",
+      "non_null" : "69406520",
+      "null" : "61758523",
+      "top" : [ {
+        "item" : "0",
+        "count" : "929238"
+      }, {
+        "item" : "-73.982330322265625",
+        "count" : "20236"
+      }, {
+        "item" : "-73.982223510742188",
+        "count" : "20112"
+      }, {
+        "item" : "-73.982383728027344",
+        "count" : "19915"
+      }, {
+        "item" : "-73.982307434082031",
+        "count" : "19337"
+      }, {
+        "item" : "-73.982269287109375",
+        "count" : "19003"
+      }, {
+        "item" : "-73.982200622558594",
+        "count" : "19003"
+      }, {
+        "item" : "-73.982139587402344",
+        "count" : "18835"
+      }, {
+        "item" : "-73.982246398925781",
+        "count" : "18762"
+      }, {
+        "item" : "-73.982093811035156",
+        "count" : "18754"
+      }, {
+        "item" : "-73.98211669921875",
+        "count" : "18672"
+      }, {
+        "item" : "-73.982368469238281",
+        "count" : "18648"
+      }, {
+        "item" : "-73.9822998046875",
+        "count" : "18552"
+      }, {
+        "item" : "-73.991378784179688",
+        "count" : "18501"
+      }, {
+        "item" : "-73.98223876953125",
+        "count" : "18383"
+      }, {
+        "item" : "-73.982353210449219",
+        "count" : "18214"
+      }, {
+        "item" : "-73.991340637207031",
+        "count" : "18128"
+      }, {
+        "item" : "-73.982261657714844",
+        "count" : "18068"
+      }, {
+        "item" : "-73.982208251953125",
+        "count" : "18059"
+      }, {
+        "item" : "-73.982292175292969",
+        "count" : "18023"
+      } ],
+      "smallest" : "-161.69866943359375",
+      "count" : "131165043",
+      "cardinality" : "87671"
+    },
+    "format" : { }
+  }, {
+    "id" : 301222807,
+    "name" : "dropoff_latitude",
+    "dataTypeName" : "number",
+    "fieldName" : "dropoff_latitude",
+    "position" : 12,
+    "renderTypeName" : "number",
+    "tableColumnId" : 41269915,
+    "width" : 292,
+    "cachedContents" : {
+      "largest" : "405.31668090820312",
+      "non_null" : "69406520",
+      "null" : "61758523",
+      "top" : [ {
+        "item" : "0",
+        "count" : "929238"
+      }, {
+        "item" : "40.774341583251953",
+        "count" : "12481"
+      }, {
+        "item" : "40.750148773193359",
+        "count" : "12455"
+      }, {
+        "item" : "40.750091552734375",
+        "count" : "11946"
+      }, {
+        "item" : "40.774330139160156",
+        "count" : "11758"
+      }, {
+        "item" : "40.750068664550781",
+        "count" : "11746"
+      }, {
+        "item" : "40.750198364257813",
+        "count" : "11706"
+      }, {
+        "item" : "40.774311065673828",
+        "count" : "11702"
+      }, {
+        "item" : "40.750110626220703",
+        "count" : "11701"
+      }, {
+        "item" : "40.774318695068359",
+        "count" : "11633"
+      }, {
+        "item" : "40.750171661376953",
+        "count" : "11543"
+      }, {
+        "item" : "40.774288177490234",
+        "count" : "11263"
+      }, {
+        "item" : "40.750038146972656",
+        "count" : "11115"
+      }, {
+        "item" : "40.750221252441406",
+        "count" : "10888"
+      }, {
+        "item" : "40.750118255615234",
+        "count" : "10843"
+      }, {
+        "item" : "40.750141143798828",
+        "count" : "10766"
+      }, {
+        "item" : "40.750129699707031",
+        "count" : "10694"
+      }, {
+        "item" : "40.750331878662109",
+        "count" : "10590"
+      }, {
+        "item" : "40.750278472900391",
+        "count" : "10478"
+      }, {
+        "item" : "40.774360656738281",
+        "count" : "10345"
+      } ],
+      "smallest" : "-77.03948974609375",
+      "count" : "131165043",
+      "cardinality" : "114358"
+    },
+    "format" : { }
+  }, {
+    "id" : 301222808,
+    "name" : "payment_type",
+    "dataTypeName" : "number",
+    "fieldName" : "payment_type",
+    "position" : 13,
+    "renderTypeName" : "number",
+    "tableColumnId" : 41269916,
+    "width" : 244,
+    "cachedContents" : {
+      "largest" : "5",
+      "non_null" : "131165043",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1",
+        "count" : "86187728"
+      }, {
+        "item" : "2",
+        "count" : "44241313"
+      }, {
+        "item" : "3",
+        "count" : "554082"
+      }, {
+        "item" : "4",
+        "count" : "181908"
+      }, {
+        "item" : "5",
+        "count" : "12"
+      } ],
+      "smallest" : "1",
+      "count" : "131165043",
+      "cardinality" : "5"
+    },
+    "format" : { }
+  }, {
+    "id" : 301222809,
+    "name" : "fare_amount",
+    "dataTypeName" : "number",
+    "fieldName" : "fare_amount",
+    "position" : 14,
+    "renderTypeName" : "number",
+    "tableColumnId" : 41269917,
+    "width" : 232,
+    "cachedContents" : {
+      "largest" : "647561.71",
+      "non_null" : "131165043",
+      "null" : "0",
+      "top" : [ {
+        "item" : "6",
+        "count" : "6259518"
+      }, {
+        "item" : "6.5",
+        "count" : "6240951"
+      }, {
+        "item" : "7",
+        "count" : "6136599"
+      }, {
+        "item" : "5.5",
+        "count" : "6047917"
+      }, {
+        "item" : "7.5",
+        "count" : "5916402"
+      }, {
+        "item" : "8",
+        "count" : "5674830"
+      }, {
+        "item" : "5",
+        "count" : "5533731"
+      }, {
+        "item" : "8.5",
+        "count" : "5347540"
+      }, {
+        "item" : "9",
+        "count" : "5034552"
+      }, {
+        "item" : "9.5",
+        "count" : "4684288"
+      }, {
+        "item" : "4.5",
+        "count" : "4540238"
+      }, {
+        "item" : "10",
+        "count" : "4358638"
+      }, {
+        "item" : "10.5",
+        "count" : "3993541"
+      }, {
+        "item" : "11",
+        "count" : "3676461"
+      }, {
+        "item" : "11.5",
+        "count" : "3358363"
+      }, {
+        "item" : "4",
+        "count" : "3177662"
+      }, {
+        "item" : "12",
+        "count" : "3096432"
+      }, {
+        "item" : "52",
+        "count" : "2912490"
+      }, {
+        "item" : "12.5",
+        "count" : "2817116"
+      }, {
+        "item" : "13",
+        "count" : "2591638"
+      } ],
+      "smallest" : "-957.6",
+      "count" : "131165043",
+      "cardinality" : "6595"
+    },
+    "format" : { }
+  }, {
+    "id" : 301222810,
+    "name" : "extra",
+    "dataTypeName" : "number",
+    "fieldName" : "extra",
+    "position" : 15,
+    "renderTypeName" : "number",
+    "tableColumnId" : 41269918,
+    "width" : 160,
+    "cachedContents" : {
+      "largest" : "652.8",
+      "non_null" : "131165043",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "67697713"
+      }, {
+        "item" : "0.5",
+        "count" : "43205791"
+      }, {
+        "item" : "1",
+        "count" : "19770626"
+      }, {
+        "item" : "4.5",
+        "count" : "462745"
+      }, {
+        "item" : "-0.5",
+        "count" : "18786"
+      }, {
+        "item" : "-1",
+        "count" : "7133"
+      }, {
+        "item" : "-4.5",
+        "count" : "705"
+      }, {
+        "item" : "1.5",
+        "count" : "255"
+      }, {
+        "item" : "5.5",
+        "count" : "234"
+      }, {
+        "item" : "0.02",
+        "count" : "168"
+      }, {
+        "item" : "2",
+        "count" : "84"
+      }, {
+        "item" : "5",
+        "count" : "57"
+      }, {
+        "item" : "0.3",
+        "count" : "50"
+      }, {
+        "item" : "4.54",
+        "count" : "47"
+      }, {
+        "item" : "2.5",
+        "count" : "43"
+      }, {
+        "item" : "0.25",
+        "count" : "31"
+      }, {
+        "item" : "0.2",
+        "count" : "26"
+      }, {
+        "item" : "0.8",
+        "count" : "23"
+      }, {
+        "item" : "0.01",
+        "count" : "22"
+      }, {
+        "item" : "4.72",
+        "count" : "22"
+      } ],
+      "smallest" : "-58.5",
+      "count" : "131165043",
+      "cardinality" : "214"
+    },
+    "format" : { }
+  }, {
+    "id" : 301222811,
+    "name" : "mta_tax",
+    "dataTypeName" : "number",
+    "fieldName" : "mta_tax",
+    "position" : 16,
+    "renderTypeName" : "number",
+    "tableColumnId" : 41269919,
+    "width" : 184,
+    "cachedContents" : {
+      "largest" : "89.7",
+      "non_null" : "131165043",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.5",
+        "count" : "130521582"
+      }, {
+        "item" : "0",
+        "count" : "588587"
+      }, {
+        "item" : "-0.5",
+        "count" : "53898"
+      }, {
+        "item" : "0.25",
+        "count" : "553"
+      }, {
+        "item" : "1.74",
+        "count" : "62"
+      }, {
+        "item" : "0.3",
+        "count" : "54"
+      }, {
+        "item" : "-1",
+        "count" : "48"
+      }, {
+        "item" : "3",
+        "count" : "36"
+      }, {
+        "item" : "1.76",
+        "count" : "26"
+      }, {
+        "item" : "0.35",
+        "count" : "19"
+      }, {
+        "item" : "0.65",
+        "count" : "16"
+      }, {
+        "item" : "0.32",
+        "count" : "11"
+      }, {
+        "item" : "0.9",
+        "count" : "10"
+      }, {
+        "item" : "-2.7",
+        "count" : "9"
+      }, {
+        "item" : "32.02",
+        "count" : "8"
+      }, {
+        "item" : "53.84",
+        "count" : "8"
+      }, {
+        "item" : "0.1",
+        "count" : "6"
+      }, {
+        "item" : "0.4",
+        "count" : "4"
+      }, {
+        "item" : "2.57",
+        "count" : "4"
+      }, {
+        "item" : "0.05",
+        "count" : "4"
+      } ],
+      "smallest" : "-2.7",
+      "count" : "131165043",
+      "cardinality" : "101"
+    },
+    "format" : { }
+  }, {
+    "id" : 301222812,
+    "name" : "tip_amount",
+    "dataTypeName" : "number",
+    "fieldName" : "tip_amount",
+    "position" : 17,
+    "renderTypeName" : "number",
+    "tableColumnId" : 41269920,
+    "width" : 220,
+    "cachedContents" : {
+      "largest" : "999.99",
+      "non_null" : "131165043",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "48397459"
+      }, {
+        "item" : "1",
+        "count" : "8913653"
+      }, {
+        "item" : "2",
+        "count" : "4599938"
+      }, {
+        "item" : "1.5",
+        "count" : "1942454"
+      }, {
+        "item" : "3",
+        "count" : "1481101"
+      }, {
+        "item" : "1.56",
+        "count" : "1174987"
+      }, {
+        "item" : "1.66",
+        "count" : "1172160"
+      }, {
+        "item" : "1.46",
+        "count" : "1167311"
+      }, {
+        "item" : "1.95",
+        "count" : "1167078"
+      }, {
+        "item" : "1.76",
+        "count" : "1144320"
+      }, {
+        "item" : "1.45",
+        "count" : "1116675"
+      }, {
+        "item" : "1.36",
+        "count" : "1115084"
+      }, {
+        "item" : "1.86",
+        "count" : "1109050"
+      }, {
+        "item" : "1.96",
+        "count" : "1061126"
+      }, {
+        "item" : "1.55",
+        "count" : "1042636"
+      }, {
+        "item" : "1.2",
+        "count" : "1040526"
+      }, {
+        "item" : "2.06",
+        "count" : "1012397"
+      }, {
+        "item" : "1.26",
+        "count" : "1006703"
+      }, {
+        "item" : "1.7",
+        "count" : "992917"
+      }, {
+        "item" : "2.45",
+        "count" : "973073"
+      } ],
+      "smallest" : "-220.8",
+      "count" : "131165043",
+      "cardinality" : "6996"
+    },
+    "format" : { }
+  }, {
+    "id" : 301222813,
+    "name" : "tolls_amount",
+    "dataTypeName" : "number",
+    "fieldName" : "tolls_amount",
+    "position" : 18,
+    "renderTypeName" : "number",
+    "tableColumnId" : 41269921,
+    "width" : 244,
+    "cachedContents" : {
+      "largest" : "1566.95",
+      "non_null" : "131165043",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "124262212"
+      }, {
+        "item" : "5.54",
+        "count" : "6390437"
+      }, {
+        "item" : "10.5",
+        "count" : "100922"
+      }, {
+        "item" : "12.5",
+        "count" : "87905"
+      }, {
+        "item" : "2.54",
+        "count" : "64580"
+      }, {
+        "item" : "11.08",
+        "count" : "33289"
+      }, {
+        "item" : "8",
+        "count" : "13943"
+      }, {
+        "item" : "17.5",
+        "count" : "13520"
+      }, {
+        "item" : "15.5",
+        "count" : "11291"
+      }, {
+        "item" : "16.62",
+        "count" : "10128"
+      }, {
+        "item" : "18.04",
+        "count" : "9895"
+      }, {
+        "item" : "16.04",
+        "count" : "8263"
+      }, {
+        "item" : "16.5",
+        "count" : "7532"
+      }, {
+        "item" : "15",
+        "count" : "6818"
+      }, {
+        "item" : "18.5",
+        "count" : "6207"
+      }, {
+        "item" : "18",
+        "count" : "5296"
+      }, {
+        "item" : "17",
+        "count" : "5089"
+      }, {
+        "item" : "2.08",
+        "count" : "4939"
+      }, {
+        "item" : "21",
+        "count" : "4744"
+      }, {
+        "item" : "16",
+        "count" : "4177"
+      } ],
+      "smallest" : "-99.99",
+      "count" : "131165043",
+      "cardinality" : "3059"
+    },
+    "format" : { }
+  }, {
+    "id" : 301222814,
+    "name" : "improvement_surcharge",
+    "dataTypeName" : "number",
+    "fieldName" : "improvement_surcharge",
+    "position" : 19,
+    "renderTypeName" : "number",
+    "tableColumnId" : 41269922,
+    "width" : 352,
+    "cachedContents" : {
+      "largest" : "11.64",
+      "non_null" : "131165043",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.3",
+        "count" : "131077573"
+      }, {
+        "item" : "-0.3",
+        "count" : "55715"
+      }, {
+        "item" : "0",
+        "count" : "31678"
+      }, {
+        "item" : "0.17",
+        "count" : "12"
+      }, {
+        "item" : "0.6",
+        "count" : "12"
+      }, {
+        "item" : "0.19",
+        "count" : "8"
+      }, {
+        "item" : "0.08",
+        "count" : "7"
+      }, {
+        "item" : "0.1",
+        "count" : "7"
+      }, {
+        "item" : "0.09",
+        "count" : "4"
+      }, {
+        "item" : "0.18",
+        "count" : "3"
+      }, {
+        "item" : "0.76",
+        "count" : "2"
+      }, {
+        "item" : "0.16",
+        "count" : "2"
+      }, {
+        "item" : "0.37",
+        "count" : "1"
+      }, {
+        "item" : "0.39",
+        "count" : "1"
+      }, {
+        "item" : "0.52",
+        "count" : "1"
+      }, {
+        "item" : "0.54",
+        "count" : "1"
+      }, {
+        "item" : "0.73",
+        "count" : "1"
+      }, {
+        "item" : "0.94",
+        "count" : "1"
+      }, {
+        "item" : "1.1",
+        "count" : "1"
+      }, {
+        "item" : "3.1",
+        "count" : "1"
+      } ],
+      "smallest" : "-0.3",
+      "count" : "131165043",
+      "cardinality" : "32"
+    },
+    "format" : { }
+  }, {
+    "id" : 301222815,
+    "name" : "total_amount",
+    "dataTypeName" : "number",
+    "fieldName" : "total_amount",
+    "position" : 20,
+    "renderTypeName" : "number",
+    "tableColumnId" : 41269923,
+    "width" : 244,
+    "cachedContents" : {
+      "largest" : "647567.44",
+      "non_null" : "131165043",
+      "null" : "0",
+      "top" : [ {
+        "item" : "7.8",
+        "count" : "3165045"
+      }, {
+        "item" : "7.3",
+        "count" : "3127644"
+      }, {
+        "item" : "8.3",
+        "count" : "3107308"
+      }, {
+        "item" : "8.8",
+        "count" : "3078732"
+      }, {
+        "item" : "6.8",
+        "count" : "3001961"
+      }, {
+        "item" : "9.3",
+        "count" : "2810292"
+      }, {
+        "item" : "6.3",
+        "count" : "2707760"
+      }, {
+        "item" : "9.8",
+        "count" : "2651690"
+      }, {
+        "item" : "10.3",
+        "count" : "2468423"
+      }, {
+        "item" : "10.8",
+        "count" : "2325890"
+      }, {
+        "item" : "5.8",
+        "count" : "2313405"
+      }, {
+        "item" : "11.3",
+        "count" : "2133663"
+      }, {
+        "item" : "11.8",
+        "count" : "1996365"
+      }, {
+        "item" : "12.3",
+        "count" : "1844669"
+      }, {
+        "item" : "5.3",
+        "count" : "1782315"
+      }, {
+        "item" : "12.8",
+        "count" : "1733466"
+      }, {
+        "item" : "13.3",
+        "count" : "1603847"
+      }, {
+        "item" : "13.8",
+        "count" : "1482861"
+      }, {
+        "item" : "14.3",
+        "count" : "1360559"
+      }, {
+        "item" : "14.8",
+        "count" : "1253682"
+      } ],
+      "smallest" : "-958.4",
+      "count" : "131165043",
+      "cardinality" : "22378"
+    },
+    "format" : { }
+  }, {
+    "id" : 301224055,
+    "name" : "PULocationID",
+    "dataTypeName" : "text",
+    "fieldName" : "pulocationid",
+    "position" : 21,
+    "renderTypeName" : "text",
+    "tableColumnId" : 47189427,
+    "width" : 100,
+    "cachedContents" : {
+      "largest" : "99",
+      "non_null" : "61758523",
+      "null" : "69406520",
+      "top" : [ {
+        "item" : "237",
+        "count" : "2338637"
+      }, {
+        "item" : "161",
+        "count" : "2195821"
+      }, {
+        "item" : "186",
+        "count" : "2194798"
+      }, {
+        "item" : "236",
+        "count" : "2093612"
+      }, {
+        "item" : "162",
+        "count" : "2042671"
+      }, {
+        "item" : "234",
+        "count" : "1999087"
+      }, {
+        "item" : "230",
+        "count" : "1989008"
+      }, {
+        "item" : "170",
+        "count" : "1978615"
+      }, {
+        "item" : "48",
+        "count" : "1965556"
+      }, {
+        "item" : "79",
+        "count" : "1958015"
+      }, {
+        "item" : "142",
+        "count" : "1696076"
+      }, {
+        "item" : "163",
+        "count" : "1610247"
+      }, {
+        "item" : "107",
+        "count" : "1535827"
+      }, {
+        "item" : "68",
+        "count" : "1534184"
+      }, {
+        "item" : "164",
+        "count" : "1533351"
+      }, {
+        "item" : "138",
+        "count" : "1529683"
+      }, {
+        "item" : "239",
+        "count" : "1509590"
+      }, {
+        "item" : "132",
+        "count" : "1472387"
+      }, {
+        "item" : "141",
+        "count" : "1416735"
+      }, {
+        "item" : "249",
+        "count" : "1324583"
+      } ],
+      "smallest" : "1",
+      "count" : "131165043",
+      "cardinality" : "264"
+    },
+    "format" : { }
+  }, {
+    "id" : 301224106,
+    "name" : "DOLocationID",
+    "dataTypeName" : "text",
+    "fieldName" : "dolocationid",
+    "position" : 22,
+    "renderTypeName" : "text",
+    "tableColumnId" : 47189478,
+    "width" : 100,
+    "cachedContents" : {
+      "largest" : "99",
+      "non_null" : "61758523",
+      "null" : "69406520",
+      "top" : [ {
+        "item" : "161",
+        "count" : "2262546"
+      }, {
+        "item" : "236",
+        "count" : "2105454"
+      }, {
+        "item" : "237",
+        "count" : "2038004"
+      }, {
+        "item" : "170",
+        "count" : "1963207"
+      }, {
+        "item" : "230",
+        "count" : "1915008"
+      }, {
+        "item" : "162",
+        "count" : "1901425"
+      }, {
+        "item" : "186",
+        "count" : "1752496"
+      }, {
+        "item" : "234",
+        "count" : "1711302"
+      }, {
+        "item" : "48",
+        "count" : "1679499"
+      }, {
+        "item" : "79",
+        "count" : "1574990"
+      }, {
+        "item" : "142",
+        "count" : "1499387"
+      }, {
+        "item" : "163",
+        "count" : "1479958"
+      }, {
+        "item" : "239",
+        "count" : "1411464"
+      }, {
+        "item" : "68",
+        "count" : "1410388"
+      }, {
+        "item" : "141",
+        "count" : "1398682"
+      }, {
+        "item" : "164",
+        "count" : "1339019"
+      }, {
+        "item" : "107",
+        "count" : "1300642"
+      }, {
+        "item" : "238",
+        "count" : "1138438"
+      }, {
+        "item" : "246",
+        "count" : "1103662"
+      }, {
+        "item" : "231",
+        "count" : "1103116"
+      } ],
+      "smallest" : "1",
+      "count" : "131165043",
+      "cardinality" : "264"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "rdfClass" : "",
+    "rdfSubject" : "0",
+    "attachments" : [ {
+      "filename" : "Yellow_Taxi_Trip_Data_Data_Dictionary.xlsx",
+      "assetId" : "2daea3d9-53e5-4287-9022-c8d7994b8c56",
+      "name" : "Yellow_Taxi_Trip_Data_Data_Dictionary.xlsx"
+    } ],
+    "custom_fields" : {
+      "Data Collection" : {
+        "Data Collection" : "TLC Trip Data"
+      },
+      "Update" : {
+        "Automation" : "Yes",
+        "Update Frequency Details" : "As this is historical data, the dataset is only published once. The data will only be changed rarely if there are corrections needed.",
+        "Date Made Public" : "6/22/2017",
+        "Update Frequency" : "As needed",
+        "Data Change Frequency" : "As needed"
+      },
+      "Dataset Information" : {
+        "Agency" : "Taxi and Limousine Commission (TLC)"
+      }
+    },
+    "rowLabel" : "taxi trip record",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ],
+    "renderTypeConfig" : {
+      "visible" : {
+        "table" : true
+      }
+    }
+  },
+  "owner" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "yellow taxi", "trip data", "fhv", "trip", "base", "high volume", "uber", "lyft", "via" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

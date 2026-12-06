@@ -1,0 +1,683 @@
+{
+  "id" : "vqu8-xef9",
+  "name" : "Taxi and  For Hire Vehicle (FHV) Relief Stands",
+  "assetType" : "dataset",
+  "attribution" : "Department of Transportation (DOT)",
+  "attributionLink" : "https://www.nyc.gov/html/dot/html/motorist/taxirelief.shtml",
+  "averageRating" : 0,
+  "category" : "Transportation",
+  "createdAt" : 1692121945,
+  "description" : "This data details the location of the Taxi and For Hire Vehicle(FHV) stands and the number of spaces provided. Taxi and FHV relief stands allow drivers to park their vehicles for up to one hour. This gives drivers the opportunity to leave their vehicles and take care of personal needs. \n\n<b>TNOTE:</b> Taxi and FHV relief stands should not be confused with taxi stands. Taxi stands allow drivers to wait in their cars to pick up passengers.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 3039,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 39875816,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1692122308,
+  "publicationGroup" : 19255976,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1796124758,
+  "rowsUpdatedBy" : "8xiq-st2k",
+  "tableId" : 19255976,
+  "totalTimesRated" : 0,
+  "viewCount" : 22198,
+  "viewLastModified" : 1796124757,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1698434045,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 5878317,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1698434027,
+    "targetAudience" : "public",
+    "workflowId" : 2285,
+    "reviewer" : {
+      "id" : "d5dp-fses",
+      "displayName" : "afinkel"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1698434045,
+      "failureCount" : 0,
+      "startedAt" : 1698434045,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "d5dp-fses",
+      "displayName" : "afinkel"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 579675253,
+    "name" : "the_geom",
+    "dataTypeName" : "multiline",
+    "description" : "Geometry column",
+    "fieldName" : "the_geom",
+    "position" : 1,
+    "renderTypeName" : "multiline",
+    "tableColumnId" : 147968518,
+    "format" : { }
+  }, {
+    "id" : 579675252,
+    "name" : "Order Number",
+    "dataTypeName" : "text",
+    "description" : "Order number for the work order.  Order numbers may repeat, but not within a borough.",
+    "fieldName" : "order_no",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 147968517,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "110",
+      "count" : "110",
+      "cardinality" : "110"
+    },
+    "format" : { }
+  }, {
+    "id" : 579675251,
+    "name" : "Borough",
+    "dataTypeName" : "text",
+    "description" : "The borough where Taxi or Taxi/For Hire Vehicle relief stand is located. ",
+    "fieldName" : "borough",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 147968516,
+    "cachedContents" : {
+      "non_null" : "110",
+      "largest" : "Queens",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Manhattan",
+        "count" : "69"
+      }, {
+        "item" : "Queens",
+        "count" : "26"
+      }, {
+        "item" : "Bronx",
+        "count" : "12"
+      }, {
+        "item" : "Brooklyn",
+        "count" : "3"
+      } ],
+      "smallest" : "Bronx",
+      "count" : "110",
+      "cardinality" : "110"
+    },
+    "format" : { }
+  }, {
+    "id" : 579675250,
+    "name" : "On Street",
+    "dataTypeName" : "text",
+    "description" : "Name of the street block where the sign is located on.",
+    "fieldName" : "on_street",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 147968515,
+    "cachedContents" : {
+      "non_null" : "110",
+      "largest" : "WEST KINGSBRIDGE ROAD",
+      "null" : "0",
+      "top" : [ {
+        "item" : "LEXINGTON AVENUE",
+        "count" : "4"
+      }, {
+        "item" : "EAST 28 STREET",
+        "count" : "3"
+      }, {
+        "item" : "6 AVENUE",
+        "count" : "3"
+      }, {
+        "item" : "9 AVENUE",
+        "count" : "3"
+      }, {
+        "item" : "DYCKMAN STREET",
+        "count" : "2"
+      }, {
+        "item" : "EAST 78 STREET",
+        "count" : "2"
+      }, {
+        "item" : "WEST 46 STREET",
+        "count" : "2"
+      }, {
+        "item" : "11 AVENUE",
+        "count" : "2"
+      }, {
+        "item" : "43 AVENUE",
+        "count" : "2"
+      }, {
+        "item" : "WEST 127 STREET",
+        "count" : "2"
+      }, {
+        "item" : "3 AVENUE",
+        "count" : "2"
+      }, {
+        "item" : "PARK AVENUE",
+        "count" : "2"
+      }, {
+        "item" : "36 STREET",
+        "count" : "2"
+      }, {
+        "item" : "31 STREET",
+        "count" : "2"
+      }, {
+        "item" : "WEST 41 STREET",
+        "count" : "2"
+      }, {
+        "item" : "THOMPSON STREET",
+        "count" : "1"
+      }, {
+        "item" : "CROSBY STREET",
+        "count" : "1"
+      }, {
+        "item" : "44 ROAD",
+        "count" : "1"
+      }, {
+        "item" : "WEST 20 STREET",
+        "count" : "1"
+      }, {
+        "item" : "GREENWICH STREET",
+        "count" : "1"
+      } ],
+      "smallest" : "11 AVENUE",
+      "count" : "110",
+      "cardinality" : "110"
+    },
+    "format" : { }
+  }, {
+    "id" : 579675249,
+    "name" : "From Street",
+    "dataTypeName" : "text",
+    "description" : "Name of street that intersects at the beginning of the block.",
+    "fieldName" : "from_stree",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 147968514,
+    "cachedContents" : {
+      "non_null" : "110",
+      "largest" : "WILSON AVENUE",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1 AVENUE",
+        "count" : "6"
+      }, {
+        "item" : "9 AVENUE",
+        "count" : "5"
+      }, {
+        "item" : "5 AVENUE",
+        "count" : "3"
+      }, {
+        "item" : "10 AVENUE",
+        "count" : "3"
+      }, {
+        "item" : "34 AVENUE",
+        "count" : "3"
+      }, {
+        "item" : "AVENUE A",
+        "count" : "3"
+      }, {
+        "item" : "11 AVENUE",
+        "count" : "2"
+      }, {
+        "item" : "8 AVENUE",
+        "count" : "2"
+      }, {
+        "item" : "ST NICHOLAS AVENUE",
+        "count" : "2"
+      }, {
+        "item" : "SKILLMAN AVENUE",
+        "count" : "2"
+      }, {
+        "item" : "EAST 26 STREET",
+        "count" : "2"
+      }, {
+        "item" : "7 AVENUE",
+        "count" : "2"
+      }, {
+        "item" : "43 AVENUE",
+        "count" : "2"
+      }, {
+        "item" : "37 AVENUE",
+        "count" : "2"
+      }, {
+        "item" : "EAST 29 STREET",
+        "count" : "2"
+      }, {
+        "item" : "21 STREET",
+        "count" : "2"
+      }, {
+        "item" : "LEXINGTON AVENUE",
+        "count" : "2"
+      }, {
+        "item" : "PARK AVENUE SOUTH",
+        "count" : "2"
+      }, {
+        "item" : "EAST 135 STREET",
+        "count" : "2"
+      }, {
+        "item" : "CARPENTER AVENUE",
+        "count" : "1"
+      } ],
+      "smallest" : "10 AVENUE",
+      "count" : "110",
+      "cardinality" : "110"
+    },
+    "format" : { }
+  }, {
+    "id" : 579675248,
+    "name" : "To Street",
+    "dataTypeName" : "text",
+    "description" : "Name of the street that intersects at the end of the block.",
+    "fieldName" : "to_street",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 147968513,
+    "cachedContents" : {
+      "non_null" : "110",
+      "largest" : "YORK AVENUE",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2 AVENUE",
+        "count" : "6"
+      }, {
+        "item" : "10 AVENUE",
+        "count" : "4"
+      }, {
+        "item" : "BROADWAY",
+        "count" : "4"
+      }, {
+        "item" : "11 AVENUE",
+        "count" : "3"
+      }, {
+        "item" : "9 AVENUE",
+        "count" : "3"
+      }, {
+        "item" : "1 AVENUE",
+        "count" : "3"
+      }, {
+        "item" : "43 AVENUE",
+        "count" : "3"
+      }, {
+        "item" : "EAST 27 STREET",
+        "count" : "2"
+      }, {
+        "item" : "36 STREET",
+        "count" : "2"
+      }, {
+        "item" : "11 STREET",
+        "count" : "2"
+      }, {
+        "item" : "EAST 138 STREET",
+        "count" : "2"
+      }, {
+        "item" : "SKILLMAN AVENUE",
+        "count" : "2"
+      }, {
+        "item" : "6 AVENUE",
+        "count" : "2"
+      }, {
+        "item" : "MADISON AVENUE",
+        "count" : "2"
+      }, {
+        "item" : "35 AVENUE",
+        "count" : "2"
+      }, {
+        "item" : "8 AVENUE",
+        "count" : "2"
+      }, {
+        "item" : "WEST 126 STREET",
+        "count" : "2"
+      }, {
+        "item" : "EAST 28 STREET",
+        "count" : "1"
+      }, {
+        "item" : "EASTCHESTER ROAD",
+        "count" : "1"
+      }, {
+        "item" : "BEEKMAN STREET",
+        "count" : "1"
+      } ],
+      "smallest" : "10 AVENUE",
+      "count" : "110",
+      "cardinality" : "110"
+    },
+    "format" : { }
+  }, {
+    "id" : 579675247,
+    "name" : "Side of the Street",
+    "dataTypeName" : "text",
+    "description" : "The side of the street where the relief stand is located.",
+    "fieldName" : "side_of_st",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 147968512,
+    "cachedContents" : {
+      "non_null" : "110",
+      "largest" : "W",
+      "null" : "0",
+      "top" : [ {
+        "item" : "N",
+        "count" : "37"
+      }, {
+        "item" : "S",
+        "count" : "33"
+      }, {
+        "item" : "E",
+        "count" : "20"
+      }, {
+        "item" : "W",
+        "count" : "20"
+      } ],
+      "smallest" : "E",
+      "count" : "110",
+      "cardinality" : "110"
+    },
+    "format" : { }
+  }, {
+    "id" : 579675246,
+    "name" : "Sign Description",
+    "dataTypeName" : "text",
+    "description" : "The regulation stated on the sign. ",
+    "fieldName" : "sign_descr",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 147968511,
+    "cachedContents" : {
+      "non_null" : "110",
+      "largest" : "TAXI (SYMBOL) TAXI RELIEF STAND 1 HOUR LIMIT MONDAY-FRIDAY 9AM-5PM -->",
+      "null" : "0",
+      "top" : [ {
+        "item" : "TAXI (SYMBOL) TAXI/FHV RELIEF STAND 1 HOUR LIMIT -->",
+        "count" : "45"
+      }, {
+        "item" : "TAXI (SYMBOL) TAXI RELIEF STAND 1 HOUR LIMIT -->",
+        "count" : "25"
+      }, {
+        "item" : "TAXI (SYMBOL) TAXI/FHV RELIEF STAND 1 HOUR LIMIT <->",
+        "count" : "10"
+      }, {
+        "item" : "TAXI (SYMBOL) TAXI RELIEF STAND 1 HOUR LIMIT 7AM-7PM ALL DAYS -->",
+        "count" : "5"
+      }, {
+        "item" : "TAXI (SYMBOL) TAXI RELIEF STAND 1 HOUR LIMIT <->",
+        "count" : "2"
+      }, {
+        "item" : "TAXI (SYMBOL) TAXI/FHV RELIEF STAND 1 HOUR LIMIT MONDAY-FRIDAY 8AM-6PM -->",
+        "count" : "2"
+      }, {
+        "item" : "TAXI (SYMBOL) TAXI/FHV RELIEF STAND 1 HOUR LIMIT 10:30AM-7PM ALL DAYS -->",
+        "count" : "2"
+      }, {
+        "item" : "TAXI (SYMBOL) TAXI/FHV Relief STAND 1 HOUR LIMIT 8AM-7PM EXCEPT SUNDAY -->",
+        "count" : "2"
+      }, {
+        "item" : "TAXI (SYMBOL) TAXI/FHV RELIEF STAND 1 HOUR LIMIT 7AM-7PM EXCEPT SUNDAY -->",
+        "count" : "1"
+      }, {
+        "item" : "FHV (SYMBOL) FHV RELIEF STAND 1 HOUR LIMIT 10AM-6PM ALL DAYS -->",
+        "count" : "1"
+      }, {
+        "item" : "TAXI (SYMBOL) TAXI RELIEF STAND 1 HOUR LIMIT 10:30AM-7PM ALL DAYS -->",
+        "count" : "1"
+      }, {
+        "item" : "TAXI (SYMBOL) TAXI RELIEF STAND 1 HOUR LIMIT MONDAY-FRIDAY 9AM-5PM -->",
+        "count" : "1"
+      }, {
+        "item" : "TAXI RELIEF STAND 1 HOUR LIMIT NO PARKING 7AM-10PM EXCEPT TAXIS W/ SINGLE ARROW",
+        "count" : "1"
+      }, {
+        "item" : "TAXI (SYMBOL) TAXI RELIEF STAND 1 HOUR LIMIT 7AM-10PM ALL DAYS -->",
+        "count" : "1"
+      }, {
+        "item" : "TAXI (SYMBOL) TAXI RELIEF STAND 1 HOUR LIMIT MONDAY-FRIDAY 8AM-6PM <->",
+        "count" : "1"
+      }, {
+        "item" : "TAXI (SYMBOL) TAXI/FHV RELIEF STAND 1 HOUR LIMIT 7AM-9PM ALL DAYS -->",
+        "count" : "1"
+      }, {
+        "item" : "TAXI (SYMBOL) TAXI/FHV RELIEF STAND 1 HOUR LIMIT MONDAY-FRIDAY 8AM-6PM <->",
+        "count" : "1"
+      }, {
+        "item" : "TAXI (SYMBOL) TAXI RELIEF STAND 1 HOUR LIMIT MONDAY-FRIDAY 6PM-2AM SATURDAY & SUNDAY ALL DAY --> (SUPERSEDES SP-375BA)",
+        "count" : "1"
+      }, {
+        "item" : "TAXI (SYMBOL) TAXI/FHV RELIEF STAND 1 HOUR LIMIT 5AM-MIDNIGHT ALL DAYS -->",
+        "count" : "1"
+      }, {
+        "item" : "TAXI (SYMBOL) TAXI/FHV RELIEF STAND 1 HOUR LIMIT 10AM-6PM EXCEPT SATURDAY -->",
+        "count" : "1"
+      } ],
+      "smallest" : "FHV (SYMBOL) FHV RELIEF STAND 1 HOUR LIMIT 10AM-6PM ALL DAYS -->",
+      "count" : "110",
+      "cardinality" : "110"
+    },
+    "format" : { }
+  }, {
+    "id" : 579675245,
+    "name" : "Relief Stand",
+    "dataTypeName" : "text",
+    "description" : "The type of vehicles allowed at the relief stand. Taxi or Taxi/FHV.",
+    "fieldName" : "relief_sta",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 147968510,
+    "cachedContents" : {
+      "non_null" : "110",
+      "largest" : "TAXI/FHV",
+      "null" : "0",
+      "top" : [ {
+        "item" : "TAXI/FHV",
+        "count" : "69"
+      }, {
+        "item" : "TAXI",
+        "count" : "41"
+      } ],
+      "smallest" : "TAXI",
+      "count" : "110",
+      "cardinality" : "110"
+    },
+    "format" : { }
+  }, {
+    "id" : 579675244,
+    "name" : "Space Count",
+    "dataTypeName" : "number",
+    "description" : "The number of vehicles that can park at the relief/rest stand.",
+    "fieldName" : "space_coun",
+    "position" : 10,
+    "renderTypeName" : "number",
+    "tableColumnId" : 147968509,
+    "cachedContents" : {
+      "non_null" : "110",
+      "largest" : "15",
+      "null" : "0",
+      "top" : [ {
+        "item" : "3",
+        "count" : "21"
+      }, {
+        "item" : "4",
+        "count" : "19"
+      }, {
+        "item" : "2",
+        "count" : "18"
+      }, {
+        "item" : "6",
+        "count" : "13"
+      }, {
+        "item" : "5",
+        "count" : "9"
+      }, {
+        "item" : "7",
+        "count" : "8"
+      }, {
+        "item" : "10",
+        "count" : "5"
+      }, {
+        "item" : "8",
+        "count" : "5"
+      }, {
+        "item" : "11",
+        "count" : "3"
+      }, {
+        "item" : "9",
+        "count" : "3"
+      }, {
+        "item" : "1",
+        "count" : "3"
+      }, {
+        "item" : "15",
+        "count" : "1"
+      }, {
+        "item" : "13",
+        "count" : "1"
+      }, {
+        "item" : "12",
+        "count" : "1"
+      } ],
+      "smallest" : "1",
+      "count" : "110",
+      "cardinality" : "110"
+    },
+    "format" : { }
+  }, {
+    "id" : 579675243,
+    "name" : "Shape Length",
+    "dataTypeName" : "number",
+    "description" : "The length of the street segment in feet. ",
+    "fieldName" : "shape_stle",
+    "position" : 11,
+    "renderTypeName" : "number",
+    "tableColumnId" : 147968508,
+    "cachedContents" : {
+      "non_null" : "110",
+      "largest" : "300.999556581",
+      "null" : "0",
+      "top" : [ {
+        "item" : "68.0001982662",
+        "count" : "1"
+      }, {
+        "item" : "42.0027820787",
+        "count" : "1"
+      }, {
+        "item" : "194.99948833",
+        "count" : "1"
+      }, {
+        "item" : "179.999389392",
+        "count" : "1"
+      }, {
+        "item" : "251.074374714",
+        "count" : "1"
+      }, {
+        "item" : "50.0025544153",
+        "count" : "1"
+      }, {
+        "item" : "62.0036815825",
+        "count" : "1"
+      }, {
+        "item" : "78.0000765092",
+        "count" : "1"
+      }, {
+        "item" : "300.999556581",
+        "count" : "1"
+      }, {
+        "item" : "79.9998932574",
+        "count" : "1"
+      }, {
+        "item" : "41.9998280409",
+        "count" : "1"
+      }, {
+        "item" : "44.9999758426",
+        "count" : "1"
+      }, {
+        "item" : "65.999905366",
+        "count" : "1"
+      }, {
+        "item" : "100.662851608",
+        "count" : "1"
+      }, {
+        "item" : "67.0000463589",
+        "count" : "1"
+      }, {
+        "item" : "46.999740686",
+        "count" : "1"
+      }, {
+        "item" : "87.000980144",
+        "count" : "1"
+      }, {
+        "item" : "134.999774403",
+        "count" : "1"
+      }, {
+        "item" : "77.9998573731",
+        "count" : "1"
+      }, {
+        "item" : "160.999652475",
+        "count" : "1"
+      } ],
+      "smallest" : "24.9386249179",
+      "count" : "110",
+      "cardinality" : "110"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "attachments" : [ {
+      "filename" : "Taxi_FHV_Stands_Data_Dictionary.xlsx",
+      "assetId" : "83af11f7-d63d-4d3e-9783-52918a4b3291",
+      "name" : "Taxi_FHV_Stands_Data_Dictionary.xlsx"
+    } ],
+    "custom_fields" : {
+      "Update" : {
+        "Automation" : "Yes",
+        "Date Made Public" : "10/27/2023",
+        "Update Frequency" : "Monthly",
+        "Data Change Frequency" : "Monthly"
+      },
+      "Dataset Information" : {
+        "Agency" : "Department of Transportation (DOT)"
+      }
+    },
+    "rowLabel" : "Taxi or Taxi/For Hire Vehicle Relief Stand",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "fhv", "taxi", "relief", "stand", "rest", "for hire vehicle", "vehicle" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

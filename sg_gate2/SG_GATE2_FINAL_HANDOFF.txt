@@ -1,0 +1,45 @@
+SINGAPORE GATE 2 — FINAL HANDOFF
+
+1. Final decision: SINGAPORE GATE 2 GO
+2. Acquisition mode: historical (official data.gov.sg API, date_time parameter); no prospective collection
+3. Observation period: 2026-11-01 to 2026-11-30, Asia/Singapore
+4. Snapshots: planned 1800, HTTP 200 1800, technically valid 1800
+5. Cadence: 08/13/17/21/23 h, 12 snapshots at 5-min steps (hh:00–hh:55) per block
+6. Study area: URA Master Plan 2019 Central Area (11 planning areas, 50 subzones)
+7. Available-taxi observations: mean 2967 island-wide per snapshot; mean 531 near the study area
+8. Primary outcome: block-mean count of available taxis within the buffer of the segment midpoint; ΔA = destination − origin
+9. Buffer: 100 m primary; 50 / 200 m sensitivity
+10. Proxy: frozen Tokyo COMB (A_C) selector, Tokyo temporal profile, unchanged weights/kernels, OSM 2026-11-15 inputs
+11. Taxi availability did NOT enter proxy construction or selection (selections hashed before evaluation)
+12. Origins: 2000 sampled (seed 42); attached at T = 15 m: 1930
+13. 100 m: P[ΔA>0] 0.456, P[ΔA<0] 0.265, net 0.191 [0.154, 0.212], mean ΔA 0.071 [0.054, 0.088]
+14. 200 m: P[ΔA>0] 0.589, P[ΔA<0] 0.320, net 0.269 [0.228, 0.291], mean ΔA 0.191 [0.157, 0.227]
+15. 300 m: P[ΔA>0] 0.641, P[ΔA<0] 0.316, net 0.324 [0.280, 0.345], mean ΔA 0.277 [0.237, 0.322]
+16. 500 m: P[ΔA>0] 0.695, P[ΔA<0] 0.286, net 0.408 [0.371, 0.433], mean ΔA 0.440 [0.385, 0.502]
+17. Stay fraction: 100 m 0.254, 200 m 0.077, 300 m 0.033, 500 m 0.012
+18. Mean chosen walk: 100 m 46 m (0.6 min), 200 m 124 m (1.7 min), 300 m 206 m (2.7 min), 500 m 366 m (4.9 min)
+19. Random selector net: 100 m 0.019, 200 m 0.031, 300 m 0.028, 500 m 0.031; COMB − random CI: [0.141, 0.191], [0.203, 0.257], [0.259, 0.313], [0.346, 0.398]
+20. Permutation p (global / within-subzone): 100 m 0.002 / 0.002, 200 m 0.002 / 0.002, 300 m 0.002 / 0.002, 500 m 0.002 / 0.002
+21. Heuristics: COMB − nearest major CI [0.037, 0.106], [0.008, 0.079], [-0.008, 0.058], [0.065, 0.130]; COMB − ROAD CI [0.009, 0.054], [-0.025, 0.026], [-0.047, 0.010], [0.034, 0.098]
+22. Clustered inference: crossed day × origin bootstrap; design effect vs naive origin × period SE 6.2, 6.2, 6.3, 6.2
+23. Buffer sensitivity: 50 m STABLE, 200 m STABLE
+24. Attachment sensitivity: T = 10 m STABLE, T = 25 m STABLE
+25. Distance frontier: diminishing returns
+26. Supply validation: SUPPLY EXTERNAL VALIDATION SUPPORTED
+27. NYC comparison: see CROSS_CITY_NYC_SG_TRIANGULATION.md (NYC Gate 1.6 primary net at T = 15 m: 100 m 0.176, 200 m 0.327, 300 m 0.369, 500 m 0.429)
+28. Strongest defensible mechanism: proxy-selected locations co-locate with reported vacant-taxi supply in central Singapore
+29. Cannot claim: shorter waiting, higher hail success, passenger demand, causal effect, generalization beyond central Singapore/Manhattan
+30. Hostile review: 0 FATAL, 7 MAJOR (HOSTILE_REVIEW_SG_GATE2.md)
+31. Clean reproduction: PASS
+32. Next step: author decision on cross-city scope before manuscript reconstruction
+33. Manuscript reconstruction: only after author review of NYC Gate 1.6 and SG Gate 2
+
+Pre-registration addendum fields:
+- Pre-registration commit: fdb9aa8070d712c0cda66c4259f4a09462f8a93a (predates all outcome analysis; see SG_GATE2_PREREGISTRATION_CHRONOLOGY_AUDIT.md; a pre-addendum partial acquisition was quarantined unused)
+- Planned requests 1800; successful 1800
+- Complete blocks 150; incomplete 0
+- Technically excluded 0; anomaly-flagged retained 1649
+- Days: weekday 20, weekend 8, public holiday 2
+- Within-hour aggregation: mean of valid snapshots (median as sensitivity)
+- Bootstrap: two-stage crossed (days within weekday/weekend strata, all blocks of a day kept; origins with replacement), B = 2000, percentile 95 % CI
+- 2016 historical sensitivity: NOT performed (excluded from the primary pass by the addendum)

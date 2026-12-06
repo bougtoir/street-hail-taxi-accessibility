@@ -1,0 +1,55 @@
+link_type,metric,k,n,estimate,ci_low,ci_high,note
+origin,gate2_flag_rate_weighted,,1930.0,0.019689119170984457,,,share of links flagged by the Gate 2 classifier (selected/entry weighted by multiplicity)
+origin,true_positive_rate_among_flagged,21.0,38.0,0.5526315789473685,0.3970602917908942,0.6985383468844911,stratum O-IMP (census)
+origin,false_positive_rate_among_flagged,17.0,38.0,0.4473684210526316,0.3014616531155089,0.6029397082091058,stratum O-IMP
+origin,category_share_among_true_invalid:CROSS_BARRIER,1.0,21.0,0.047619047619047616,0.008455769471923294,0.22669816586235464,
+origin,category_share_among_true_invalid:CROSS_CARRIAGEWAY,11.0,21.0,0.5238095238095238,0.32369217900266756,0.7165628770323705,
+origin,category_share_among_true_invalid:CROSS_STREET,5.0,21.0,0.23809523809523808,0.10627856389112261,0.45091581972345923,
+origin,category_share_among_true_invalid:NONPED_LINK,1.0,21.0,0.047619047619047616,0.008455769471923294,0.22669816586235464,
+origin,category_share_among_true_invalid:WRONG_STREET,3.0,21.0,0.14285714285714285,0.04980921798213492,0.346364941492295,
+origin,category_share_among_false_positive:BOUNDARY_ONLY,5.0,17.0,0.29411764705882354,0.13279793865556402,0.5313353332621391,
+origin,category_share_among_false_positive:CLASSIFIER_ARTEFACT,1.0,17.0,0.058823529411764705,0.01046013064516424,0.269825452035628,
+origin,category_share_among_false_positive:GRADE_2D_ARTEFACT,3.0,17.0,0.17647058823529413,0.0619101371254899,0.41029929017375777,
+origin,category_share_among_false_positive:JUNCTION_CORNER,7.0,17.0,0.4117647058823529,0.21610786039131383,0.6399492561448447,
+origin,category_share_among_false_positive:SEPARATE_SIDEWALK,1.0,17.0,0.058823529411764705,0.01046013064516424,0.269825452035628,
+origin,true_invalid_with_candidate_street_in_walk_graph,0.0,21.0,0.0,0.0,0.15464382326420195,"access-node shopping: Gate 2 accepts any reachable walk node within T of the midpoint, so a node on another street can be used even when the candidate street itself is walkable"
+origin,true_invalid_removed_by_segment_projection_alone,4.0,21.0,0.19047619047619047,0.07667440615177301,0.40000986539273287,midpoint hypothesis: replacing the midpoint by the nearest point on the same segment clears the crossing/nonadjacency flags
+origin,repaired_rule_rejects_true_invalid,20.0,21.0,0.9523809523809523,0.7733018341376452,0.9915442305280766,in-sample: the rule was designed after this audit
+origin,repaired_rule_accepts_valid,10.0,17.0,0.5882352941176471,0.36005074385515545,0.7838921396086862,in-sample
+selected,gate2_flag_rate_weighted,,1378.0,0.14445461305267976,,,share of links flagged by the Gate 2 classifier (selected/entry weighted by multiplicity)
+selected,true_positive_rate_among_flagged,45.0,50.0,0.9,0.7863950966521162,0.956524876008429,stratum S-IMP (random)
+selected,false_positive_rate_among_flagged,5.0,50.0,0.1,0.04347512399157111,0.2136049033478839,stratum S-IMP
+selected,category_share_among_true_invalid:ADJACENT_SEGMENT_SHORTCUT,7.0,45.0,0.15555555555555556,0.07745325311328677,0.28784190511248803,
+selected,category_share_among_true_invalid:CROSS_CARRIAGEWAY,16.0,45.0,0.35555555555555557,0.23218891356904048,0.5016445398804781,
+selected,category_share_among_true_invalid:CROSS_STREET,13.0,45.0,0.28888888888888886,0.1772991803190016,0.43368817472260224,
+selected,category_share_among_true_invalid:WRONG_STREET,9.0,45.0,0.2,0.10896004402509006,0.3382325131392944,
+selected,category_share_among_false_positive:CLASSIFIER_ARTEFACT,1.0,5.0,0.2,0.03622316096978745,0.6244717358814613,
+selected,category_share_among_false_positive:JUNCTION_CORNER,3.0,5.0,0.6,0.23071993220883708,0.8823817688407467,
+selected,category_share_among_false_positive:MIDPOINT_ONLY,1.0,5.0,0.2,0.03622316096978745,0.6244717358814613,
+selected,true_invalid_with_candidate_street_in_walk_graph,33.0,45.0,0.7333333333333333,0.5896088330282471,0.8403525113994538,"access-node shopping: Gate 2 accepts any reachable walk node within T of the midpoint, so a node on another street can be used even when the candidate street itself is walkable"
+selected,true_invalid_removed_by_segment_projection_alone,18.0,45.0,0.4,0.27024679447957545,0.5454840579085527,midpoint hypothesis: replacing the midpoint by the nearest point on the same segment clears the crossing/nonadjacency flags
+selected,repaired_rule_rejects_true_invalid,45.0,45.0,1.0,0.9213457380593594,1.0000000000000002,in-sample: the rule was designed after this audit
+selected,repaired_rule_accepts_valid,2.0,5.0,0.4,0.1176182311592533,0.769280067791163,in-sample
+candidate_entry,gate2_flag_rate_weighted,,10339.0,0.20325467522407878,,,share of links flagged by the Gate 2 classifier (selected/entry weighted by multiplicity)
+candidate_entry,true_positive_rate_among_flagged,22.0,25.0,0.88,0.7004380781662651,0.9583325864293191,stratum E-IMP (random)
+candidate_entry,false_positive_rate_among_flagged,3.0,25.0,0.12,0.04166741357068093,0.2995619218337349,stratum E-IMP
+candidate_entry,category_share_among_true_invalid:CROSS_CARRIAGEWAY,11.0,22.0,0.5,0.3072180469247956,0.6927819530752044,
+candidate_entry,category_share_among_true_invalid:CROSS_STREET,8.0,22.0,0.36363636363636365,0.19732972772607899,0.5704865065628195,
+candidate_entry,category_share_among_true_invalid:WRONG_STREET,3.0,22.0,0.13636363636363635,0.04748917264236269,0.3333541187947,
+candidate_entry,category_share_among_false_positive:BOUNDARY_ONLY,1.0,3.0,0.3333333333333333,0.0614903152761605,0.7923450448735121,
+candidate_entry,category_share_among_false_positive:GRADE_2D_ARTEFACT,1.0,3.0,0.3333333333333333,0.0614903152761605,0.7923450448735121,
+candidate_entry,category_share_among_false_positive:SEPARATE_SIDEWALK,1.0,3.0,0.3333333333333333,0.0614903152761605,0.7923450448735121,
+candidate_entry,true_invalid_with_candidate_street_in_walk_graph,20.0,22.0,0.9090909090909091,0.7218461934161421,0.9747051037171622,"access-node shopping: Gate 2 accepts any reachable walk node within T of the midpoint, so a node on another street can be used even when the candidate street itself is walkable"
+candidate_entry,true_invalid_removed_by_segment_projection_alone,10.0,22.0,0.45454545454545453,0.26920014432004846,0.6534052671095845,midpoint hypothesis: replacing the midpoint by the nearest point on the same segment clears the crossing/nonadjacency flags
+candidate_entry,repaired_rule_rejects_true_invalid,22.0,22.0,1.0,0.8513404742740388,1.0,in-sample: the rule was designed after this audit
+candidate_entry,repaired_rule_accepts_valid,1.0,3.0,0.3333333333333333,0.0614903152761605,0.7923450448735121,in-sample
+selected,false_negative_rate_among_unflagged,4.0,25.0,0.16,0.06403347608577989,0.34654013980238163,stratum S-OK (random)
+selected,estimated_true_invalid_prevalence,,,0.26689641365898303,,,flag_rate*PPV + (1-flag_rate)*FOR; unique-link sample applied to multiplicity-weighted flag rate
+selected,true_invalid_rate:S-LEG,7.0,25.0,0.28,0.1428367383738157,0.47576971896558296,targeted (non-random) stratum
+selected,gate2_flag_rate:S-LEG,7.0,25.0,0.28,0.1428367383738157,0.47576971896558296,targeted (non-random) stratum
+selected,true_invalid_rate:S-BAR,23.0,25.0,0.92,0.7503348787704218,0.977780066308908,targeted (non-random) stratum
+selected,gate2_flag_rate:S-BAR,22.0,25.0,0.88,0.7004380781662651,0.9583325864293191,targeted (non-random) stratum
+all_audited,repaired_rule_rejects_true_invalid,121.0,122.0,0.9918032786885246,0.9550280920086621,0.9985516463290577,"in-sample, all strata"
+all_audited,repaired_rule_accepts_valid,39.0,66.0,0.5909090909090909,0.4704897153828895,0.7013276542077269,"in-sample, all strata"
+all_audited,gate2_flag_agrees_with_label,154.0,188.0,0.8191489361702128,0.7579182148540059,0.8675978358878561,all strata
+all_audited,repaired_rule_agrees_with_label,160.0,188.0,0.851063829787234,0.7931648294636654,0.8949028263523829,all strata

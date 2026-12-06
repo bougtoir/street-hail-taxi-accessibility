@@ -1,0 +1,19 @@
+{
+ "highlight_chars": [
+  82,
+  80,
+  78,
+  77,
+  78
+ ],
+ "cover_letter_words_body": 639,
+ "cover_values": {
+  "{{tokyo/by_radius/100/self_improve|pct0}}": 0.8388067312595614,
+  "{{tokyo/by_radius/500/self_improve|pct0}}": 0.995247623811906,
+  "{{nyc/by_radius/100/net_improve|f2}}": 0.17595,
+  "{{nyc/by_radius/500/net_improve|f2}}": 0.42905,
+  "{{singapore/by_radius/100/net|f2}}": 0.11611111111111111,
+  "{{singapore/by_radius/500/net|f2}}": 0.374320987654321
+ },
+ "title": "Search-space effects and external validation in street-hail relocation: evidence from Tokyo, New York City and Singapore"
+}

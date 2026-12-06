@@ -1,0 +1,136 @@
+{
+ "integrity": {
+  "n_cases": 188,
+  "per_check_pass": {
+   "label_matches": 188,
+   "canonical_id_matches": 188,
+   "source_indices_match": 188,
+   "source_coords_match": 188,
+   "rebuilt_coords_match": 188,
+   "panel_files_match": 188,
+   "panel_hashes_match": 188,
+   "artifact_revision_matches": 188,
+   "source_panel_matches": 188
+  },
+  "unique": {
+   "case_id": 188,
+   "geometry_sha256": 188,
+   "panel_local_sha256": 185,
+   "panel_context_sha256": 185
+  },
+  "source_csv_sha256_matches": true,
+  "same_set_as_source": true,
+  "randomization_reproduces": true,
+  "identical_panel_groups": [
+   {
+    "case_ids": [
+     "A006",
+     "A021"
+    ],
+    "display_orders": [
+     86,
+     112
+    ],
+    "candidate_segment": "4736553602_4736553603_0.0",
+    "same_segment_and_coords": true,
+    "kind": [
+     "origin"
+    ]
+   },
+   {
+    "case_ids": [
+     "A014",
+     "A032"
+    ],
+    "display_orders": [
+     42,
+     76
+    ],
+    "candidate_segment": "1363263487_4594223596_0.0",
+    "same_segment_and_coords": true,
+    "kind": [
+     "origin"
+    ]
+   },
+   {
+    "case_ids": [
+     "A015",
+     "A037"
+    ],
+    "display_orders": [
+     14,
+     127
+    ],
+    "candidate_segment": "3759018737_11073879989_0.0",
+    "same_segment_and_coords": true,
+    "kind": [
+     "origin"
+    ]
+   }
+  ],
+  "identical_panels_explained": true,
+  "PASS": true
+ },
+ "blinding": {
+  "surfaces_scanned": 387,
+  "forbidden_terms": 230,
+  "leaks": {},
+  "non_case_paths_status": {
+   "404 /cases/cases.json": "404",
+   "404 /state/human_audit.sqlite3": "404",
+   "404 /HUMAN_AUDIT_RANDOMIZATION.csv": "404",
+   "404 /static/../app.py": "404",
+   "404 /panel/1/../../cases.json": "404"
+  },
+  "hidden_inputs": [],
+  "img_alt_texts": [
+   "\u5730\u56f3\u30d1\u30cd\u30eb\uff08200 m \u7bc4\u56f2\uff09",
+   "\u5730\u56f3\u30d1\u30cd\u30eb\uff0850 m \u7bc4\u56f2\uff09"
+  ],
+  "css_classes": [
+   "btn",
+   "cat",
+   "jbtn",
+   "judgment",
+   "legend",
+   "nav",
+   "panels",
+   "progress"
+  ],
+  "urls_in_pages": [
+   "/case/N",
+   "/next-unanswered",
+   "/panel/N/context",
+   "/panel/N/local",
+   "/static/form.js",
+   "/static/style.css"
+  ],
+  "cookies": [
+   "audit_session"
+  ],
+  "case_page_lengths_unique": 9,
+  "png_chunk_types": [
+   "IDAT",
+   "IEND",
+   "IHDR",
+   "pHYs"
+  ],
+  "panel_filenames_pattern_ok": true,
+  "app_dir_files": [
+   ".gitignore",
+   "app.py",
+   "cases/cases.json",
+   "static/form.js",
+   "static/style.css",
+   "templates/base.html",
+   "templates/case.html",
+   "templates/complete.html"
+  ],
+  "app_dir_label_terms": [],
+  "order_vs_devin_invalid_mannwhitney_p": 0.24672995216481408,
+  "order_vs_flag_mannwhitney_p": 0.582129413055188,
+  "order_vs_stratum_kruskal_p": 0.9267377601506898,
+  "source_order_vs_stratum_note": "source audit_id order is grouped by stratum (A000-A037 O-IMP ...); display order is a seeded permutation",
+  "PASS": true
+ }
+}

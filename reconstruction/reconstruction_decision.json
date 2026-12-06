@@ -1,0 +1,11 @@
+{
+ "decision": "MANUSCRIPT RECONSTRUCTION GO",
+ "criteria": {
+  "coherent_claim_and_roles": true,
+  "provenance": true,
+  "semantic": true,
+  "no_fatal": true,
+  "clean_clone": true,
+  "qc_all_pass": true
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "clone_regenerated": true,
+ "working_canonical_sha256": "752df8d10e3c50b563cc6d69c7319b64e04607cb0c705d4bf9ad857598a57a44",
+ "selection_hashes_identical": true,
+ "n_selection_files": 14,
+ "representation_metrics_identical": true,
+ "primary_decision_identical": true,
+ "clone_selection_matches_preregistration": true,
+ "canonical_values_differing": 0,
+ "diffs": [],
+ "runtime_fields_differing": 7,
+ "clone_head": "5fde64417d4053f9d44cfdd35a627609b4309797",
+ "working_head": "5fde64417d4053f9d44cfdd35a627609b4309797",
+ "scope": "full stage B (all 7 tolerances, 500 permutations), R1/R2 decision, stage D evaluation and audits rerun in an empty clone"
+}

@@ -1,0 +1,7 @@
+{
+ "mode": "public_github",
+ "public_url": "https://github.com/bougtoir/street-hail-taxi-accessibility",
+ "review_model": "single-blind (Transactions in GIS author guidelines; see TGIS_CURRENT_REQUIREMENTS.md)",
+ "sync_branch": "devin/1790678085-street-hail-taxi (wip sync-to-repos BRANCH_MAP, subdir street-hail-taxi)",
+ "note": "Superseded anonymous review copies from earlier submissions have been withdrawn; this repository is the only public deposit."
+}

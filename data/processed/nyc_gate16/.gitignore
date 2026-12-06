@@ -1,0 +1,4 @@
+*.npz
+*.npy
+*.parquet
+!common_sample.npy

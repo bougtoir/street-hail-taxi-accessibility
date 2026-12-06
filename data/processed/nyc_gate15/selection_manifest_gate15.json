@@ -1,0 +1,126 @@
+{
+ "stage": "Gate 1.5 B selection (outcome-blind)",
+ "created_utc": "2026-12-05T02:37:20+00:00",
+ "seed": 42,
+ "n_perm": 500,
+ "spacings": [
+  0,
+  5,
+  10,
+  20,
+  25,
+  50
+ ],
+ "radii": [
+  100,
+  200,
+  300,
+  500
+ ],
+ "periods": [
+  "weekday_08",
+  "weekday_13",
+  "weekday_17",
+  "weekday_21",
+  "weekday_23",
+  "weekend_08",
+  "weekend_13",
+  "weekend_17",
+  "weekend_21",
+  "weekend_23"
+ ],
+ "snap_m": 25.0,
+ "walk_cutoff_m": 500,
+ "gate1_inputs_sha256": {
+  "segments_nyc.parquet": "190a661ed9a9896c68d5a5a79077cd2d87750a65313f30b2ce946b4c8e604282",
+  "origin_eid.npy": "78afe11d6e9ecc9df10e42aa0c0a1476d8e6149d2fd6619b65462b59a928c216"
+ },
+ "representation": {
+  "0": {
+   "n_walk_nodes": 7241,
+   "candidate_ever_eligible_share": 0.21770334928229665,
+   "origin_attach_m_mean": 44.783653274179585,
+   "origin_attach_m_p90": 83.3687959804403,
+   "origin_representable_share": 0.2305,
+   "path_audit_max_abs_diff_m_vs_literal": 0.0,
+   "path_audit_reachability_symdiff_vs_literal": 0,
+   "path_audit_pairs": 10395,
+   "max_candidates": 77,
+   "seconds": 19.2
+  },
+  "5": {
+   "n_walk_nodes": 173392,
+   "candidate_ever_eligible_share": 0.9998291182501708,
+   "origin_attach_m_mean": 1.1154706775194334,
+   "origin_attach_m_p90": 2.471008006364479,
+   "origin_representable_share": 1.0,
+   "path_audit_max_abs_diff_m_vs_literal": 1.4779288903810084e-12,
+   "path_audit_reachability_symdiff_vs_literal": 0,
+   "path_audit_pairs": 10395,
+   "max_candidates": 202,
+   "seconds": 106.5
+  },
+  "10": {
+   "n_walk_nodes": 87194,
+   "candidate_ever_eligible_share": 0.9998291182501708,
+   "origin_attach_m_mean": 2.0191988908285263,
+   "origin_attach_m_p90": 4.803008112113703,
+   "origin_representable_share": 1.0,
+   "path_audit_max_abs_diff_m_vs_literal": 8.526512829121202e-13,
+   "path_audit_reachability_symdiff_vs_literal": 0,
+   "path_audit_pairs": 10395,
+   "max_candidates": 203,
+   "seconds": 50.7
+  },
+  "20": {
+   "n_walk_nodes": 44105,
+   "candidate_ever_eligible_share": 0.9998291182501708,
+   "origin_attach_m_mean": 3.920103758058681,
+   "origin_attach_m_p90": 9.279664557941484,
+   "origin_representable_share": 1.0,
+   "path_audit_max_abs_diff_m_vs_literal": 3.979039320256561e-13,
+   "path_audit_reachability_symdiff_vs_literal": 0,
+   "path_audit_pairs": 10395,
+   "max_candidates": 198,
+   "seconds": 46.9
+  },
+  "25": {
+   "n_walk_nodes": 36128,
+   "candidate_ever_eligible_share": 0.9998291182501708,
+   "origin_attach_m_mean": 4.296188177110883,
+   "origin_attach_m_p90": 11.88678737635503,
+   "origin_representable_share": 1.0,
+   "path_audit_max_abs_diff_m_vs_literal": 3.410605131648481e-13,
+   "path_audit_reachability_symdiff_vs_literal": 0,
+   "path_audit_pairs": 10395,
+   "max_candidates": 200,
+   "seconds": 45.3
+  },
+  "50": {
+   "n_walk_nodes": 19104,
+   "candidate_ever_eligible_share": 0.9996582365003418,
+   "origin_attach_m_mean": 6.41296065912328,
+   "origin_attach_m_p90": 21.692140566250963,
+   "origin_representable_share": 0.9995,
+   "path_audit_max_abs_diff_m_vs_literal": 2.2737367544323206e-13,
+   "path_audit_reachability_symdiff_vs_literal": 0,
+   "path_audit_pairs": 10395,
+   "max_candidates": 193,
+   "seconds": 48.0
+  }
+ },
+ "sha256": {
+  "perm_stay_s0.npy": "6567efdbbd70d6427f69c983b1d865de49dbb62fbfe76ab3186e56157c21faa4",
+  "sel_s0.npz": "5cb2abbd4666d8bac37ae5b24dd67bfcbd2d3b06060ab139e2b40ae1d84c1c13",
+  "perm_stay_s5.npy": "c24f3af288b73d8860eb1b5331ab2b232b4450c6faddfeebc21eeac61776ad4a",
+  "sel_s5.npz": "4c01844841fb5f70d2798d7758e7f673a81a534f3dc663125ea6cae9bb2baac3",
+  "perm_stay_s10.npy": "c1501983ff76756b6ba300a92a1ee2a205d0e06d11fac3db37b63674c05d1453",
+  "sel_s10.npz": "c2e1aeb252b44886aeba51828c2146787cf0f4e478f1db19504e4f1a1ae81f91",
+  "perm_stay_s20.npy": "d1b33bd4b789502ab5623bc67a3e5b4f6f6c40df230e42a0f00c85ae0e054f0c",
+  "sel_s20.npz": "e714ce515d4c7c01282d340f4dcd2358bc3392e8235544a6e8ad7fbffc3520d4",
+  "perm_stay_s25.npy": "7706a0297ca583d8b5c05173c60cfef6dfbaf80329d71ea130b37953b17ce574",
+  "sel_s25.npz": "0119dc1280f85098c1f0a3215d368dbc3b4d398fd046d3da20ebb598c8af7b82",
+  "perm_stay_s50.npy": "aaf178116cc528419f4d441e8cade01a6cfc93256eca00cdbb549b497808786f",
+  "sel_s50.npz": "8a44715b8f445b6f708dfea9990f3422b8afcf4ba0deb965bf9ca96745f4e495"
+ }
+}

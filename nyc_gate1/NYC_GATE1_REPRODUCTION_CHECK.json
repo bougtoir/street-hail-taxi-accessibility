@@ -1,0 +1,10 @@
+{
+ "selection_hashes_identical": true,
+ "n_selection_files": 7,
+ "scope": "stage D re-evaluation of the clean clone at the review-fix commit; its stage A-C outputs were restored from the commit. A full rerun of stages A-D in an empty clone at 37d6d2de7 gave identical selection hashes (7 files) and differed only in 2 creation timestamps (selection/created_utc, selection/literal/created_utc)",
+ "canonical_values_differing": 0,
+ "diffs": [],
+ "timestamp_fields_differing": [],
+ "clone_head": "493ff977f9090f0159cc125418d268614c24514b",
+ "working_head": "493ff977f9090f0159cc125418d268614c24514b"
+}

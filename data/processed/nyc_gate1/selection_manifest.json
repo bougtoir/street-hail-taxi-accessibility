@@ -1,0 +1,42 @@
+{
+ "stage": "B selection (outcome-blind)",
+ "created_utc": "2026-12-05T00:34:37+00:00",
+ "seed": 42,
+ "n_origins": 2000,
+ "n_perm": 500,
+ "radii": [
+  100,
+  200,
+  300,
+  500
+ ],
+ "periods": [
+  "weekday_08",
+  "weekday_13",
+  "weekday_17",
+  "weekday_21",
+  "weekday_23",
+  "weekend_08",
+  "weekend_13",
+  "weekend_17",
+  "weekend_21",
+  "weekend_23"
+ ],
+ "walk_cutoff_m": 500,
+ "walk_densify_m": 10.0,
+ "n_walk_nodes": 87194,
+ "candidate_ever_eligible_share": 0.9998291182501708,
+ "snap_m": 25.0,
+ "n_candidates": 5852,
+ "max_candidates_per_origin": 203,
+ "origin_in_own_set_share": 1.0,
+ "sha256": {
+  "segments_nyc.parquet": "190a661ed9a9896c68d5a5a79077cd2d87750a65313f30b2ce946b4c8e604282",
+  "reach_nyc.json": "095e616b869d59acbafcfad76d39f862906f726adc0e33385c51ebf016244882",
+  "selections_nyc.parquet": "dc32a8f5476c92432f55adb2a01c5ffcdebeaaa5f15fea124086e6f141521719",
+  "transfer_nyc.parquet": "caf1cb7292d75b7fba55bd87cb52e362f23cbd2a5522fcb8c0cd6a102d0cdcf3",
+  "origin_eid.npy": "78afe11d6e9ecc9df10e42aa0c0a1476d8e6149d2fd6619b65462b59a928c216",
+  "perm_choice_global.npy": "f59c34e7374af6f9c6f82a4998284a4025337ef288e2c97b2494df55f80b0101",
+  "perm_choice_band.npy": "57ee12d9121cf85556304f0b4d99e32e96bb690ebda733a802703bbb51705d60"
+ }
+}

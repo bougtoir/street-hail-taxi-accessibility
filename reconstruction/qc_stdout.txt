@@ -1,0 +1,17 @@
+PASS font_times_new_roman 
+PASS font_sizes 
+PASS visible_text_black 
+PASS manual_line_breaks_in_runs 
+PASS omml_equations 
+PASS markdown_artifacts 
+PASS figures_cited_and_ordered 
+PASS tables_cited_and_ordered 
+PASS inline_figures 
+PASS citations 
+PASS literature_existence 
+PASS hardcoded_numbers 
+PASS stale_journal_artifacts 
+PASS public_repository_safety 
+PASS word_counts 
+PASS p_values_retained 
+unexplained numbers: []

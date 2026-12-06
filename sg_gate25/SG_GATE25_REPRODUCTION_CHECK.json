@@ -1,0 +1,40 @@
+{
+ "commit": "5bb4232d09463bccd8106a4d28bc218b441d180f",
+ "stages": [
+  "sg_gate2: build_study_area_sg, build_segments_sg, select_sg (T = 10/15/25, 500 + 500 permutations), qc_sg",
+  "sg_gate25: diagnose_sg25, audit_sample_sg25, repair_sg25 (T = 10/15/25 + H0, 500 + 500 permutations), audit_summary_sg25, pedestrian_sg25, evaluate_sg25 (B = 2000), render_sg25"
+ ],
+ "pipeline_outputs_present": true,
+ "selection_hash_match": {
+  "data/processed/sg_gate2/selection_manifest_sg.json": [
+   9,
+   9
+  ],
+  "data/processed/sg_gate25/selection_manifest_sg25.json": [
+   10,
+   10
+  ]
+ },
+ "file_sha256_match": {
+  "sg_gate25/SG_GATE25_MANUAL_GEOMETRY_AUDIT.csv": true,
+  "sg_gate25/SG_GATE25_FAILURE_MODE_SUMMARY.csv": true,
+  "sg_gate25/SG_GATE25_PEDESTRIAN_FEASIBILITY.csv": true,
+  "data/processed/sg_gate25/audit_sample_t15.csv": true
+ },
+ "n_compared": 2790,
+ "n_diff": 0,
+ "diffs": [],
+ "volatile": [
+  "created_utc",
+  "runtime_s",
+  "seconds",
+  "acquired_utc",
+  "reproduction",
+  "commit",
+  "decision",
+  "manuscript",
+  "C8_clean_reproduction",
+  "selection_manifest_sha256"
+ ],
+ "status": "PASS"
+}

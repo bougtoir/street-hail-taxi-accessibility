@@ -1,0 +1,31 @@
+RECONSTRUCTION FINAL HANDOFF
+Street-hail manuscript: full scientific reconstruction
+
+1. Final reconstruction decision: MANUSCRIPT RECONSTRUCTION GO
+2. Final title: Search creates apparent gain: separating search-space effects from independent outcome validation in constructed spatial selectors
+3. Main-text word count (Introduction to Conclusion): 6853
+4. Abstract word count: 266
+5. Reference count: 51 (Vancouver, first-appearance order; 44 Crossref-verified DOIs, 7 non-DOI book/data/official sources)
+6. Final central claim: Search creates apparent gain. A selector that picks the best of k candidates improves its own score for about k/(k+1) of origins whatever the score means; self-improvement confirms that the selector works but is insufficient evidence of usefulness. Independent outcomes, compared against search-matched nulls, test whether information survives beyond the search effect.
+7. Tokyo scientific role: internal/search-space case with no independent outcome. Reconstructed candidate counts give the analytical expectation; self-improvement (83.9% at 100 m to 99.5% at 500 m) is close to k/(k+1) (87.4% to 99.2%) and to a score-permutation null.
+8. NYC scientific role: external validation against realized yellow-taxi pickup intensity (June 2016 TLC; April 2016 replication), an outcome that mixes demand, supply and matching.
+9. Singapore scientific role: external validation against observed vacant-taxi supply (LTA taxi availability, November 2026), a supply-side outcome; not demand, waiting time, hail success or completed rides.
+10. Analytical search-space result: Pr[G(o)>0] = k/(k+1) for exchangeable continuous scores, presented as an order-statistics reference (not a new theorem) that ignores spatial dependence, overlapping candidate sets, ties and road irregularity; real-network permutations and search-matched random choice are reported alongside it.
+11. NYC primary external result: net improvement 0.176 [0.148, 0.202] at 100 m rising to 0.429 at 500 m; random feasible choice −0.005 and permutation mean −0.004 at 100 m; permutation p = 0.002. COMB not distinguishable from nearest major road at 100 m; better at 200-500 m.
+12. Singapore repaired primary result: net improvement 0.116 [0.086, 0.140] at 100 m rising to 0.374 [0.330, 0.406] at 500 m; random 0.010, global permutation mean 0.009 at 100 m; p = 0.002 at every radius.
+13. Distance-frontier conclusion: in both cities external net improvement rose with radius at diminishing marginal rates while selected walking distance rose roughly in proportion to radius; the NYC knee depends on representation, and the Singapore final 100 m increment was near zero (0.003 per 100 m).
+14. Universal optimal radius claimed: No.
+15. External-validation claim boundary: Level 4 only. The frozen selector's choices agree with two independent observed outcomes more often than search-matched nulls; this is ordering information, not a measurement of taxi availability, demand or waiting time.
+16. Causal claim boundary: none. No causal effect of relocation on hailing success or waiting time is claimed (Level 5 not established).
+17. Destination-alignment status: conceptual only (detour expression in the framework); not empirically estimated.
+18. Safety/comfort status: not modeled; stated as a limitation; no robotics, crime or public-safety extension.
+19. Singapore geometry audit: the earlier visual audit (188 links) was performed by single AI rater (Devin); OSM-only panels. A blinded human audit of the same links by one human rater (the author), blinded to earlier labels, automated flags, sampling strata and outcomes judged 29 invalid (earlier audit 122; kappa 0.13); 96 of 99 disagreements were the earlier audit being stricter, mainly through a narrower definition. The rule-based classification remains the reference standard (stricter, safer); the conclusion holds under both definitions.
+20. Cross-city comparability statement: No screened city reproduced the Tokyo input stack exactly; NYC and Singapore are complementary external validations with different outcomes, and their effects are not pooled or compared as replications.
+21. Semantic Code Audit result: PASS (13/13 fresh checks across Tokyo, NYC, Singapore and cross-city chain)
+22. Hardcode audit result: PASS (243 values rendered from the registry; 0 unexplained numbers)
+23. Clean-clone reproduction result: PASS (fresh clone; manuscript_reconstruction_canonical_results.json 0 differences/2143; tokyo_kcount.json 0 differences/34; manuscript_value_trace.json 0 differences/1238; crossref_verified.json 0 differences/1639; manuscript_qc_results.json 0 differences/92; figures identical True; plain text identical True)
+24. Citation ecology result: PASS (all citations resolve, no orphans, first-appearance order; literature ecology spans selection bias, spatial representation, spatial validation, nulls and accessibility; taxi literature limited to interpretation)
+25. Hostile-review result: FATAL 0, MAJOR 3, MANAGEABLE 8, RESOLVED 9. MAJOR items (all disclosed): road hierarchy carries much of the external signal; NYC magnitude depends on network representation; Singapore depends on a post hoc geometry repair.
+26. Unresolved scientific issues: (a) Singapore walking geometry has one human rater and no field check; (b) the share of external signal attributable to the frozen score beyond road hierarchy is small at short radii; (c) representation sensitivity of NYC magnitudes and frontier knee; (d) no direct waiting-time or hail-success outcome; (e) central districts only; (f) the project as a whole was not prospectively preregistered.
+27. Should the journal-selection gate proceed: Yes: the manuscript is scientifically ready for the journal-selection gate. The Singapore geometry classification has been compared with a blinded human audit; the rule-based classification is retained as the stricter reference standard, and journal choice must be made without reusing the old framing.
+28. Exact recommended next step: Owner review of RECONSTRUCTED_MANUSCRIPT.docx and this handoff; then open the journal-selection gate.

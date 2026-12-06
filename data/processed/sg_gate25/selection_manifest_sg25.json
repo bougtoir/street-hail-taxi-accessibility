@@ -1,0 +1,117 @@
+{
+ "stage": "SG Gate 2.5 repaired selection (outcome-blind)",
+ "created_utc": "2026-12-05T07:28:16+00:00",
+ "seed": 42,
+ "n_perm": 500,
+ "tolerances_m": [
+  10,
+  15,
+  25
+ ],
+ "primary_tol_m": 15,
+ "radii": [
+  100,
+  200,
+  300,
+  500
+ ],
+ "periods": [
+  "weekday_08",
+  "weekday_13",
+  "weekday_17",
+  "weekday_21",
+  "weekday_23",
+  "weekend_08",
+  "weekend_13",
+  "weekend_17",
+  "weekend_21",
+  "weekend_23"
+ ],
+ "walk_cutoff_m": 500,
+ "H_counts": {
+  "H": 1953,
+  "H0": 2287,
+  "tunnel": 1,
+  "access_no_private": 2,
+  "cbd_named": 334
+ },
+ "inputs_sha256": {
+  "segments_sg.parquet": "18f4eecd304f8f4f511d4ed8077775add9b0a2fe1407706388cc2af4437e0ec6",
+  "origin_eid.npy": "48d34cb6b044793ba0a8953eb3ece7f9e649628e6e270c77fc788d9f2a1bb596",
+  "study_polygon.geojson": "ccb7c228b9521816896f5227e704b4845cb962bdcff89c12432b549e7c43f788"
+ },
+ "manifest": {
+  "t10": {
+   "T": 10,
+   "hail_set": "H",
+   "n_access_pairs": 21408,
+   "pairs_on_segment": 20306,
+   "pairs_sidewalk": 1102,
+   "candidates_represented": 2191,
+   "candidates_represented_and_H": 1870,
+   "candidates_on_segment": 2123,
+   "attached_origins": 1619,
+   "origins_failing_H": 307,
+   "origins_no_access": 74,
+   "max_candidates": 152,
+   "seconds": 75.0
+  },
+  "t15": {
+   "T": 15,
+   "hail_set": "H",
+   "n_access_pairs": 21859,
+   "pairs_on_segment": 20306,
+   "pairs_sidewalk": 1553,
+   "candidates_represented": 2197,
+   "candidates_represented_and_H": 1871,
+   "candidates_on_segment": 2123,
+   "attached_origins": 1620,
+   "origins_failing_H": 307,
+   "origins_no_access": 73,
+   "max_candidates": 152,
+   "seconds": 74.9
+  },
+  "t25": {
+   "T": 25,
+   "hail_set": "H",
+   "n_access_pairs": 22035,
+   "pairs_on_segment": 20306,
+   "pairs_sidewalk": 1729,
+   "candidates_represented": 2198,
+   "candidates_represented_and_H": 1872,
+   "candidates_on_segment": 2123,
+   "attached_origins": 1621,
+   "origins_failing_H": 307,
+   "origins_no_access": 72,
+   "max_candidates": 152,
+   "seconds": 81.0
+  },
+  "t15_H0": {
+   "T": 15,
+   "hail_set": "H0",
+   "n_access_pairs": 21859,
+   "pairs_on_segment": 20306,
+   "pairs_sidewalk": 1553,
+   "candidates_represented": 2197,
+   "candidates_represented_and_H": 2194,
+   "candidates_on_segment": 2123,
+   "attached_origins": 1915,
+   "origins_failing_H": 2,
+   "origins_no_access": 83,
+   "max_candidates": 162,
+   "seconds": 6.2
+  }
+ },
+ "sha256": {
+  "perm_t10.npy": "261530a114e0742e4488eecd7bb4d2f8160a878fb6dab41deccf437c8e4716ec",
+  "permzone_t10.npy": "7455c61e1983fabfc684a81e2a53fe092511347975a3bf7a2137b8144c68a19e",
+  "sel25_t10.npz": "64a82d42ca694dcf90ece4610f19a6cd3e0df9d4ac8b9b39c859c78ad02bc683",
+  "perm_t15.npy": "2795edd4ab06ddbee247f0b9853514d7b7f6f4bdb8b9c23ce3073b018b9292d5",
+  "permzone_t15.npy": "31c83c437da7e0fd5291fbfd99de50c2fa7d46881144fb5e2553dce198289eff",
+  "sel25_t15.npz": "8b964db8b81f5549ede4acf184fe70dc155cafe8965b02a3e556c35f4153c9eb",
+  "perm_t25.npy": "9eda0573313b93476f5bfb01a84dbda2ab0a692f4ece8fb3495060a9b3468979",
+  "permzone_t25.npy": "fbfceae4ed66f6ad1c66a3a0491e20f563ebf3a39a7a323217625edaa4da0ff6",
+  "sel25_t25.npz": "e64ac3a0aba12773e2543f65348dd527e5c5133ee78771ae5f2a798b9a19a798",
+  "sel25_t15_H0.npz": "c23379dd463e9215ae1887db5fa7c191e545177d159b2fbc11d9fbc90ad2a92e"
+ }
+}

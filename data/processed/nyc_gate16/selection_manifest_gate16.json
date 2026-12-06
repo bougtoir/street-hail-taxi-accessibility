@@ -1,0 +1,1704 @@
+{
+ "stage": "Gate 1.6 B selection (outcome-blind)",
+ "created_utc": "2026-12-05T03:29:52+00:00",
+ "seed": 42,
+ "n_perm": 500,
+ "tolerances_m": [
+  5,
+  10,
+  15,
+  25,
+  35,
+  50,
+  75
+ ],
+ "primary_range_m": [
+  10,
+  15,
+  25,
+  35,
+  50
+ ],
+ "spacing_m": 10,
+ "radii": [
+  100,
+  200,
+  300,
+  500
+ ],
+ "periods": [
+  "weekday_08",
+  "weekday_13",
+  "weekday_17",
+  "weekday_21",
+  "weekday_23",
+  "weekend_08",
+  "weekend_13",
+  "weekend_17",
+  "weekend_21",
+  "weekend_23"
+ ],
+ "walk_cutoff_m": 500,
+ "gate1_inputs_sha256": {
+  "segments_nyc.parquet": "190a661ed9a9896c68d5a5a79077cd2d87750a65313f30b2ce946b4c8e604282",
+  "origin_eid.npy": "78afe11d6e9ecc9df10e42aa0c0a1476d8e6149d2fd6619b65462b59a928c216"
+ },
+ "representation": {
+  "5": {
+   "n_origins": 2000,
+   "attached_origins": 1995,
+   "unattached_origins": 5,
+   "origin_attach_rate": 0.9975,
+   "origin_attach_m": {
+    "median": 0.8190374628257459,
+    "p90": 4.7992959012824175,
+    "p95": 4.883971366070562,
+    "max": 4.996636546857216
+   },
+   "n_candidates": 5852,
+   "candidate_ever_eligible": 5836,
+   "candidate_ever_eligible_share": 0.9972658920027341,
+   "candidates_in_any_decision_set": 5836,
+   "useg_represented": 4939,
+   "useg_total": 4953,
+   "candidate_nearest_node_m": {
+    "median": 1.1597737302321844,
+    "p90": 4.817406047133474,
+    "p95": 4.900776979663721,
+    "max": 4.9993695008078385
+   },
+   "decision_link_leg_m": {
+    "median": 1.268731268393692,
+    "p90": 4.829116340462856,
+    "p95": 4.9013078075004355,
+    "max": 4.9993695008078385
+   },
+   "selected_link_leg_m": {
+    "median": 3.1717736814746855,
+    "p90": 4.820619686832853,
+    "p95": 4.878020555902218,
+    "max": 4.9993695008078385
+   },
+   "n_decision_entries": 183684,
+   "n_distinct_links": 8009,
+   "max_candidates": 186,
+   "plausibility_entry_share": {
+    "crosses_street": 0.003114043683717689,
+    "crosses_divided_highway": 0.0008492846410139152,
+    "crosses_same_name_carriageway": 0.0009091700964700246,
+    "leaves_study_area": 0.0006968489362165458,
+    "nonadjacent_street": 0.001246706299949914,
+    "implausible": 0.004235534940441193
+   },
+   "plausibility_selected_share": {
+    "crosses_street": 0.005886200130804447,
+    "crosses_divided_highway": 0.004369425156199992,
+    "crosses_same_name_carriageway": 0.0005009532026216551,
+    "leaves_study_area": 0.00011132293391592336,
+    "nonadjacent_street": 0.0009879910385038198,
+    "implausible": 0.006234084299291708
+   },
+   "n_selected_relocations": 71863,
+   "candidate_not_on_walk_edge_share_2m": 0.0,
+   "k_alt_mean": {
+    "100": 4.1192982456140355,
+    "200": 15.478696741854636,
+    "300": 33.97593984962406,
+    "500": 91.07218045112782
+   },
+   "seconds": 97.9
+  },
+  "10": {
+   "n_origins": 2000,
+   "attached_origins": 2000,
+   "unattached_origins": 0,
+   "origin_attach_rate": 1.0,
+   "origin_attach_m": {
+    "median": 0.8299679248064031,
+    "p90": 4.803008112113703,
+    "p95": 4.890250752378574,
+    "max": 5.035867395878917
+   },
+   "n_candidates": 5852,
+   "candidate_ever_eligible": 5851,
+   "candidate_ever_eligible_share": 0.9998291182501708,
+   "candidates_in_any_decision_set": 5851,
+   "useg_represented": 4952,
+   "useg_total": 4953,
+   "candidate_nearest_node_m": {
+    "median": 1.1760611220018973,
+    "p90": 4.8199938012362535,
+    "p95": 4.9048257494174745,
+    "max": 9.424538427803919
+   },
+   "decision_link_leg_m": {
+    "median": 7.5886610330700135,
+    "p90": 9.821469140193358,
+    "p95": 9.89622826525175,
+    "max": 9.998803901284539
+   },
+   "selected_link_leg_m": {
+    "median": 7.307072705996273,
+    "p90": 9.87110067917854,
+    "p95": 9.906719419551385,
+    "max": 9.998803901284539
+   },
+   "n_decision_entries": 188333,
+   "n_distinct_links": 13379,
+   "max_candidates": 189,
+   "plausibility_entry_share": {
+    "crosses_street": 0.009021254904875937,
+    "crosses_divided_highway": 0.001056639038299183,
+    "crosses_same_name_carriageway": 0.002256641162196747,
+    "leaves_study_area": 0.003626555091247949,
+    "nonadjacent_street": 0.0035575284204042838,
+    "implausible": 0.0136141833879352
+   },
+   "plausibility_selected_share": {
+    "crosses_street": 0.008309640556539892,
+    "crosses_divided_highway": 0.00280192838600684,
+    "crosses_same_name_carriageway": 0.0012224099331108274,
+    "leaves_study_area": 0.005562651942807697,
+    "nonadjacent_street": 0.006235664153172085,
+    "implausible": 0.01681157031604104
+   },
+   "n_selected_relocations": 72807,
+   "candidate_not_on_walk_edge_share_2m": 0.0005127328661767219,
+   "k_alt_mean": {
+    "100": 4.548,
+    "200": 16.2175,
+    "300": 35.324,
+    "500": 93.1665
+   },
+   "seconds": 98.9
+  },
+  "15": {
+   "n_origins": 2000,
+   "attached_origins": 2000,
+   "unattached_origins": 0,
+   "origin_attach_rate": 1.0,
+   "origin_attach_m": {
+    "median": 0.8299679248064031,
+    "p90": 4.803008112113703,
+    "p95": 4.890250752378574,
+    "max": 5.035867395878917
+   },
+   "n_candidates": 5852,
+   "candidate_ever_eligible": 5851,
+   "candidate_ever_eligible_share": 0.9998291182501708,
+   "candidates_in_any_decision_set": 5851,
+   "useg_represented": 4952,
+   "useg_total": 4953,
+   "candidate_nearest_node_m": {
+    "median": 1.1760611220018973,
+    "p90": 4.8199938012362535,
+    "p95": 4.9048257494174745,
+    "max": 9.424538427803919
+   },
+   "decision_link_leg_m": {
+    "median": 10.672575291648347,
+    "p90": 14.554208108315231,
+    "p95": 14.754048358470355,
+    "max": 14.999292336530669
+   },
+   "selected_link_leg_m": {
+    "median": 11.460986319945007,
+    "p90": 14.468433860730457,
+    "p95": 14.660625602122181,
+    "max": 14.998108502548572
+   },
+   "n_decision_entries": 191884,
+   "n_distinct_links": 16172,
+   "max_candidates": 193,
+   "plausibility_entry_share": {
+    "crosses_street": 0.02956473702862146,
+    "crosses_divided_highway": 0.003324925475808301,
+    "crosses_same_name_carriageway": 0.007051135060765879,
+    "leaves_study_area": 0.0055502282629088405,
+    "nonadjacent_street": 0.01247107627524963,
+    "implausible": 0.041874257363823976
+   },
+   "plausibility_selected_share": {
+    "crosses_street": 0.02106384722563724,
+    "crosses_divided_highway": 0.0061333770455973555,
+    "crosses_same_name_carriageway": 0.008032128514056224,
+    "leaves_study_area": 0.007048602573559545,
+    "nonadjacent_street": 0.018386471054285168,
+    "implausible": 0.03719640466628418
+   },
+   "n_selected_relocations": 73206,
+   "candidate_not_on_walk_edge_share_2m": 0.0005127328661767219,
+   "k_alt_mean": {
+    "100": 5.0175,
+    "200": 16.923,
+    "300": 36.5365,
+    "500": 94.942
+   },
+   "seconds": 44.0
+  },
+  "25": {
+   "n_origins": 2000,
+   "attached_origins": 2000,
+   "unattached_origins": 0,
+   "origin_attach_rate": 1.0,
+   "origin_attach_m": {
+    "median": 0.8299679248064031,
+    "p90": 4.803008112113703,
+    "p95": 4.890250752378574,
+    "max": 5.035867395878917
+   },
+   "n_candidates": 5852,
+   "candidate_ever_eligible": 5851,
+   "candidate_ever_eligible_share": 0.9998291182501708,
+   "candidates_in_any_decision_set": 5851,
+   "useg_represented": 4952,
+   "useg_total": 4953,
+   "candidate_nearest_node_m": {
+    "median": 1.1760611220018973,
+    "p90": 4.8199938012362535,
+    "p95": 4.9048257494174745,
+    "max": 9.424538427803919
+   },
+   "decision_link_leg_m": {
+    "median": 20.639849875819774,
+    "p90": 24.29940795006823,
+    "p95": 24.63712299365186,
+    "max": 24.998636827234133
+   },
+   "selected_link_leg_m": {
+    "median": 21.34254655552104,
+    "p90": 24.178167359503476,
+    "p95": 24.524935578549858,
+    "max": 24.99684750416425
+   },
+   "n_decision_entries": 199706,
+   "n_distinct_links": 18387,
+   "max_candidates": 203,
+   "plausibility_entry_share": {
+    "crosses_street": 0.07566122199633461,
+    "crosses_divided_highway": 0.007546092756351837,
+    "crosses_same_name_carriageway": 0.026198511812364177,
+    "leaves_study_area": 0.006865091684776622,
+    "nonadjacent_street": 0.04839614232922396,
+    "implausible": 0.10854456050394079
+   },
+   "plausibility_selected_share": {
+    "crosses_street": 0.0607515489633345,
+    "crosses_divided_highway": 0.012954966070326958,
+    "crosses_same_name_carriageway": 0.0243140305232948,
+    "leaves_study_area": 0.008140439342327603,
+    "nonadjacent_street": 0.06823485234557305,
+    "implausible": 0.11242389292707132
+   },
+   "n_selected_relocations": 74566,
+   "candidate_not_on_walk_edge_share_2m": 0.0005127328661767219,
+   "k_alt_mean": {
+    "100": 6.0625,
+    "200": 18.4625,
+    "300": 39.177,
+    "500": 98.853
+   },
+   "seconds": 97.5
+  },
+  "35": {
+   "n_origins": 2000,
+   "attached_origins": 2000,
+   "unattached_origins": 0,
+   "origin_attach_rate": 1.0,
+   "origin_attach_m": {
+    "median": 0.8299679248064031,
+    "p90": 4.803008112113703,
+    "p95": 4.890250752378574,
+    "max": 5.035867395878917
+   },
+   "n_candidates": 5852,
+   "candidate_ever_eligible": 5851,
+   "candidate_ever_eligible_share": 0.9998291182501708,
+   "candidates_in_any_decision_set": 5851,
+   "useg_represented": 4952,
+   "useg_total": 4953,
+   "candidate_nearest_node_m": {
+    "median": 1.1760611220018973,
+    "p90": 4.8199938012362535,
+    "p95": 4.9048257494174745,
+    "max": 9.424538427803919
+   },
+   "decision_link_leg_m": {
+    "median": 30.562059916168536,
+    "p90": 34.15714703517645,
+    "p95": 34.58834048999924,
+    "max": 34.9992937497261
+   },
+   "selected_link_leg_m": {
+    "median": 31.012069224247526,
+    "p90": 34.03315739328332,
+    "p95": 34.52779891136243,
+    "max": 34.9992937497261
+   },
+   "n_decision_entries": 207870,
+   "n_distinct_links": 20275,
+   "max_candidates": 211,
+   "plausibility_entry_share": {
+    "crosses_street": 0.11802568913263096,
+    "crosses_divided_highway": 0.011045364891518738,
+    "crosses_same_name_carriageway": 0.04330110165006976,
+    "leaves_study_area": 0.008880550343964979,
+    "nonadjacent_street": 0.060393515177755326,
+    "implausible": 0.15117621590417088
+   },
+   "plausibility_selected_share": {
+    "crosses_street": 0.0997294884266354,
+    "crosses_divided_highway": 0.01636395133456818,
+    "crosses_same_name_carriageway": 0.04154951161334169,
+    "leaves_study_area": 0.010074224111509402,
+    "nonadjacent_street": 0.08528443692283091,
+    "implausible": 0.15371187186013352
+   },
+   "n_selected_relocations": 75043,
+   "candidate_not_on_walk_edge_share_2m": 0.0005127328661767219,
+   "k_alt_mean": {
+    "100": 6.943,
+    "200": 20.5465,
+    "300": 41.604,
+    "500": 102.935
+   },
+   "seconds": 98.2
+  },
+  "50": {
+   "n_origins": 2000,
+   "attached_origins": 2000,
+   "unattached_origins": 0,
+   "origin_attach_rate": 1.0,
+   "origin_attach_m": {
+    "median": 0.8299679248064031,
+    "p90": 4.803008112113703,
+    "p95": 4.890250752378574,
+    "max": 5.035867395878917
+   },
+   "n_candidates": 5852,
+   "candidate_ever_eligible": 5852,
+   "candidate_ever_eligible_share": 1.0,
+   "candidates_in_any_decision_set": 5852,
+   "useg_represented": 4953,
+   "useg_total": 4953,
+   "candidate_nearest_node_m": {
+    "median": 1.1783615530013227,
+    "p90": 4.820855198408214,
+    "p95": 4.904870887982174,
+    "max": 42.11439584719185
+   },
+   "decision_link_leg_m": {
+    "median": 47.25546618893685,
+    "p90": 49.44295883391345,
+    "p95": 49.700499764442704,
+    "max": 49.999466944583716
+   },
+   "selected_link_leg_m": {
+    "median": 47.456352963026426,
+    "p90": 49.506092666301875,
+    "p95": 49.710692992370674,
+    "max": 49.999466944583716
+   },
+   "n_decision_entries": 224100,
+   "n_distinct_links": 30116,
+   "max_candidates": 225,
+   "plausibility_entry_share": {
+    "crosses_street": 0.3180321285140562,
+    "crosses_divided_highway": 0.01497099509147702,
+    "crosses_same_name_carriageway": 0.1093128067826863,
+    "leaves_study_area": 0.012614904060687193,
+    "nonadjacent_street": 0.07951807228915662,
+    "implausible": 0.34535475234270413
+   },
+   "plausibility_selected_share": {
+    "crosses_street": 0.35281943142767885,
+    "crosses_divided_highway": 0.017012912631469333,
+    "crosses_same_name_carriageway": 0.13534832864729773,
+    "leaves_study_area": 0.017429449130480057,
+    "nonadjacent_street": 0.088631156930126,
+    "implausible": 0.37971206914505884
+   },
+   "n_selected_relocations": 76824,
+   "candidate_not_on_walk_edge_share_2m": 0.000683526999316473,
+   "k_alt_mean": {
+    "100": 8.9035,
+    "200": 24.4915,
+    "300": 46.8285,
+    "500": 111.05
+   },
+   "seconds": 109.5
+  },
+  "75": {
+   "n_origins": 2000,
+   "attached_origins": 2000,
+   "unattached_origins": 0,
+   "origin_attach_rate": 1.0,
+   "origin_attach_m": {
+    "median": 0.8299679248064031,
+    "p90": 4.803008112113703,
+    "p95": 4.890250752378574,
+    "max": 5.035867395878917
+   },
+   "n_candidates": 5852,
+   "candidate_ever_eligible": 5852,
+   "candidate_ever_eligible_share": 1.0,
+   "candidates_in_any_decision_set": 5852,
+   "useg_represented": 4953,
+   "useg_total": 4953,
+   "candidate_nearest_node_m": {
+    "median": 1.1783615530013227,
+    "p90": 4.820855198408214,
+    "p95": 4.904870887982174,
+    "max": 42.11439584719185
+   },
+   "decision_link_leg_m": {
+    "median": 70.87524139897022,
+    "p90": 74.2919135739638,
+    "p95": 74.65804610763193,
+    "max": 74.99999339073037
+   },
+   "selected_link_leg_m": {
+    "median": 70.57139905368163,
+    "p90": 74.0120884265011,
+    "p95": 74.45311158250449,
+    "max": 74.99479566167639
+   },
+   "n_decision_entries": 247917,
+   "n_distinct_links": 38206,
+   "max_candidates": 257,
+   "plausibility_entry_share": {
+    "crosses_street": 0.45499098488607076,
+    "crosses_divided_highway": 0.01993409084491987,
+    "crosses_same_name_carriageway": 0.1402082148460977,
+    "leaves_study_area": 0.016388549393547034,
+    "nonadjacent_street": 0.20036141127877474,
+    "implausible": 0.5183912357764897
+   },
+   "plausibility_selected_share": {
+    "crosses_street": 0.5115362037722365,
+    "crosses_divided_highway": 0.01948648579668717,
+    "crosses_same_name_carriageway": 0.19524769658763175,
+    "leaves_study_area": 0.021681427222378192,
+    "nonadjacent_street": 0.15933743396033792,
+    "implausible": 0.5512493300324137
+   },
+   "n_selected_relocations": 78362,
+   "candidate_not_on_walk_edge_share_2m": 0.000683526999316473,
+   "k_alt_mean": {
+    "100": 13.2685,
+    "200": 30.7195,
+    "300": 55.5895,
+    "500": 122.9585
+   },
+   "seconds": 127.3
+  }
+ },
+ "worst_implausible_selected_links": {
+  "5": [
+   {
+    "cand": 3886,
+    "useg": "42433557_42445630_0.0",
+    "highway": "primary",
+    "name": "Grand Street",
+    "cand_lonlat": [
+     -73.9823146,
+     40.7146605
+    ],
+    "node_lonlat": [
+     -73.98235782857142,
+     40.71463241428571
+    ],
+    "leg_m": 4.787964349663961,
+    "crosses_street": false,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   },
+   {
+    "cand": 4756,
+    "useg": "42455929_248708582_0.0",
+    "highway": "primary",
+    "name": "East 42nd Street",
+    "cand_lonlat": [
+     -73.9698377,
+     40.74884285
+    ],
+    "node_lonlat": [
+     -73.9698874,
+     40.748863533333335
+    ],
+    "leg_m": 4.773793232155745,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 5227,
+    "useg": "100522741_596775840_0.0",
+    "highway": "secondary",
+    "name": "East 46th Street",
+    "cand_lonlat": [
+     -73.97580265,
+     40.7546776
+    ],
+    "node_lonlat": [
+     -73.97583743333334,
+     40.754692
+    ],
+    "leg_m": 3.337022771007805,
+    "crosses_street": false,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": true,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 5695,
+    "useg": "2854054924_2859014189_0.0",
+    "highway": "primary",
+    "name": "Grand Street",
+    "cand_lonlat": [
+     -73.9822473,
+     40.71460405
+    ],
+    "node_lonlat": [
+     -73.98223713972816,
+     40.71457724085721
+    ],
+    "leg_m": 3.084830448390127,
+    "crosses_street": false,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   },
+   {
+    "cand": 3661,
+    "useg": "42443810_42444049_0.0",
+    "highway": "secondary",
+    "name": "East 45th Street",
+    "cand_lonlat": [
+     -73.97581052788087,
+     40.75385911788061
+    ],
+    "node_lonlat": [
+     -73.9758032133681,
+     40.75388586056887
+    ],
+    "leg_m": 3.019790081143609,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   },
+   {
+    "cand": 3885,
+    "useg": "42445630_592405108_0.0",
+    "highway": "primary",
+    "name": "Grand Street",
+    "cand_lonlat": [
+     -73.981561,
+     40.71443755
+    ],
+    "node_lonlat": [
+     -73.98158412857143,
+     40.71443386428571
+    ],
+    "leg_m": 1.9922914020418476,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": true,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   },
+   {
+    "cand": 2768,
+    "useg": "42437826_42437830_0.0",
+    "highway": "primary",
+    "name": "Avenue C",
+    "cand_lonlat": [
+     -73.97433007234126,
+     40.730370301289
+    ],
+    "node_lonlat": [
+     -73.97432279848427,
+     40.73038078401809
+    ],
+    "leg_m": 1.31106732610793,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": true,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 108,
+    "useg": "42422283_278609934_0.0",
+    "highway": "primary",
+    "name": "Pearl Street",
+    "cand_lonlat": [
+     -74.00159952809445,
+     40.70954478909465
+    ],
+    "node_lonlat": [
+     -74.00159143706641,
+     40.709553302788336
+    ],
+    "leg_m": 1.162374879806694,
+    "crosses_street": true,
+    "crosses_divided_highway": true,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   }
+  ],
+  "10": [
+   {
+    "cand": 118,
+    "useg": "42422899_42454010_0.0",
+    "highway": "primary",
+    "name": "1st Avenue",
+    "cand_lonlat": [
+     -73.97189335578244,
+     40.74599314812814
+    ],
+    "node_lonlat": [
+     -73.97183681972805,
+     40.746072160160175
+    ],
+    "leg_m": 9.950262282363921,
+    "crosses_street": false,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": true,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 5452,
+    "useg": "42456888_1506902240_0.0",
+    "highway": "secondary",
+    "name": "Trinity Place",
+    "cand_lonlat": [
+     -74.0121209,
+     40.7090148
+    ],
+    "node_lonlat": [
+     -74.0122384,
+     40.70902182222222
+    ],
+    "leg_m": 9.937897209427364,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 1711,
+    "useg": "42432856_3785612258_0.0",
+    "highway": "primary",
+    "name": "East 57th Street",
+    "cand_lonlat": [
+     -73.96751090000001,
+     40.76024795
+    ],
+    "node_lonlat": [
+     -73.96742405555555,
+     40.76030841111111
+    ],
+    "leg_m": 9.914082512083581,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 3216,
+    "useg": "42440628_42440639_0.0",
+    "highway": "residential",
+    "name": "Rector Place",
+    "cand_lonlat": [
+     -74.01600489652324,
+     40.70892149608669
+    ],
+    "node_lonlat": [
+     -74.01604044081927,
+     40.7088368524661
+    ],
+    "leg_m": 9.824798355253339,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": true,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 2174,
+    "useg": "42435624_4205565536_0.0",
+    "highway": "secondary",
+    "name": "West 23rd Street",
+    "cand_lonlat": [
+     -73.99852965,
+     40.7453124
+    ],
+    "node_lonlat": [
+     -73.99853736,
+     40.74522376
+    ],
+    "leg_m": 9.819808685618671,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 2163,
+    "useg": "42435596_4205565508_0.0",
+    "highway": "primary",
+    "name": "West 14th Street",
+    "cand_lonlat": [
+     -74.0025664,
+     40.7397727
+    ],
+    "node_lonlat": [
+     -74.00257406,
+     40.73968432
+    ],
+    "leg_m": 9.790852498005691,
+    "crosses_street": false,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": true,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 1711,
+    "useg": "42432856_3785612258_0.0",
+    "highway": "primary",
+    "name": "East 57th Street",
+    "cand_lonlat": [
+     -73.96751090000001,
+     40.76024795
+    ],
+    "node_lonlat": [
+     -73.9675309605548,
+     40.76016121853335
+    ],
+    "leg_m": 9.735368815500246,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 5843,
+    "useg": "42435624_4205565533_0.0",
+    "highway": "secondary",
+    "name": "8th Avenue",
+    "cand_lonlat": [
+     -73.99861440000001,
+     40.745118399999996
+    ],
+    "node_lonlat": [
+     -73.99872924127783,
+     40.745110783840694
+    ],
+    "leg_m": 9.719882335672033,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   }
+  ],
+  "15": [
+   {
+    "cand": 4756,
+    "useg": "42455929_248708582_0.0",
+    "highway": "primary",
+    "name": "East 42nd Street",
+    "cand_lonlat": [
+     -73.9698377,
+     40.74884285
+    ],
+    "node_lonlat": [
+     -73.96987086666667,
+     40.748710100000004
+    ],
+    "leg_m": 14.938294735019321,
+    "crosses_street": false,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   },
+   {
+    "cand": 5104,
+    "useg": "588455742_588455743_0.0",
+    "highway": "primary",
+    "name": "Chatham Square",
+    "cand_lonlat": [
+     -73.9982507,
+     40.713557949999995
+    ],
+    "node_lonlat": [
+     -73.99827259999999,
+     40.713691833333336
+    ],
+    "leg_m": 14.914222792458661,
+    "crosses_street": false,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   },
+   {
+    "cand": 5833,
+    "useg": "42435610_4205565518_0.0",
+    "highway": "secondary",
+    "name": "8th Avenue",
+    "cand_lonlat": [
+     -74.00040195,
+     40.7426655
+    ],
+    "node_lonlat": [
+     -74.00040320869913,
+     40.74280028090033
+    ],
+    "leg_m": 14.899058743477383,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 2804,
+    "useg": "42432105_42437962_0.0",
+    "highway": "primary",
+    "name": "Allen Street",
+    "cand_lonlat": [
+     -73.99094601776223,
+     40.71780600882937
+    ],
+    "node_lonlat": [
+     -73.99111976526426,
+     40.71778164968752
+    ],
+    "leg_m": 14.895688157391266,
+    "crosses_street": false,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   },
+   {
+    "cand": 2650,
+    "useg": "42437388_1061531448_0.0",
+    "highway": "primary",
+    "name": "Broadway",
+    "cand_lonlat": [
+     -73.9821973,
+     40.777891
+    ],
+    "node_lonlat": [
+     -73.98230023646231,
+     40.778000235521915
+    ],
+    "leg_m": 14.870695907905752,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 1086,
+    "useg": "42430589_246580758_0.0",
+    "highway": "secondary",
+    "name": "West 23rd Street",
+    "cand_lonlat": [
+     -74.00698460000001,
+     40.74889865
+    ],
+    "node_lonlat": [
+     -74.00704160000001,
+     40.7490259
+    ],
+    "leg_m": 14.864657620797567,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 5339,
+    "useg": "805771544_805771586_0.0",
+    "highway": "primary",
+    "name": "East Houston Street",
+    "cand_lonlat": [
+     -73.98868535472121,
+     40.722877631549984
+    ],
+    "node_lonlat": [
+     -73.9885198,
+     40.722831549999995
+    ],
+    "leg_m": 14.859829140841484,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 515,
+    "useg": "42428345_588546891_0.0",
+    "highway": "primary",
+    "name": "State Street",
+    "cand_lonlat": [
+     -74.0142309,
+     40.7045738
+    ],
+    "node_lonlat": [
+     -74.01415941405816,
+     40.704695454815656
+    ],
+    "leg_m": 14.736820933276041,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   }
+  ],
+  "25": [
+   {
+    "cand": 1710,
+    "useg": "42432856_42449971_0.0",
+    "highway": "primary",
+    "name": "3rd Avenue",
+    "cand_lonlat": [
+     -73.9673097,
+     40.7606066
+    ],
+    "node_lonlat": [
+     -73.96709078888888,
+     40.76075907777778
+    ],
+    "leg_m": 24.99604669728106,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": true,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   },
+   {
+    "cand": 5623,
+    "useg": "1918039880_1919595915_0.0",
+    "highway": "primary",
+    "name": "East Houston Street",
+    "cand_lonlat": [
+     -73.99635054146927,
+     40.725265345233815
+    ],
+    "node_lonlat": [
+     -73.99651480703334,
+     40.725453332807064
+    ],
+    "leg_m": 24.973158510872025,
+    "crosses_street": false,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   },
+   {
+    "cand": 4694,
+    "useg": "42455039_1919595929_0.0",
+    "highway": "primary",
+    "name": "Essex Street",
+    "cand_lonlat": [
+     -73.98629944999999,
+     40.7222211
+    ],
+    "node_lonlat": [
+     -73.98616782222223,
+     40.722423400000004
+    ],
+    "leg_m": 24.965032068556,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   },
+   {
+    "cand": 5618,
+    "useg": "42430171_1919595913_0.0",
+    "highway": "primary",
+    "name": "6th Avenue",
+    "cand_lonlat": [
+     -74.0028076,
+     40.72830385
+    ],
+    "node_lonlat": [
+     -74.0029254,
+     40.7285108
+    ],
+    "leg_m": 24.939608815940876,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 146,
+    "useg": "42424098_1775176473_0.0",
+    "highway": "primary",
+    "name": "2nd Avenue",
+    "cand_lonlat": [
+     -73.9639857,
+     40.7611041
+    ],
+    "node_lonlat": [
+     -73.96370005808276,
+     40.76116231665344
+    ],
+    "leg_m": 24.93006363073829,
+    "crosses_street": true,
+    "crosses_divided_highway": true,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 515,
+    "useg": "42428345_588546891_0.0",
+    "highway": "primary",
+    "name": "State Street",
+    "cand_lonlat": [
+     -74.0142309,
+     40.7045738
+    ],
+    "node_lonlat": [
+     -74.01437676,
+     40.70476994
+    ],
+    "leg_m": 24.926708347251186,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 790,
+    "useg": "42429662_4205565518_0.0",
+    "highway": "secondary",
+    "name": "8th Avenue",
+    "cand_lonlat": [
+     -74.00061595,
+     40.742373
+    ],
+    "node_lonlat": [
+     -74.00090848387934,
+     40.742341434371724
+    ],
+    "leg_m": 24.911867064040464,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 5241,
+    "useg": "596775907_596775919_0.0",
+    "highway": "secondary",
+    "name": "Park Avenue",
+    "cand_lonlat": [
+     -73.9720398,
+     40.760047650000004
+    ],
+    "node_lonlat": [
+     -73.97189913333334,
+     40.7598497
+    ],
+    "leg_m": 24.889298155209467,
+    "crosses_street": false,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   }
+  ],
+  "35": [
+   {
+    "cand": 1088,
+    "useg": "42430589_246580466_0.0",
+    "highway": "secondary",
+    "name": "11th Avenue",
+    "cand_lonlat": [
+     -74.00669585338777,
+     40.74920212738724
+    ],
+    "node_lonlat": [
+     -74.0064305,
+     40.7494456
+    ],
+    "leg_m": 34.9992937497261,
+    "crosses_street": false,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   },
+   {
+    "cand": 201,
+    "useg": "42424619_42426089_0.0",
+    "highway": "primary",
+    "name": "Canal Street",
+    "cand_lonlat": [
+     -74.00772430041295,
+     40.7235972464024
+    ],
+    "node_lonlat": [
+     -74.0079972,
+     40.72335874
+    ],
+    "leg_m": 34.99401436298395,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": true,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   },
+   {
+    "cand": 758,
+    "useg": "42429595_42429630_0.0",
+    "highway": "unclassified",
+    "name": "North End Avenue",
+    "cand_lonlat": [
+     -74.01549069605464,
+     40.71568764892828
+    ],
+    "node_lonlat": [
+     -74.015278,
+     40.715959133333335
+    ],
+    "leg_m": 34.9604989380583,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 2936,
+    "useg": "42438886_42459098_0.0",
+    "highway": "secondary",
+    "name": "Park Avenue",
+    "cand_lonlat": [
+     -73.97411650195835,
+     40.75682990146744
+    ],
+    "node_lonlat": [
+     -73.97414426838895,
+     40.757145426025254
+    ],
+    "leg_m": 34.956576479014856,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": true,
+    "leaves_study_area": true,
+    "nonadjacent_street": true,
+    "implausible": true
+   },
+   {
+    "cand": 5599,
+    "useg": "1918039877_1918039896_0.0",
+    "highway": "primary",
+    "name": "East Houston Street",
+    "cand_lonlat": [
+     -73.9906810183988,
+     40.72348887816329
+    ],
+    "node_lonlat": [
+     -73.99087016733058,
+     40.723770168000456
+    ],
+    "leg_m": 34.945551388916634,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": true,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   },
+   {
+    "cand": 5102,
+    "useg": "42437559_588455742_0.0",
+    "highway": "primary",
+    "name": "Chatham Square",
+    "cand_lonlat": [
+     -73.99771998604147,
+     40.713809485937425
+    ],
+    "node_lonlat": [
+     -73.9974448,
+     40.7140458
+    ],
+    "leg_m": 34.93953534777804,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 111,
+    "useg": "42422509_42457925_0.0",
+    "highway": "primary",
+    "name": "FDR Drive",
+    "cand_lonlat": [
+     -73.97350591848813,
+     40.738408901610555
+    ],
+    "node_lonlat": [
+     -73.97386512713791,
+     40.73856647142959
+    ],
+    "leg_m": 34.93935162095258,
+    "crosses_street": true,
+    "crosses_divided_highway": true,
+    "crosses_same_name_carriageway": true,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   },
+   {
+    "cand": 5534,
+    "useg": "42429752_1773076511_0.0",
+    "highway": "primary",
+    "name": "Delancey Street",
+    "cand_lonlat": [
+     -73.9940347,
+     40.72034375
+    ],
+    "node_lonlat": [
+     -73.99370908677548,
+     40.72014826629067
+    ],
+    "leg_m": 34.939160421837606,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   }
+  ],
+  "50": [
+   {
+    "cand": 356,
+    "useg": "42427996_42428003_0.0",
+    "highway": "secondary",
+    "name": "York Avenue",
+    "cand_lonlat": [
+     -73.95492675,
+     40.76523395
+    ],
+    "node_lonlat": [
+     -73.9546365625,
+     40.7656283625
+    ],
+    "leg_m": 49.995218447696935,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": true,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 3518,
+    "useg": "42436921_42443027_0.0",
+    "highway": "primary",
+    "name": "2nd Avenue",
+    "cand_lonlat": [
+     -73.9553111,
+     40.772979199999995
+    ],
+    "node_lonlat": [
+     -73.9548381826087,
+     40.773251986956524
+    ],
+    "leg_m": 49.99361946374094,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 2790,
+    "useg": "42437916_42447285_0.0",
+    "highway": "residential",
+    "name": "Manhattan Avenue",
+    "cand_lonlat": [
+     -73.96219375000001,
+     40.79766375
+    ],
+    "node_lonlat": [
+     -73.9624831,
+     40.7972690875
+    ],
+    "leg_m": 49.98481265163194,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": true,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 970,
+    "useg": "42430237_42432191_0.0",
+    "highway": "secondary",
+    "name": "Greenwich Avenue",
+    "cand_lonlat": [
+     -73.99958833749743,
+     40.733866656467555
+    ],
+    "node_lonlat": [
+     -73.99927398897091,
+     40.7334832840461
+    ],
+    "leg_m": 49.98445445472696,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 2375,
+    "useg": "42431844_42436411_0.0",
+    "highway": "secondary",
+    "name": "Hudson Street",
+    "cand_lonlat": [
+     -74.00573535505066,
+     40.73674643794872
+    ],
+    "node_lonlat": [
+     -74.00626675999999,
+     40.73694676
+    ],
+    "leg_m": 49.98075171136241,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   },
+   {
+    "cand": 96,
+    "useg": "42422042_42428374_0.0",
+    "highway": "secondary",
+    "name": "Broadway",
+    "cand_lonlat": [
+     -74.010694,
+     40.708975499999994
+    ],
+    "node_lonlat": [
+     -74.011012,
+     40.708594
+    ],
+    "leg_m": 49.97361739449406,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 3380,
+    "useg": "42432564_42442432_0.0",
+    "highway": "primary",
+    "name": "Amsterdam Avenue",
+    "cand_lonlat": [
+     -73.98140027017227,
+     40.77892697801102
+    ],
+    "node_lonlat": [
+     -73.98141015,
+     40.779379
+    ],
+    "leg_m": 49.97345474775618,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 1045,
+    "useg": "42430356_42430358_0.0",
+    "highway": "secondary",
+    "name": "6th Avenue",
+    "cand_lonlat": [
+     -73.98065019489349,
+     40.75959249626651
+    ],
+    "node_lonlat": [
+     -73.98036221687157,
+     40.759987586189474
+    ],
+    "leg_m": 49.969737198330314,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   }
+  ],
+  "75": [
+   {
+    "cand": 515,
+    "useg": "42428345_588546891_0.0",
+    "highway": "primary",
+    "name": "State Street",
+    "cand_lonlat": [
+     -74.0142309,
+     40.7045738
+    ],
+    "node_lonlat": [
+     -74.0150061,
+     40.7049064
+    ],
+    "leg_m": 74.99479566167639,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": true,
+    "implausible": true
+   },
+   {
+    "cand": 1225,
+    "useg": "42430938_42449029_0.0",
+    "highway": "secondary",
+    "name": "Avenue C",
+    "cand_lonlat": [
+     -73.97777933012974,
+     40.725592221780786
+    ],
+    "node_lonlat": [
+     -73.97734993271857,
+     40.72618633750704
+    ],
+    "leg_m": 74.99286640098829,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": true,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 1224,
+    "useg": "42430938_42455013_0.0",
+    "highway": "secondary",
+    "name": "Avenue C",
+    "cand_lonlat": [
+     -73.97734993271857,
+     40.72618633750704
+    ],
+    "node_lonlat": [
+     -73.97777933012974,
+     40.725592221780786
+    ],
+    "leg_m": 74.99286640098829,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": true,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 1435,
+    "useg": "42431611_42445356_0.0",
+    "highway": "secondary",
+    "name": "Church Street",
+    "cand_lonlat": [
+     -74.007752,
+     40.715188
+    ],
+    "node_lonlat": [
+     -74.00686614705882,
+     40.71512802352942
+    ],
+    "leg_m": 74.98828203314108,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 455,
+    "useg": "42428201_42445867_0.0",
+    "highway": "secondary",
+    "name": "East 23rd Street",
+    "cand_lonlat": [
+     -73.98856061768996,
+     40.74112371934881
+    ],
+    "node_lonlat": [
+     -73.9877807839332,
+     40.740797658428015
+    ],
+    "leg_m": 74.9854773198219,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": true,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 645,
+    "useg": "42428670_42428674_0.0",
+    "highway": "primary",
+    "name": "Broadway",
+    "cand_lonlat": [
+     -73.97689345,
+     40.78802505
+    ],
+    "node_lonlat": [
+     -73.97777635,
+     40.78794425
+    ],
+    "leg_m": 74.97951562420849,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 4162,
+    "useg": "42437436_42447235_0.0",
+    "highway": "primary",
+    "name": "3rd Avenue",
+    "cand_lonlat": [
+     -73.9631602,
+     40.766244650000004
+    ],
+    "node_lonlat": [
+     -73.96272772222223,
+     40.76683731111111
+    ],
+    "leg_m": 74.978075577002,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": false,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   },
+   {
+    "cand": 4278,
+    "useg": "42438891_42448813_0.0",
+    "highway": "primary",
+    "name": "3rd Avenue",
+    "cand_lonlat": [
+     -73.9714168,
+     40.754871699999995
+    ],
+    "node_lonlat": [
+     -73.9709836888889,
+     40.755464088888885
+    ],
+    "leg_m": 74.97778068284144,
+    "crosses_street": true,
+    "crosses_divided_highway": false,
+    "crosses_same_name_carriageway": true,
+    "leaves_study_area": false,
+    "nonadjacent_street": false,
+    "implausible": true
+   }
+  ]
+ },
+ "sha256": {
+  "perm_t5.npy": "595cc5fb9de305fc1f77f47e8a469f020124a1c79a712647026c40ebc27be60f",
+  "sel_t5.npz": "2fe95688a9a7ad1ea55f7c4a28f3f7a7a7c1c5888af6d809523fb5dca36741ac",
+  "perm_t10.npy": "7b473f4aae4f5914a7539078c40aae284caf5f157c044e3d923dca3544900fa1",
+  "sel_t10.npz": "7dc4ab32c050f4601c63a504002bbce65e00ffca3d23cfdfcd1c3dc0af2278ca",
+  "perm_t15.npy": "a7d5529b89647be3013afa06ac15a00279add34029436d687ab1453c4a0112ce",
+  "sel_t15.npz": "6bd9c56d2e8f16bf227f75f688a5f71d3899ea37d0f97e810af979cc14a0ff54",
+  "perm_t25.npy": "c1501983ff76756b6ba300a92a1ee2a205d0e06d11fac3db37b63674c05d1453",
+  "sel_t25.npz": "b25889c73cdbb36783f295f933f9a9fecebc8be62b88bb09c825270bcf362026",
+  "perm_t35.npy": "a2f728913ed52825d584ab0ba7137f5336c14e3b91a3e97fc1dbe3a86399c196",
+  "sel_t35.npz": "6c8241fbab37d37c6fd1060d1a49585f10ca4f3c46c3e1c8219d0bc19a0dfc23",
+  "perm_t50.npy": "6d7f23c9838349db8763145d379d6c77679243fa0bfcbe633381223f1b3dba27",
+  "sel_t50.npz": "b435ea8add0402c021475e54bac94aab553336ad44207623f7fa411043af4352",
+  "perm_t75.npy": "d538540fdfadf8f5441f84fb90ccb4d877dde90529fb0a8b04b66ec58e21098a",
+  "sel_t75.npz": "61da3b35fca8159a11fe5e02bf49b5069144b0d9da23980a55325ea1ef1cf73b"
+ }
+}

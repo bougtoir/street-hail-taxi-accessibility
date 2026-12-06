@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block body %}
+{% set fj = form.judgment if form else (cur.judgment if cur else "") %}
+{% set fc = form.failure_category if form else (cur.failure_category if cur else "") %}
+{% set fo = form.other_text if form else (cur.other_text if cur else "") %}
+{% set fn = form.note if form else (cur.note if cur else "") %}
+<h1>{{ c.case_label }}</h1>
+<div class="panels">
+  <figure><img src="{{ url_for('panel', d=d, view='local') }}" alt="地図パネル（50 m 範囲）"><figcaption>50 m 範囲（クリックで拡大）</figcaption></figure>
+  <figure><img src="{{ url_for('panel', d=d, view='context') }}" alt="地図パネル（200 m 範囲）"><figcaption>200 m の周辺（点線の四角＝50 m 範囲）</figcaption></figure>
+</div>
+<details class="legend" open><summary>凡例</summary>
+<p><b>問い：</b>{{ question }}</p>
+<ul>
+<li>オレンジの線：候補道路の区間。オレンジの星：その中点（起点）。</li>
+<li>緑の丸：接続された歩行ネットワークのノード。マゼンタの線：提案された接続（中点→歩行ノード）。</li>
+<li>黒の×：候補区間上で歩行ノードに最も近い点。水色の破線：その点と歩行ノードを結ぶ線（参考）。</li>
+<li>灰色の線：車が通れる道路（太線＝primary/secondary/trunk/motorway、青＝橋、破線＝トンネル）。</li>
+<li>緑の線：歩行路（濃い青＝橋、紫の点線＝屋内・トンネル）。</li>
+<li>赤の線・塗り：地図上の障壁（フェンス、壁、障壁の区域など）。黒の一点鎖線：平面の鉄道。薄い灰色：建物。青：水域。</li>
+<li>上が北。出典：OpenStreetMap のスナップショット（2026-11-15）。</li>
+</ul></details>
+{% if error %}<p class="error">{{ error }}</p>{% endif %}
+{% if locked %}<p class="error">{{ locked_text }}</p>{% endif %}
+<form method="post" action="{{ url_for('save', d=d) }}" id="f">
+  <fieldset class="judgment"><legend>判定（必須）</legend>
+  {% for j in judgments %}<label class="jbtn"><input type="radio" name="judgment" value="{{ j }}" {% if fj == j %}checked{% endif %} required> {{ j }}<small>{{ judgment_text[j] }}</small></label>{% endfor %}
+  </fieldset>
+  <fieldset id="catbox"><legend>主な失敗カテゴリ（INVALID の場合は必須、1つ選択）</legend>
+  {% for k in categories %}<label class="cat"><input type="radio" name="failure_category" value="{{ k }}" {% if fc == k %}checked{% endif %}> <b>{{ k }}</b>：{{ category_text[k] }}</label>{% endfor %}
+  <label>説明（OTHER の場合は必須）：<input type="text" name="other_text" maxlength="1000" value="{{ fo or '' }}"></label>
+  </fieldset>
+  <label>メモ（任意）：<br><textarea name="note" rows="2" maxlength="1000">{{ fn or '' }}</textarea></label>
+  <div class="nav">
+    {% if has_prev %}<a class="btn" href="{{ url_for('case', d=d-1) }}">前へ</a>{% endif %}
+    <button type="submit" name="action" value="save_next" {% if locked %}disabled{% endif %}>保存して次へ</button>
+    <button type="submit" name="action" value="save_unanswered" {% if locked %}disabled{% endif %}>保存して未回答の症例へ</button>
+    {% if has_next %}<a class="btn" href="{{ url_for('case', d=d+1) }}">保存せずに次へ</a>{% endif %}
+  </div>
+</form>
+{% if cur %}<p class="saved">この症例には回答が保存されています。もう一度保存すると新しい版として記録され、以前の版も履歴に残ります。</p>{% endif %}
+<script src="{{ url_for('static', filename='form.js') }}"></script>
+{% endblock %}

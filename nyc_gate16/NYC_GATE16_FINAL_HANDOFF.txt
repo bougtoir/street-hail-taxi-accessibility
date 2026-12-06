@@ -1,0 +1,28 @@
+NYC GATE 1.6 — FINAL HANDOFF (generated from analysis/nyc_gate16_canonical_results.json)
+
+1. Final decision: NYC GATE 1.6 PARTIAL GO
+2. Tolerances tested: [5, 10, 15, 25, 35, 50, 75] m (reasonable range [10, 15, 25, 35, 50]; boundary 5 / 75). Outcome factorial: T_c 15/25/35 x T_y 15/25/35/50/75.
+3. Primary tolerance: 15 m.
+4. Reason: outcome-blind rule T2. 25 m has 11.2% implausible selected links (threshold 5%). 15 m has 3.7%, with complete attachment and stable candidate sets.
+5. Coverage: 5 m: origins 1995/2000, candidates 0.997, link P95 4.9 m; 10 m: origins 2000/2000, candidates 1.000, link P95 9.9 m; 15 m: origins 2000/2000, candidates 1.000, link P95 14.8 m; 25 m: origins 2000/2000, candidates 1.000, link P95 24.6 m; 35 m: origins 2000/2000, candidates 1.000, link P95 34.6 m; 50 m: origins 2000/2000, candidates 1.000, link P95 49.7 m; 75 m: origins 2000/2000, candidates 1.000, link P95 74.7 m. TLC matched at T_y 15/25/35/50/75: 0.837, 0.943, 0.984, 0.998, 0.999.
+6. Geometric plausibility: implausible selected links 5 m 0.6%, 10 m 1.7%, 15 m 3.7%, 25 m 11.2%, 35 m 15.4%, 50 m 38.0%, 75 m 55.1%. Primary-eligible: [10, 15].
+7. 100 m: 5 m net 0.143 [0.117 to 0.168], P+ 0.391, stay 0.335; 10 m net 0.173 [0.146 to 0.198], P+ 0.424, stay 0.299; 15 m net 0.176 [0.148 to 0.202], P+ 0.434, stay 0.282; 25 m net 0.213 [0.185 to 0.240], P+ 0.484, stay 0.219; 35 m net 0.219 [0.190 to 0.246], P+ 0.498, stay 0.198; 50 m net 0.288 [0.258 to 0.316], P+ 0.572, stay 0.119; 75 m net 0.355 [0.324 to 0.385], P+ 0.642, stay 0.051
+8. 200 m: 5 m net 0.329 [0.298 to 0.359], P+ 0.632, stay 0.042; 10 m net 0.326 [0.295 to 0.357], P+ 0.632, stay 0.041; 15 m net 0.327 [0.296 to 0.358], P+ 0.634, stay 0.039; 25 m net 0.327 [0.295 to 0.358], P+ 0.636, stay 0.034; 35 m net 0.326 [0.295 to 0.356], P+ 0.638, stay 0.031; 50 m net 0.336 [0.305 to 0.366], P+ 0.647, stay 0.024; 75 m net 0.358 [0.327 to 0.388], P+ 0.661, stay 0.019
+9. 300 m: 5 m net 0.363 [0.332 to 0.393], P+ 0.666, stay 0.015; 10 m net 0.371 [0.341 to 0.401], P+ 0.671, stay 0.014; 15 m net 0.369 [0.338 to 0.399], P+ 0.670, stay 0.013; 25 m net 0.381 [0.350 to 0.410], P+ 0.676, stay 0.013; 35 m net 0.376 [0.346 to 0.406], P+ 0.674, stay 0.012; 50 m net 0.399 [0.369 to 0.428], P+ 0.687, stay 0.011; 75 m net 0.416 [0.386 to 0.446], P+ 0.698, stay 0.008
+10. 500 m: 5 m net 0.431 [0.401 to 0.461], P+ 0.708, stay 0.006; 10 m net 0.431 [0.400 to 0.460], P+ 0.708, stay 0.006; 15 m net 0.429 [0.399 to 0.458], P+ 0.708, stay 0.006; 25 m net 0.439 [0.409 to 0.468], P+ 0.712, stay 0.006; 35 m net 0.447 [0.419 to 0.477], P+ 0.717, stay 0.006; 50 m net 0.459 [0.429 to 0.487], P+ 0.724, stay 0.004; 75 m net 0.460 [0.430 to 0.488], P+ 0.725, stay 0.004
+11. Common sample (1701 origins): net at 15 m 0.202, 0.246, 0.302, 0.368 (all CI > 0: True). Class MODERATELY SENSITIVE.
+12. Random selector: net -0.005 to 0.024 over the reasonable range (proxy far above).
+13. Permutation: p = 0.002 or lower in every cell; null mean net -0.004 to 0.025.
+14. Nearest-major-road (paired proxy − heuristic mean ΔY): 100 m nd/nd/nd/nd/nd; 200 m better/better/better/nd/better; 300 m better/better/better/better/better; 500 m better/better/better/better/better at T = [10, 15, 25, 35, 50]. Class MODERATELY SENSITIVE.
+15. Selected-location stability: identical selected segment vs 15 m at 200 m: 5 m 0.873, 10 m 0.932, 25 m 0.888, 35 m 0.767, 50 m 0.547, 75 m 0.340.
+16. Candidate-set overlap (mean Jaccard vs 15 m at 200 m): 5 m 0.927, 10 m 0.965, 25 m 0.926, 35 m 0.835, 50 m 0.704, 75 m 0.563. Stay and hail feasibility preserved in every pair.
+17. 200 m knee: UNSTABLE (knee {'10': 200, '15': 200, '25': 200, '35': 200, '50': None}).
+18. Outcome attachment dependence: no (max range over T_y 0.019; all 60 factorial cells CI > 0: True).
+19. Candidate attachment dependence: direction and significance no; magnitude at 100 m yes (range 0.115); 200-500 m range <= 0.030.
+20. Positional uncertainty: float32 rounding < 1 m. TLC gives no accuracy and records meter-engagement location. Observed TLC-edge P95 25.8 m is an empirical envelope, not a GPS error. No exact GPS error is claimed.
+21. 25 m justified: no, not as primary (geometrically too permissive); kept as continuity sensitivity, its results agree in sign/CI.
+22. External validation robust to attachment tolerance: direction, CI and null superiority STABLE. Magnitude at 100 m, the 200 m knee and common-sample magnitude are sensitive (dimensions 4_heuristic, 5_frontier, 6_no_single_tolerance, 7_common_sample).
+23. Hostile review: FATAL 0, MAJOR 2, MANAGEABLE 7, RESOLVED 4.
+24. Clean reproduction: PASS.
+25. Singapore next: SINGAPORE GATE 2 — GO
+26. Recommended next step: Begin Singapore Gate 2 pre-registration (supply-side validation; stay option included; candidate/origin tolerance 15 m with 10/25 m sensitivity; outcome-blind plausibility rule T2 reused). Do not start analysis before that pre-registration is committed.

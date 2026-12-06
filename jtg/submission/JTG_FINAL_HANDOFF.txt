@@ -1,0 +1,47 @@
+1. FINAL DECISION: JTG SUBMISSION GO
+2. FINAL TITLE: Search-space effects and external validation in street-hail relocation: evidence from Tokyo, New York City and Singapore
+3. ARTICLE TYPE: Research article
+4. PEER-REVIEW MODE: Double anonymized (anonymized manuscript + separate title page)
+5. TITLE-PAGE PLACEHOLDERS: ZERO
+6. FINAL POSTAL ADDRESS SOURCE: Shiga University official access page https://www.shiga-u.ac.jp/access/ and English brochure https://www.shiga-u.ac.jp/wp/wp-content/uploads/English20260331English-1.pdf (1-1-1 Banba, Hikone, Shiga 522-8522, Japan)
+7. ACKNOWLEDGMENT STATUS: "None."
+8. FINAL PUBLIC REPOSITORY URL: https://github.com/bougtoir/street-hail-taxi-accessibility
+9. PUBLIC REPO CLEAN-CLONE STATUS: logged-out clone PASS (head 8d7103940976e22e627f7d5ce484b3201f766fb5 2026-12-06T11:09:11); rebuild from logged-out public clone PASS; release-state export rebuild PASS (partial public reproduction: article/figures/tables from public code + registry; raw third-party data not redistributed)
+10. PUBLIC REPO SECURITY STATUS: PASS (secret hits 0; private paths 0; master EXCLUDE_MAP: data/raw/journal data/raw/zenodo_review)
+11. LTA REFERENCE URL STATUS: https://www.lta.gov.sg/content/ltagov/en/getting_around/point_to_point_transport_and_cross_border_services/getting_a_ride.html HTTP 200; claims supported
+12. KAPPA: retained (0.13); descriptive-only wording confirmed (PASS)
+13. HUMAN GEOMETRY AUDIT: 188 links; human invalid 29; earlier audit invalid 122; raw agreement 47%; 96/99 disagreements earlier stricter; systematic definitional disagreement; one rater, no field check; stricter rule retained as prespecified conservative operational definition
+14. SEMANTIC CODE AUDIT: PASS (13/13)
+15. CANONICAL NUMERIC AUDIT: PASS
+16. HARDCODE AUDIT: PASS
+17. P-VALUE AUDIT: PASS (none removed)
+18. CITATION/REFERENCE AUDIT: PASS (58 references; fabricated 0; uncited 0; unresolved 0)
+19. FIGURE/TABLE AUDIT: PASS (6 figures 600 dpi, 5 editable tables)
+20. OMML STATUS: 50 OMML objects, no equation images
+21. LITERAL ASTERISK COUNT: 0
+22. MANUAL LINE-BREAK COUNT: 0 (breaks inside runs 0)
+23. STALE ARTIFACT STATUS: PASS
+24. COVER-LETTER STATUS: PASS (639 words, first person singular)
+25. SUBSCRIPTION/NO-APC ROUTE: standard subscription route
+26. EXACT FILES TO UPLOAD:
+  - upload/JTG_MAIN_MANUSCRIPT_BLINDED.docx
+  - upload/JTG_TITLE_PAGE_FINAL.docx
+  - upload/JTG_highlights.docx
+  - upload/JTG_COVER_LETTER_FINAL.docx
+  - upload/JTG_TABLES_EDITABLE.docx
+  - upload/Figure_1.png
+  - upload/Figure_2.png
+  - upload/Figure_3.png
+  - upload/Figure_4.png
+  - upload/Figure_5.png
+  - upload/Figure_6.png
+27. EXACT FILES NOT TO UPLOAD:
+  - do_not_upload/JTG_MAIN_MANUSCRIPT_BLINDED.pdf
+  - do_not_upload/JTG_MAIN_MANUSCRIPT_FINAL.docx
+  - do_not_upload/JTG_MAIN_MANUSCRIPT_FINAL.pdf
+  - do_not_upload/JTG_FIGURES_TABLES_EDITABLE.pptx
+  - do_not_upload/*.md (audits), JTG_FINAL_QC_REPORT.md, JTG_FINAL_HANDOFF.txt, SUBMISSION_MANIFEST.json
+28. REMAINING AUTHOR ACTIONS: NONE (Portal entries (not blockers): Elsevier declarations tool (no competing interests), CRediT (single author), repository link in the data-link field, subscription route at acceptance.)
+29. PR URL: (pending)
+30. HEAD SHA: 3a0a4f481a940eea0617b68cb6d2c39c48c9a602
+31. MERGE STATUS: PR not merged; sync source branch devin/1790678085-street-hail-taxi fast-forwarded to the JTG head with author approval (2026-12-06) to publish the public repository

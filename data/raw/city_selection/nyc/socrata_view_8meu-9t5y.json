@@ -1,0 +1,474 @@
+{
+  "id" : "8meu-9t5y",
+  "name" : "NYC Taxi Zones",
+  "assetType" : "dataset",
+  "attribution" : "Taxi and Limousine Commission (TLC)",
+  "attributionLink" : "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+  "averageRating" : 0,
+  "category" : "Transportation",
+  "createdAt" : 1749488864,
+  "description" : "TLC trip records contain a field corresponding to the location of the pickup or drop-off of the trip called a taxi zone.\n\nTaxi Zones are roughly based on NYC Department of City Planning’s Neighborhood Tabulation Areas (NTAs) and are meant to approximate neighborhoods, so you can see which neighborhood a passenger was picked up in, and which neighborhood they were dropped off in.\n\nTLC uses the taxi zone shapefile and trip records data to provide the public with data visualization tools to analyze our data. The TLC Factbook (https://nyc.gov/tlcdata), once a static report released by the agency every two years, is now a living, interactive, ever-expanding data dashboard updated with the latest data every month.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 5259,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 41370805,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1749489153,
+  "publicationGroup" : 19919792,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1749489142,
+  "tableId" : 19919792,
+  "totalTimesRated" : 0,
+  "viewCount" : 11464,
+  "viewLastModified" : 1750255099,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1750255156,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 6927187,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1750255024,
+    "targetAudience" : "public",
+    "workflowId" : 2285,
+    "reviewer" : {
+      "id" : "5fuc-pqz2",
+      "displayName" : "NYC OpenData"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1750255156,
+      "failureCount" : 0,
+      "startedAt" : 1750255156,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "5fuc-pqz2",
+      "displayName" : "NYC OpenData"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 611604243,
+    "name" : "Shape Geometry",
+    "dataTypeName" : "multipolygon",
+    "description" : "Bounding coordinates for the taxi zone.",
+    "fieldName" : "the_geom",
+    "position" : 1,
+    "renderTypeName" : "multipolygon",
+    "tableColumnId" : 159143995,
+    "format" : { }
+  }, {
+    "id" : 611604245,
+    "name" : "Shape Length",
+    "dataTypeName" : "number",
+    "description" : "Taxi zone length",
+    "fieldName" : "shape_leng",
+    "position" : 3,
+    "renderTypeName" : "number",
+    "tableColumnId" : 159143997,
+    "cachedContents" : {
+      "non_null" : "263",
+      "largest" : "0.43346966679",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.0437467441431",
+        "count" : "1"
+      }, {
+        "item" : "0.0786482878226",
+        "count" : "1"
+      }, {
+        "item" : "0.0805686044599",
+        "count" : "1"
+      }, {
+        "item" : "0.0415144638712",
+        "count" : "1"
+      }, {
+        "item" : "0.0832421106332",
+        "count" : "1"
+      }, {
+        "item" : "0.0929678582271",
+        "count" : "1"
+      }, {
+        "item" : "0.0964245666516",
+        "count" : "1"
+      }, {
+        "item" : "0.0422126003388",
+        "count" : "1"
+      }, {
+        "item" : "0.0352046035327",
+        "count" : "1"
+      }, {
+        "item" : "0.0248131090342",
+        "count" : "1"
+      }, {
+        "item" : "0.0514401924362",
+        "count" : "1"
+      }, {
+        "item" : "0.107267875765",
+        "count" : "1"
+      }, {
+        "item" : "0.075461081444",
+        "count" : "1"
+      }, {
+        "item" : "0.0853020209129",
+        "count" : "1"
+      }, {
+        "item" : "0.0276201668505",
+        "count" : "1"
+      }, {
+        "item" : "0.0366613013579",
+        "count" : "1"
+      }, {
+        "item" : "0.0370166252994",
+        "count" : "1"
+      }, {
+        "item" : "0.0426249113144",
+        "count" : "1"
+      }, {
+        "item" : "0.0486743306502",
+        "count" : "1"
+      }, {
+        "item" : "0.0792110389596",
+        "count" : "1"
+      } ],
+      "smallest" : "0.0143055167343",
+      "count" : "263",
+      "cardinality" : "263"
+    },
+    "format" : { }
+  }, {
+    "id" : 611604246,
+    "name" : "Shape Area",
+    "dataTypeName" : "number",
+    "description" : "Taxi zone area",
+    "fieldName" : "shape_area",
+    "position" : 4,
+    "renderTypeName" : "number",
+    "tableColumnId" : 159143998,
+    "cachedContents" : {
+      "non_null" : "263",
+      "largest" : "0.00486634037837",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.000373808019026",
+        "count" : "1"
+      }, {
+        "item" : "0.000422345326907",
+        "count" : "1"
+      }, {
+        "item" : "0.0000470207704945",
+        "count" : "1"
+      }, {
+        "item" : "0.000168611097013",
+        "count" : "1"
+      }, {
+        "item" : "0.000108378855948",
+        "count" : "1"
+      }, {
+        "item" : "0.000148850163948",
+        "count" : "1"
+      }, {
+        "item" : "0.000116188094682",
+        "count" : "1"
+      }, {
+        "item" : "0.0000388703351209",
+        "count" : "1"
+      }, {
+        "item" : "0.000273481702719",
+        "count" : "1"
+      }, {
+        "item" : "0.000026587716279",
+        "count" : "1"
+      }, {
+        "item" : "0.000389787989274",
+        "count" : "1"
+      }, {
+        "item" : "0.00025467697592",
+        "count" : "1"
+      }, {
+        "item" : "0.000255276270405",
+        "count" : "1"
+      }, {
+        "item" : "0.00040732245622",
+        "count" : "1"
+      }, {
+        "item" : "0.000338443803197",
+        "count" : "1"
+      }, {
+        "item" : "0.0007032738273",
+        "count" : "1"
+      }, {
+        "item" : "0.000204715440774",
+        "count" : "1"
+      }, {
+        "item" : "0.000499809882564",
+        "count" : "1"
+      }, {
+        "item" : "0.000438377341503",
+        "count" : "1"
+      }, {
+        "item" : "0.000485773020954",
+        "count" : "1"
+      } ],
+      "smallest" : "0.00000633056361314",
+      "count" : "263",
+      "cardinality" : "263"
+    },
+    "format" : { }
+  }, {
+    "id" : 611604247,
+    "name" : "Zone",
+    "dataTypeName" : "text",
+    "description" : "Taxi zone's name",
+    "fieldName" : "zone",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 159143999,
+    "cachedContents" : {
+      "non_null" : "263",
+      "largest" : "Yorkville West",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Governor's Island/Ellis Island/Liberty Island",
+        "count" : "3"
+      }, {
+        "item" : "Corona",
+        "count" : "2"
+      }, {
+        "item" : "Alphabet City",
+        "count" : "1"
+      }, {
+        "item" : "Cypress Hills",
+        "count" : "1"
+      }, {
+        "item" : "Homecrest",
+        "count" : "1"
+      }, {
+        "item" : "Downtown Brooklyn/MetroTech",
+        "count" : "1"
+      }, {
+        "item" : "Stuyvesant Heights",
+        "count" : "1"
+      }, {
+        "item" : "SoHo",
+        "count" : "1"
+      }, {
+        "item" : "Ocean Hill",
+        "count" : "1"
+      }, {
+        "item" : "Norwood",
+        "count" : "1"
+      }, {
+        "item" : "Bellerose",
+        "count" : "1"
+      }, {
+        "item" : "Glendale",
+        "count" : "1"
+      }, {
+        "item" : "Lincoln Square West",
+        "count" : "1"
+      }, {
+        "item" : "Eastchester",
+        "count" : "1"
+      }, {
+        "item" : "Rego Park",
+        "count" : "1"
+      }, {
+        "item" : "Williamsbridge/Olinville",
+        "count" : "1"
+      }, {
+        "item" : "Riverdale/North Riverdale/Fieldston",
+        "count" : "1"
+      }, {
+        "item" : "East New York",
+        "count" : "1"
+      }, {
+        "item" : "Crown Heights South",
+        "count" : "1"
+      }, {
+        "item" : "Jackson Heights",
+        "count" : "1"
+      } ],
+      "smallest" : "Allerton/Pelham Gardens",
+      "count" : "263",
+      "cardinality" : "260"
+    },
+    "format" : { }
+  }, {
+    "id" : 611604248,
+    "name" : "Location ID",
+    "dataTypeName" : "number",
+    "description" : "Taxi zone's unique ID",
+    "fieldName" : "locationid",
+    "position" : 6,
+    "renderTypeName" : "number",
+    "tableColumnId" : 159144000,
+    "cachedContents" : {
+      "non_null" : "263",
+      "largest" : "263",
+      "null" : "0",
+      "top" : [ {
+        "item" : "103",
+        "count" : "3"
+      }, {
+        "item" : "56",
+        "count" : "2"
+      }, {
+        "item" : "204",
+        "count" : "1"
+      }, {
+        "item" : "124",
+        "count" : "1"
+      }, {
+        "item" : "172",
+        "count" : "1"
+      }, {
+        "item" : "14",
+        "count" : "1"
+      }, {
+        "item" : "3",
+        "count" : "1"
+      }, {
+        "item" : "252",
+        "count" : "1"
+      }, {
+        "item" : "74",
+        "count" : "1"
+      }, {
+        "item" : "232",
+        "count" : "1"
+      }, {
+        "item" : "244",
+        "count" : "1"
+      }, {
+        "item" : "77",
+        "count" : "1"
+      }, {
+        "item" : "37",
+        "count" : "1"
+      }, {
+        "item" : "169",
+        "count" : "1"
+      }, {
+        "item" : "84",
+        "count" : "1"
+      }, {
+        "item" : "223",
+        "count" : "1"
+      }, {
+        "item" : "166",
+        "count" : "1"
+      }, {
+        "item" : "142",
+        "count" : "1"
+      }, {
+        "item" : "112",
+        "count" : "1"
+      }, {
+        "item" : "92",
+        "count" : "1"
+      } ],
+      "smallest" : "1",
+      "count" : "263",
+      "cardinality" : "260"
+    },
+    "format" : { }
+  }, {
+    "id" : 611604249,
+    "name" : "Borough",
+    "dataTypeName" : "text",
+    "description" : "The borough that the taxi zone is located in",
+    "fieldName" : "borough",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 159144001,
+    "cachedContents" : {
+      "non_null" : "263",
+      "largest" : "Staten Island",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Queens",
+        "count" : "69"
+      }, {
+        "item" : "Manhattan",
+        "count" : "69"
+      }, {
+        "item" : "Brooklyn",
+        "count" : "61"
+      }, {
+        "item" : "Bronx",
+        "count" : "43"
+      }, {
+        "item" : "Staten Island",
+        "count" : "20"
+      }, {
+        "item" : "EWR",
+        "count" : "1"
+      } ],
+      "smallest" : "Bronx",
+      "count" : "263",
+      "cardinality" : "6"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "attachments" : [ {
+      "filename" : "TLC-Data-Dictionary-NYC Taxi Zones.xlsx",
+      "assetId" : "a43ee93e-2f53-4d35-80cc-483a6d25d934",
+      "name" : "TLC-Data-Dictionary-NYC Taxi Zones.xlsx"
+    } ],
+    "custom_fields" : {
+      "Update" : {
+        "Automation" : "No",
+        "Update Frequency" : "As needed"
+      },
+      "Dataset Information" : {
+        "Agency" : "Taxi and Limousine Commission (TLC)"
+      }
+    },
+    "rowLabel" : "taxi zone",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "taxi", "zones", "fhv", "yellow cab", "green taxi" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

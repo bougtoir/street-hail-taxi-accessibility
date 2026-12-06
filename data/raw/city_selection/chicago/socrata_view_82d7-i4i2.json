@@ -1,0 +1,110 @@
+{
+  "id" : "82d7-i4i2",
+  "name" : "How Chicago Protects Privacy in TNP and Taxi Open Data - 4/12/2019",
+  "assetType" : "story",
+  "attribution" : "City of Chicago",
+  "attributionLink" : "https://www.cityofchicago.org",
+  "averageRating" : 0,
+  "category" : "Transportation",
+  "createdAt" : 1718389948,
+  "description" : "Read about privacy protections in TNP and Taxi trip datasets.",
+  "diciBackend" : false,
+  "displayType" : "story",
+  "downloadCount" : 0,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "SEE_TERMS_OF_USE",
+  "locked" : false,
+  "newBackend" : false,
+  "numberOfComments" : 0,
+  "oid" : 40620598,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1718390261,
+  "publicationGroup" : 19550121,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1718389948,
+  "tableId" : 19550121,
+  "totalTimesRated" : 0,
+  "viewCount" : 4798,
+  "viewLastModified" : 1774622138,
+  "viewType" : "story",
+  "approvals" : [ {
+    "reviewedAt" : 1718895940,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 6356541,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1718895878,
+    "targetAudience" : "public",
+    "workflowId" : 2226,
+    "reviewer" : {
+      "id" : "vewm-vupz",
+      "displayName" : "Jonathan Levy"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1718895940,
+      "failureCount" : 0,
+      "startedAt" : 1718895940,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "vewm-vupz",
+      "displayName" : "Jonathan Levy"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "See Terms of Use"
+  },
+  "metadata" : {
+    "isStorytellerAsset" : true,
+    "tileConfig" : {
+      "description" : "Read about privacy protections in TNP and Taxi trip datasets.",
+      "title" : "How Chicago Protects Privacy in TNP and Taxi Open Data - 4/12/2019"
+    },
+    "custom_fields" : {
+      "Metadata" : {
+        "Data Owner" : "Department of Technology and Innovation"
+      }
+    },
+    "initialized" : false,
+    "availableDisplayTypes" : [ "story" ],
+    "renderTypeConfig" : {
+      "visible" : {
+        "story" : true
+      }
+    }
+  },
+  "owner" : {
+    "id" : "vewm-vupz",
+    "displayName" : "Jonathan Levy",
+    "screenName" : "Jonathan Levy",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "vewm-vupz",
+    "displayName" : "Jonathan Levy",
+    "screenName" : "Jonathan Levy",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "article", "taxis", "tnps", "transportation network provider", "rideshare" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

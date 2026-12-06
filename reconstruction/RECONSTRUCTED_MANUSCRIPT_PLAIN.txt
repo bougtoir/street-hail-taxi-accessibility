@@ -1,0 +1,332 @@
+Search creates apparent gain: separating search-space effects from independent outcome validation in constructed spatial selectors
+
+Onishi Tatsuki
+Data Science and AI Innovation Research Promotion Center, Shiga University, Hikone, Shiga, Japan
+
+Abstract
+
+Constructed spatial scores are routinely optimized: a decision-support tool ranks feasible locations and recommends the best one. Improvement in the constructing score is then easy to observe, but it arises partly by construction. If an origin and k exchangeable candidates are compared, at least one candidate scores higher than the origin with probability k/(k+1), whatever the score means. We separate this search effect from information that survives into independently observed outcomes, using street-hail relocation as a test case. A frozen proxy for street-level taxi pickup opportunity was built in Tokyo from public inputs and then applied, without outcome-based re-weighting, in New York City (NYC) and Singapore. In Tokyo, where no independent outcome exists, the selector improved its own score for 84%–99.5% of origins, close to the analytical search-space expectation computed from reconstructed candidate counts and to a score-permutation null. In NYC, relocations chosen by the frozen selector moved travelers toward segments with higher realized pickup intensity in 2016 trip records (net improvement 0.18–0.43 across 100–500 m search radii), whereas random feasible choices and permuted scores did not. In Singapore, the same selector moved travelers toward more observed vacant taxis after a barrier-aware repair of walking geometry (net improvement 0.12–0.37). In both cities external gains grew with search radius at diminishing marginal rates, while selected walking distances rose. The two outcomes measure different processes and were not pooled. Self-improvement under the constructing score is therefore expected, and although it confirms that the selector works, it is insufficient evidence of usefulness; independent outcomes, compared against search-matched nulls, show whether a constructed selector carries information beyond the search effect.
+
+Keywords: spatial optimization; selection bias; null models; external validation; constructed indicators; taxi; walking accessibility
+
+1 Introduction
+
+Constructed spatial scores are a staple of geographic information science. Accessibility indices, opportunity surfaces, suitability maps, risk surfaces and composite indicators turn heterogeneous inputs into a single value per location, and those values are used to rank, prioritize and select places [1–4]. Location models go one step further and search a feasible set for the best site under an objective [5–8]. In each case a decision is made by moving from a current location to the location that the score ranks highest within some reachable set.
+
+Once a score is optimized, improvement in that score becomes almost guaranteed. A selector that picks the maximum over a set of candidates will, as a matter of order statistics, usually find a candidate that beats the starting point [9]. The size of this mechanical gain depends on how many candidates are searched, not on whether the score reflects anything in the world. The same structure appears under many names: the optimizer's curse in decision analysis [10], the winner's curse in competitive bidding and in the inflation of discovered effects [11–13], selection bias in model selection [14–16], regression to the mean [17], and circular analysis, in which the data that select a result are reused to evaluate it [18]. When a measure becomes a target, its value as evidence also changes [19].
+
+Geographic research has its own reasons to be cautious about constructed scores. Results depend on the zoning, scale and representation of space [20–22], on errors propagated through spatial operations [23–25], and on analytic choices that can be enumerated as specification or multiverse sensitivities [26–28]. Spatial optimization under uncertain inputs is a recognized problem [29], and spatial prediction models that look accurate under random validation often perform poorly when assessed against spatially independent data [30–32]. Validation research in other fields distinguishes internal checks from external tests in new settings for the same reason [33–35]. Permutation and Monte Carlo nulls are the standard way to ask whether a spatial pattern exceeds what arbitrary labels would produce [36–38].
+
+What these literatures do not provide is a direct way to answer a practical question about spatial selectors: when a selector improves its own score, how much of that gain is information and how much is the consequence of searching more candidates? Uncertainty analysis tells us how much the score could change; it does not tell us whether optimizing the score moves a decision toward anything that is observed independently. Self-improvement is not meaningless: it confirms that the selector does what it is built to do. But it cannot discriminate between a score that tracks a real outcome and a score that is spatially heterogeneous noise, because both produce high self-improvement once the candidate set is large enough.
+
+This paper separates the two. We treat search-generated gain as the default expectation and ask whether information survives beyond it, using evidence that is independent of the score's construction. The test case is street-hail relocation: a traveler at a street segment can walk a short distance to another segment before hailing a taxi, and a constructed proxy is used to recommend where to go. The case is useful because the decision is local and well defined, the candidate set is explicit, the cost of searching more candidates is walking distance, and different cities publish different independent observations of taxi activity.
+
+The evidence comes from three cities with distinct roles. Tokyo is where the proxy was built from public inputs and stress-tested internally; no independent street-level taxi outcome was available, so Tokyo serves as the search-space and internal-structure case. NYC provides independently recorded realized pickups, which reflect demand, supply and their matching together. Singapore provides independently observed positions of vacant taxis, which reflect supply only. No screened city reproduced the Tokyo input stack exactly. Rather than treating non-equivalent cities as nominal replications, we used cities with richer independent taxi observations for complementary external validation.
+
+The contributions are fourfold. First, we set out an evidence hierarchy for constructed spatial selectors that places self-optimization and search-space nulls below independent outcome validation and operational validity. Second, we quantify the search-space expectation in Tokyo from reconstructed candidate counts and show that the selector's self-improvement is close to that expectation and to a permutation null. Third, we test the frozen selector against two independent outcomes, with search-matched random and permutation nulls, simple heuristics and representation audits. Fourth, we describe how external gains and walking burden change with search radius, without converting outcome differences into waiting times that were not observed.
+
+2 Conceptual framework
+
+2.1 Self-optimization and search-space expansion
+
+Let A(x) be a constructed score for location x, let o be the origin and let C_r(o) be the set of feasible candidates reachable within a walking distance r. The selector chooses the candidate with the highest score among the origin and the reachable alternatives, and the self-improvement is the score gain of that choice:
+
+j*(o)=argmax_x∈{o∪ C_r(o)} A(x), G(o)=A(j*(o))−A(o)    (1)
+
+Suppose that C_r(o) contains k alternatives and that the k+1 scores of the origin and its alternatives are exchangeable and continuous. Each of the k+1 locations is then equally likely to hold the maximum, and the origin is beaten with probability
+
+Pr[G(o)>0]=k/(k+1)    (2)
+
+This is a standard order-statistics result rather than a new theorem [9]. It is useful because it gives a reference value that depends only on the size of the search. With five alternatives the expected share of origins that self-improve is already 83%; with 50 it is 98%. A high self-improvement prevalence therefore tells us mainly that the search set was large. The magnitude of the gain grows with k as well, because the expected maximum of more draws from the same distribution is larger.
+
+The expression is a zero-order reference, not a model of real candidate sets. Scores of nearby street segments are spatially dependent, candidate sets overlap between origins and vary in size, and ties occur. For that reason we use the expression only to interpret the order of magnitude of self-improvement and rely on permutation nulls, which keep the actual candidate sets and redistribute the scores, for inference [36,37].
+
+2.2 Evidence hierarchy for constructed spatial selectors
+
+We distinguish six levels of evidence for a constructed selector (Figure 1). Level 0 is representational and computational correctness: the network, candidate sets and code implement what is described. Level 1 is self-optimization: the selector increases its own score. Level 2 compares that gain with a search-space null that keeps the search but removes the score's spatial meaning. Level 3 is internal structure: how components, kernels and specifications contribute to the score. Level 4 is independent outcome validation: the chosen locations are better on an outcome that was not used to build, tune or select the score. Level 5 is operational or causal validity: following the recommendation improves real decisions, for example waiting time or the chance of a successful hail.
+
+Figure 1. Evidence hierarchy for constructed spatial selectors. Levels 1–3 can be established with the score alone; Level 4 requires an outcome that was not used to build, tune or select the score; Level 5 (operational or causal validity) was not established in this study.
+
+Levels 1–3 can be established with the score alone, so they cannot show that the score is useful outside its own construction. Level 4 requires an outcome that is independent of the score, a selector that was fixed before the outcome was examined, and comparisons with nulls that search the same candidate sets. Level 5 requires interventions or behavioral data and is not addressed here. Positive Level 4 evidence and a null result at Level 2 are compatible: the first asks whether the score orders locations in a way that agrees with an outside observation, the second asks whether the score's self-improvement exceeds what search alone would produce.
+
+2.3 Distance-dependent search cost
+
+In relocation problems the size of the search is bought with movement. Larger walking radii add candidates, which raises both the mechanical self-improvement and the chance of reaching a location that is better on an external outcome. They also raise the walking burden. We therefore report external improvement against the walking distance actually selected, not against the search radius, and we describe marginal changes between radii.
+
+A traveler would accept a longer walk only if the expected benefit exceeded its cost. Conceptually, with walking speed v, the walk to candidate j is worthwhile if the expected reduction in waiting time exceeds d(o,j)/v. Pickup intensity and vacant-taxi counts are not waiting times, and we did not observe waiting times, so this break-even condition is used only to frame the distance results. Walking toward the final destination may also not be a pure cost. If q is the destination, the excess detour of candidate j is
+
+D_j=d(o,j)+d(j,q)−d(o,q)    (3)
+
+and a candidate on the way to the destination has D_j close to zero. NYC trip records contain the pickup location but not the point where a passenger started walking, so D_j cannot be estimated with these data; it is a direction for future work, not a result.
+
+3 Data and methods
+
+3.1 Study architecture and complementary city roles
+
+The study has three components that answer different questions (Table 1). Tokyo, where the proxy was built, provides the search-space and internal-structure analyses (Levels 1–3). NYC provides an external test against realized pickups, and Singapore an external test against observed vacant-taxi supply (Level 4). The proxy was frozen before either external outcome was examined, and no outcome from NYC or Singapore was used to build, weight or select the proxy. The external analyses were organized as a sequence of gates, each with written decision rules. Selections were computed and locked by hash before outcome files were opened, and representation choices (walk-graph densification, attachment tolerance and geometry repair) were fixed by outcome-blind rules before the corresponding outcome evaluation. The project as a whole was not prospectively preregistered: the external cities were chosen after the Tokyo analyses, and the NYC and Singapore designs were written with knowledge of the Tokyo results.
+
+Table 1. Study architecture: roles, outcomes and support of the three city components.
+City | Role (evidence level) | Independent outcome | Period | Analytic support | Not addressed
+Tokyo | Proxy construction; search-space and internal-structure case (Levels 1–3) | None (constructed proxy only) | Not applicable | 2,000 origins; 27,887 hail-feasible segments | Usefulness beyond the score
+NYC | External validation (Level 4) | Realized yellow-taxi pickups per hour per 100 m of street | June 2016 (April 2016 replication) | 2,000 origins; 2,482,877 pickups | Separation of demand from supply; waiting time
+Singapore | External validation (Level 4) | Vacant taxis within 100 m of the segment midpoint | November 2026 | 1,620 origins; 140 hourly blocks on 28 days | Demand, hail success, waiting time
+Levels refer to the evidence hierarchy in Figure 1. Origins are those analyzed in the primary representation.
+
+The cities differ in road form, taxi regulation and data. We therefore compare the direction, robustness and distance pattern of results and their contrast with nulls, and we do not pool effect sizes or treat NYC and Singapore as replications of each other or of Tokyo.
+
+3.2 Frozen spatial proxy
+
+The proxy assigns each directed drive segment a score for each of ten periods (weekday and weekend at 08:00, 13:00, 17:00, 21:00 and 23:00). It combines a road-hierarchy weight, intersection degree and lane count; Gaussian kernels (σ = 300 m) of railway stations, nightlife, hotels and hospitals, transit points and taxi stands from OpenStreetMap (OSM) [39,40]; and an hourly profile of taxi use from the Tokyo Taxi Center user-monitor survey (n = 2,662) [41]. In Tokyo, station locations came from the National Land Numerical Information railway data [42]. The components are standardized and combined into four specifications: road structure only (ROAD), attractors only (ATTR), a circulation proxy (PROXY) and the combined score (COMB), which is the primary selector in every city. Scores are expressed in standard-deviation units of the study area.
+
+The weights, kernel bandwidth, temporal profile, period definitions, radii, origin-sampling rule and tie-breaking rule were carried unchanged to NYC and Singapore (Table 2). City-specific inputs were limited to the OSM network and points of interest, with OSM snapshots dated to the outcome period where possible, and to the coordinate projection. The Tokyo temporal profile was retained in both cities even though it describes Tokyo behavior, because replacing it with local information would have introduced outcome-related knowledge. The proxy therefore keeps its construction but not necessarily its meaning: in NYC and Singapore it is a portable rule for ranking streets, not a local model of taxi use.
+
+Table 2. Elements of the proxy that were frozen and elements that were city-specific.
+Element | Tokyo (construction) | NYC and Singapore
+Specifications and weights (ROAD, ATTR, PROXY, COMB) | Defined | Frozen; COMB primary
+Kernel bandwidth | 300 m | Frozen
+Temporal profile | Tokyo Taxi Center user-monitor survey (n = 2,662) | Frozen (Tokyo profile retained)
+Periods, radii, origin sampling | 10 periods; 100/200/300/500 m; 2,000 origins, seed 42 | Frozen
+Road network and points of interest | OSM; stations from National Land Numerical Information | City OSM snapshot dated to the outcome period; stations from OSM
+Walk-network representation | Attachment tolerance 25 m; no stay option | Audited per city: stay option; tolerance 15 m; NYC 10 m densification; Singapore barrier-aware repair
+Hail feasibility | Motorways, trunk roads and pedestrian ways excluded | Same rule; Singapore restricted central business district roads excluded as origins
+OSM, OpenStreetMap. No outcome from NYC or Singapore was used to construct, weight or select the proxy.
+
+3.3 Tokyo internal and search-space evaluation
+
+The Tokyo study area comprised the five central wards (Chiyoda, Chuo, Minato, Shinjuku and Shibuya), with 27,887 hail-feasible segments, defined as drive segments other than motorways, trunk roads, their links and pedestrian ways. Walking distances were computed on the undirected OSM walk network (60,804 nodes and 182,538 edges) with a 500 m cutoff. 2,000 origin segments were drawn uniformly without replacement (seed 42). A candidate was reachable within radius r if its midpoint lay within 25 m of a walk node reached within r.
+
+For each origin and radius we recorded the self-improvement G of Equation (1). To compute the analytical expectation of Equation (2) we reconstructed the number of reachable alternatives k for every origin and radius from the archived OSM inputs, using the same reachability rule and without reading any score. The reconstruction reproduced every one of the 317,840 stored Tokyo selections: each selected segment was in the rebuilt reachable set and its walking distance matched the stored value. The reachable set did not always contain the origin segment itself (78% of origins at 100 m did), so in Tokyo the origin was compared with k alternatives rather than chosen among them; Equation (2) applies to this comparison because the origin and its alternatives are treated symmetrically.
+
+The search-space null permuted COMB scores across hail-feasible segments 500 times, re-ran the selection on the actual candidate sets, and recorded the share of origins with G>0 and the mean G; permutations were run for the weekday 17:00 and weekend 23:00 periods, globally and within wards. Internal-structure analyses compared the four specifications, the transfer of selections between specifications and kernel bandwidths of 150 and 500 m.
+
+3.4 NYC realized-pickup external validation
+
+The NYC study area was the Manhattan yellow-cab zone, south of East 96th Street and West 110th Street (51 TLC taxi zones, 36.2 km²), with the proxy built on an OSM snapshot dated 15 June 2016. The outcome was taken from the NYC Taxi and Limousine Commission (TLC) yellow-taxi trip records for June 2016, with April 2016 as a replication month [43]. Of 2,845,430 June records, 2,482,877 passed cleaning rules and lay within 50 m of a drive segment in the study area. Each pickup was assigned to the nearest undirected drive segment, and the outcome Y_p(x) was pickups per hour per 100 m of street for period p, using the frozen period hours.
+
+For origin o, period p and radius r, the external change was Δ Y_p = Y_p(j*) − Y_p(o). The primary summary is the net improvement
+
+NI_r=Pr[Δ Y_p>0]−Pr[Δ Y_p<0]    (4)
+
+pooled over origins and periods with equal weight per origin-period. Net improvement is a difference in probabilities; it is not a waiting-time effect. A realized pickup records where a passenger and a taxi met, so it combines demand, the supply of vacant taxis and their matching, and it also includes trips arranged by other means than a street hail.
+
+3.5 Singapore vacant-supply external validation
+
+The Singapore study area was the Urban Redevelopment Authority Central Area, with an OSM snapshot dated 15 November 2026. The outcome came from the national taxi-availability feed, which reports the coordinates of every hireable vacant taxi at roughly 30–60 s intervals [44]. Before the outcome was acquired, the temporal design was fixed: one complete month (November 2026), snapshots every 5 minutes within one-hour blocks starting at the five frozen period hours, at least 9 of 12 snapshots per block, and exclusion of the two public holidays from the primary analysis. All 1,800 scheduled requests returned valid data, giving 140 complete blocks on 28 days (20 weekdays and 8 weekend days). The outcome A_p(x) was the number of vacant taxis within 100 m of the midpoint of segment x, averaged over the snapshots of each block and then over days of the same type; 50 m and 200 m buffers were sensitivities. The external change and the net improvement were defined as in NYC, with A in place of Y.
+
+Vacant-taxi positions measure supply: where available taxis were. They do not measure passenger demand, waiting time, hail success or completed trips, and an available taxi may also be booked through an app [45].
+
+3.6 Candidate-set and geographic-feasibility rules
+
+The decision set for an origin was J_r(o)={o}∪ C_r(o) in NYC and Singapore, so the traveler could stay; without this option the selector is forced to move even when every reachable candidate is worse. In NYC, walk edges were densified with interpolated nodes every 10 m before candidates were attached, because the literal Tokyo rule attached only a minority of candidates to Manhattan's sparse walk graph. The attachment tolerance between a candidate segment and the walk network was 15 m. This value was chosen by an outcome-blind rule that required, among other criteria, that no more than 5% of selected links be geometrically implausible; at 25 m, 11.2% of selected links crossed another street, a divided road or the study boundary, compared with 3.7% at 15 m.
+
+In Singapore, an audit of links between origins or candidates and the walk network found that the attachment rule could connect a candidate to a walk node on another street, the opposite carriageway or behind a barrier. In a stratified sample of 188 links, 45 of 50 selected links flagged as implausible were judged invalid in an earlier visual audit, and the estimated share of invalid selected links was 27%. The repaired representation restricted access to walk nodes on the candidate segment itself or on an adjacent sidewalk that could be reached without crossing a carriageway, a mapped barrier or a change of vertical level, and measured walking distance to the segment midpoint where the outcome is defined. Origins on central business district roads where taxis may not pick up passengers during restricted hours were excluded, leaving 1,620 of 2,000 origins. The repair rule and the decision criteria were committed before repaired outcomes were computed. The repair was designed with knowledge of the unrepaired Singapore result and was checked in the same sample that motivated it. The rule-based classification is the reference standard for the analysis. After the repaired results were final, the author classified the same 188 links in a preregistered web application, blinded to the earlier labels, the automated flags, the sampling strata and all outcomes, to describe how a human judgment of the same panels differs from the rule.
+
+3.7 Null models and heuristics
+
+Every external result was compared with comparators that search the same decision sets. The random comparator is the exact expectation of the outcome change over a uniformly chosen member of J_r(o). The permutation null redistributes COMB scores across segments 500 times and re-runs the selection, keeping the candidate sets and the outcome fixed; we used global permutations and permutations within five equal-count bands along Manhattan (NYC) or within planning subzones (Singapore). The nearest-major-road heuristic chooses the nearest reachable segment of the highest road class. In Singapore we also report the ROAD specification as a selector, which tests whether road structure alone reproduces the result. The random and permutation comparators are search-matched: they face exactly the same origins, decision sets, stay option and outcome surfaces as the frozen selector, so any external gain they show is the gain produced by searching those candidates. The difference between the frozen selector and these comparators is therefore the part of the external improvement that depends on how the score orders candidates. The heuristics answer a different question, namely whether a simpler rule that a traveler could apply without the score achieves the same improvement.
+
+3.8 Inference
+
+In Tokyo and NYC, 95% confidence intervals came from an origin-clustered bootstrap with 5,000 replicates that resampled origins with all their periods. In Singapore, origins and days are crossed, so we used a day-by-origin crossed bootstrap with 2,000 replicates that resampled days within day type and origins independently and recomputed the outcome surfaces. Permutation p-values are one-sided, (1+#{null≥observed})/501; the smallest attainable value with 500 permutations is 0.002. Walking times are reported at 75 m per minute.
+
+3.9 Reproducibility and preregistration
+
+All analyses are scripted. Each city component writes a canonical results file, and a manuscript-level registry copies every reported value from those files with their checksums; the text, tables and figures of this paper are generated from that registry. For each external component the selections, representation rules and decision criteria were committed to version control before the outcome was evaluated. In Singapore, 120 snapshots had been downloaded before the temporal design was committed; they were set aside unused, and the re-acquired snapshots were byte-identical to them. The full pipeline was rerun from a fresh clone of the repository for each component, reproducing selection hashes and all canonical values.
+
+4 Results
+
+4.1 Self-optimization and the analytical search-space expectation
+
+In Tokyo, the mean number of reachable alternatives rose from 13.2 at 100 m to 181.4 at 500 m (medians 11 and 167), so the analytical expectation of Equation (2), averaged over origins, rose from 0.874 to 0.992 (Table 3). The share of origins whose selection improved COMB was 0.839 at 100 m and 0.995 at 500 m. Beyond 100 m, self-improvement was within one percentage point of the expectation; at 100 m it was lower, which is consistent with positive spatial dependence among neighboring scores, because a smooth score leaves fewer nearby candidates that beat the origin than independent draws would. Self-improvement in Tokyo is therefore well described by the number of candidates searched (Figure 2a).
+
+Table 3. Self-improvement and the search-space expectation.
+Radius | Tokyo mean k | Tokyo k/(k + 1) | Tokyo observed share [95% CI] | Tokyo permutation null | One-sided p | NYC mean k
+100 m | 13.2 | 0.874 | 0.839 [0.823, 0.855] | 0.874 | 1.000 | 5.0
+200 m | 37.9 | 0.957 | 0.966 [0.959, 0.974] | 0.957 | 0.030 | 16.9
+300 m | 74.7 | 0.979 | 0.984 [0.979, 0.989] | 0.979 | 0.074 | 36.5
+500 m | 181.4 | 0.992 | 0.995 [0.992, 0.998] | 0.992 | 0.086 | 94.9
+k, number of reachable alternatives per origin; k/(k + 1) averaged over origins. Observed share: origins whose selection increased the COMB score. Permutation null and p: weekday 17:00 period, 500 permutations. NYC k: primary representation.
+
+Figure 2. Tokyo self-improvement against the search-space expectation. (a) Share of origins whose selection increased the frozen COMB score, with 95% origin-clustered bootstrap intervals; the zero-order expectation k/(k + 1) averaged over origins from reconstructed candidate counts; and score-permutation nulls (500 permutations) for two periods. (b) Mean score gain, in standard-deviation units, under the real and permuted scores.
+
+The same pattern appeared in NYC under the primary representation. The mean number of reachable alternatives at 100 m was 5.0 and at 500 m 94.9; at both radii most origins could improve their score simply because there were several alternatives to choose from. High self-improvement was therefore expected in every city and radius and did not by itself distinguish the selector from a selector based on arbitrary scores.
+
+4.2 Tokyo internal and null results
+
+The permutation null makes the comparison explicit (Figure 2). When COMB scores were randomly redistributed across Tokyo segments, the share of origins that self-improved was 0.874 at 100 m and 0.992 at 500 m for the weekday 17:00 period, matching the analytical expectation. At 100 m the observed share was below the null (0.839; one-sided p = 1.000). At 200–500 m it was above the null by about one percentage point or less (0.995 versus 0.992 at 500 m), with one-sided p-values between 0.002 and 0.086 across the two tested periods. These differences are small relative to the search effect itself, which brings both shares close to one. The mean gain was smaller under the real score than under every permutation (1.93 versus 2.90 standard deviations at 500 m; p = 1.000), because the real score is spatially smooth and permuted scores are not.
+
+This is the expected behavior of a spatially structured score, not a failure of the proxy. Levels 1 and 2 cannot establish whether the score is informative: a score that perfectly tracked a smooth real-world surface would also self-improve at close to the search-space rate and gain less than permuted scores. The internal analyses showed that the result was not specific to one specification. The road-structure-only score self-improved for 0.715–0.983 of origins, Spearman correlations between specifications ranged from 0.55 to 0.97, and changing the kernel bandwidth from 300 m to 150 m or 500 m left COMB highly correlated with the base score (ρ = 0.984 and 0.995). Tokyo therefore documents what the selector does to its own score but cannot show whether the score is informative.
+
+4.3 NYC external outcome validation
+
+In NYC, the segment chosen by the frozen selector had higher realized pickup intensity than the origin for 43.4% of origin-periods at 100 m and 70.8% at 500 m, and lower intensity for 25.8% and 27.8%. The net improvement was 0.176 (95% CI [0.148, 0.202]) at 100 m, 0.327 [0.296, 0.358] at 200 m, 0.369 [0.338, 0.399] at 300 m and 0.429 [0.399, 0.458] at 500 m (Figure 3a). The mean change in pickup intensity at 100 m was 0.53 pickups per hour per 100 m (95% CI [0.40, 0.65]). At 100 m the selector stayed at the origin for 28% of origin-periods, because no reachable candidate scored higher; this share fell below 1.3% at 300 m and beyond, so most of the gain at longer radii came from actual moves.
+
+Figure 3. External validation in NYC and Singapore, shown in separate panels because the outcomes differ. Net improvement is P(better) − P(worse) on (a) realized yellow-taxi pickup intensity (June 2016) and (b) vacant taxis within 100 m (November 2026, repaired geometry). Error bars are 95% bootstrap intervals (origin-clustered in NYC; day-by-origin crossed in Singapore). Random feasible choice is the exact expectation over the decision set; shaded bands show permuted-score nulls.
+
+The search effect alone produced almost nothing on this outcome. A uniformly random member of the same decision set had a net improvement between −0.005 and 0.024, and permuted scores gave mean net improvements between −0.004 and 0.025; the observed value exceeded all 500 permutations at every radius (p = 0.002). The nearest-major-road heuristic also improved the outcome (net 0.157–0.284). COMB was not distinguishable from it at 100 m and exceeded it at 200, 300 and 500 m (Figure 4). A large part of the external signal is therefore carried by road hierarchy, and the combined score adds to it mainly at longer radii. The April 2016 replication month gave the same pattern. Table 4 summarizes the external results for both cities.
+
+Table 4. External results of the frozen selector by city and search radius.
+Radius | Net improvement [95% CI] | Random feasible | Permutation mean | Nearest major road | Stay share | Mean walk (m)
+NYC |  |  |  |  |  | 
+100 m | 0.176 [0.148, 0.202] | −0.005 | −0.004 | 0.157 | 0.282 | 52
+200 m | 0.327 [0.296, 0.358] | 0.024 | 0.025 | 0.265 | 0.039 | 143
+300 m | 0.369 [0.338, 0.399] | 0.007 | 0.009 | 0.267 | 0.013 | 230
+500 m | 0.429 [0.399, 0.458] | 0.003 | 0.008 | 0.284 | 0.006 | 397
+Singapore |  |  |  |  |  | 
+100 m | 0.116 [0.086, 0.140] | 0.010 | 0.009 | 0.083 | 0.381 | 42
+200 m | 0.262 [0.215, 0.284] | 0.022 | 0.023 | 0.219 | 0.127 | 121
+300 m | 0.367 [0.314, 0.390] | 0.020 | 0.021 | 0.288 | 0.054 | 199
+500 m | 0.374 [0.330, 0.406] | 0.020 | 0.019 | 0.280 | 0.020 | 355
+Net improvement, P(better) − P(worse) on the city outcome; the two cities' values measure different outcomes and are not comparable or pooled. Permutation p = 0.002 at every radius in both cities (global permutations). Mean walk includes stays.
+
+Figure 4. Frozen selector compared with a heuristic and nulls on the same decision sets in (a) NYC and (b) Singapore. Nearest major road chooses the nearest reachable segment of the highest road class; road class only (Singapore) is the ROAD specification used as a selector; random feasible is the exact expectation over the decision set.
+
+4.4 NYC representation robustness
+
+The NYC result depended on how candidates were attached to the walk network, and the audits identified why (Figure 5a). Under the literal Tokyo rule, without densification and without a stay option, net improvement was −0.048 at 100 m: the origin was usually not in its own candidate set, so the selector was forced to move to the best of a few poorly attached candidates. Allowing the traveler to stay raised the value to 0.036, and densifying the walk graph raised it to the primary level. With densification at 5, 10, 20, 25 or 50 m and a stay option, net improvement was positive with confidence intervals above zero at every radius.
+
+Figure 5. Representation robustness of the external results. (a) NYC net improvement by attachment tolerance (primary 15 m in bold). (b) NYC net improvement by walk-graph densification with a stay option (primary 10 m in bold). (c) Singapore repaired representation at attachment tolerances of 10, 15 and 25 m and without the central business district origin restriction, with the superseded unrepaired estimate for comparison.
+
+Across attachment tolerances from 10 to 50 m, net improvement at 100 m ranged from 0.173 to 0.288; the larger values at wide tolerances reflect more attached candidates and fewer stays, and the wide tolerances also produced more implausible links. At 500 m the range was 0.431–0.459. Restricting all tolerances to a common sample of origins that were attached under every setting lowered net improvement at 200 m and beyond (to 0.368 at 500 m) but kept every interval above zero. The direction of the external result and its contrast with random and permutation nulls were stable across representations; its magnitude at short radii and its contrast with the nearest-major-road heuristic were sensitive.
+
+4.5 Singapore external supply validation
+
+In Singapore, under the repaired primary representation, the selected segment had more vacant taxis within 100 m than the origin for 35.5% of origin-periods at 100 m and 67.3% at 500 m. Net improvement was 0.116 [0.086, 0.140] at 100 m, 0.262 [0.215, 0.284] at 200 m, 0.367 [0.314, 0.390] at 300 m and 0.374 [0.330, 0.406] at 500 m (Figure 3b). Random choice gave net improvements of 0.010–0.022, and the observed value exceeded every global and within-subzone permutation at every radius (p = 0.002). The within-subzone null keeps the coarse alignment between each subzone's scores and its taxi supply and breaks only the alignment within subzones; its mean net improvement rose with radius to 0.147 at 500 m but stayed well below the observed value. At 100 m the selector stayed at the origin for 38% of origin-periods, and the mean change was 0.041 vacant taxis [0.029, 0.055]; the outcome is a small count, so the probability scale is easier to interpret than the mean.
+
+Road structure again carried much of the signal. Relative to the nearest-major-road heuristic, COMB was better at 300 m (difference 0.079, 95% CI [0.035, 0.118]) and 500 m, but not distinguishable at 100 m and 200 m. Relative to the ROAD selector, COMB was better at every radius, with differences between 0.020 and 0.050 (Figure 4). The attractor and temporal components of the frozen score therefore added a small but detectable amount to road structure in Singapore.
+
+4.6 Singapore geometry repair and robustness
+
+The repair changed the Singapore estimates in both directions. Before repair, net improvement was 0.191 at 100 m and 0.408 at 500 m; after repair it was 0.116 and 0.374. In a common sample of 1,601 origins retained under both representations, the repaired value was lower by 0.090 at 100 m and similar at 300 m (Figure 5c). The decrease at short radii is consistent with the removal of links that reached higher-supply segments across a carriageway or barrier, which a pedestrian could not use. All 5,863 selected origin-candidate pairs had a walking route under the repaired network.
+
+Under the repaired representation, results were stable across attachment tolerances of 10 and 25 m and when origins on restricted central business district roads were retained. Under the unrepaired representation, the result was also stable to the outcome buffer (50 m and 200 m), median instead of mean aggregation, exclusion of heavy-rain days, and stricter or looser block completeness. A planned sensitivity that excluded snapshots flagged as anomalous could not be evaluated because a flag based on persistence of occupied grid cells was raised for most snapshots, reflecting normal taxi movement between five-minute snapshots rather than data faults.
+
+The earlier visual audit was performed by a single rater (the analyst's automated assistant) using map panels drawn from OSM only. In the blinded human audit, the author judged 29 of 188 links invalid, against 122 in the earlier visual audit (raw agreement 47%; Cohen's κ 0.13). In 96 of the 99 disagreements the earlier classification was the stricter one. The repair rule rejected 28 of the 29 links the author judged invalid, and also 120 of the 159 links the author judged valid. The difference is mainly one of definition. The author accepted links that reached the candidate road or its junction without a barrier, including short carriageway crossings and links that passed only through the building where they began; the rule requires that the pedestrian can stand on the candidate segment itself. The rule is therefore stricter and errs towards excluding links, which we retain as the safer design for an automated classification of every candidate. Under the author's broader definition, the estimated share of invalid selected links before repair was 2.3%, so the unrepaired result reported above (net improvement 0.191 at 100 m) is also informative; the Singapore conclusion did not depend on which definition was used. The repair rule was assessed on the sample that motivated it (45 of 45 links judged invalid in the earlier audit were rejected).
+
+4.7 Distance and search-radius frontier
+
+In both external cities, larger radii improved the external outcome at a decreasing marginal rate while the selected walking distance increased roughly in proportion to the radius (Figure 6). In NYC, mean selected walking distance rose from 52 m at 100 m to 397 m at 500 m; net improvement rose by 0.151 between 100 and 200 m, 0.042 between 200 and 300 m, and 0.060 between 300 and 500 m. In Singapore, mean selected walking distance rose from 42 m to 355 m, and net improvement per additional 100 m of radius fell from 0.146 to 0.003 between 300 and 500 m.
+
+Figure 6. Net improvement against mean selected walking distance (stays included) in (a) NYC and (b) Singapore. Points are labeled with the search radius and the share of origin-periods in which the selector chose to stay. Outcome units differ between panels and are not comparable.
+
+The location of the bend was not robust. In NYC a pre-specified knee rule placed it at 200 m for attachment tolerances of 10–35 m but found none at 50 m. We therefore do not identify a single optimal radius. The frontier shows how much external improvement is gained per meter walked; whether a traveler should walk depends on waiting time, which was not observed.
+
+4.8 Cross-city triangulation
+
+Table 5 summarizes the evidence by level. In Tokyo, self-improvement was close to the search-space expectation and the permutation null, and its magnitude was below the null, as expected for a smooth score. In NYC and Singapore, the frozen selector moved travelers toward segments that were better on outcomes recorded independently of the proxy, while random and permuted selections from the same decision sets did not. The two outcomes are different quantities: a realized pickup is a completed match between a passenger and a taxi, whereas a vacant taxi is potential supply. Agreement in direction across these outcomes supports the claim that the proxy contains information about where street-level taxi activity is concentrated; it does not show that the information is the same in both cities or that relocation would shorten waits. In both cities the road-structure component explained a large share of the external signal, and the added value of the combined score was clearest at radii of 300 m and above.
+
+Table 5. Evidence by level and city.
+Level | Tokyo | NYC | Singapore
+0 Representation and computation | Candidate sets reconstructed; stored selections reproduced | Densification, tolerance and stay option audited | Geometry audited and repaired; rule-based, compared with a blinded human audit
+1 Self-optimization | Near-universal at 200 m and beyond | Expected by construction | Expected by construction
+2 Search-space null | Close to k/(k + 1) and the permutation null; gain below null | Random and permuted selections near zero on outcome | Random and permuted selections near zero on outcome
+3 Internal structure | Specifications and bandwidths compared | Not the purpose | Not the purpose
+4 Independent outcome | Not available | Supported for realized pickups; road hierarchy carries much of it | Supported for vacant-taxi supply; road hierarchy carries much of it
+5 Operational or causal | Not established | Not established | Not established
+Entries summarize Sections 4.1–4.7. Supported means that the frozen selector improved the outcome with intervals above zero and exceeded random and permutation nulls at every radius.
+
+5 Discussion
+
+5.1 Self-optimization is not external validation
+
+The first lesson is that observing improvement under the score that drives the selection says little about the score. In Tokyo the share of origins that self-improved was close to k/(k+1) and to a permutation null at every radius, and the magnitude of self-improvement was below the null because the score is spatially smooth. A spatially informative score and an arbitrary one can both self-improve at near the search-space rate. Reports of self-improvement are useful as checks that an optimization is implemented correctly (Level 1), and permutation nulls are useful for showing how much of a gain is expected from search alone (Level 2), but neither substitutes for an outcome that the selector did not see. The same reasoning applies whenever a constructed accessibility, suitability or risk score is used both to select locations and to describe how much better those locations are [10,18,29].
+
+The analytical expectation is a simple tool for that purpose. It needs only the number of candidates, it can be reported alongside any self-improvement statistic, and it makes explicit that a high improvement prevalence follows from search. It is not a substitute for a null model in real networks, where scores are spatially dependent and candidate sets overlap, and it should not be read as a new theoretical result.
+
+5.2 Useful information can survive beyond the search effect
+
+The second lesson is that the search effect can be separated from information with independent outcomes and search-matched nulls. In NYC and Singapore, random selection from the same decision sets and selection by permuted scores produced net improvements close to zero, so the search itself did not generate external gains. The frozen selector did. Because the proxy was built in Tokyo from public inputs, frozen before the external outcomes were opened, and not re-weighted, the external gains cannot be attributed to fitting those outcomes. The comparison resembles external validation of a prediction model in a new population [33,34] and transferability tests of spatial models [32,35,46], with the difference that the object being validated is a decision rule rather than a prediction surface.
+
+The amount of surviving information should not be overstated. A simple nearest-major-road heuristic produced a large part of the external improvement in both cities. In NYC the combined score exceeded that heuristic at 200 m and beyond; in Singapore it exceeded the ROAD selector at every radius and the heuristic only at 300 m and beyond. Road hierarchy is itself a reasonable street-hail heuristic, and the main information in the proxy is probably that taxis circulate on larger, connected streets near activity centers. The proxy adds to that, but modestly. Studies of taxi search and spatial equilibrium suggest why such a structure should appear in both pickup and vacancy data [47–49].
+
+What survives is ordering information. The frozen score ranks nearby segments in an order that agrees more often than chance with the order of independently observed taxi activity. That is the property a relocation recommender needs, but it is weaker than a claim that the score measures taxi availability or predicts its level. The external results also do not identify which component carries the information outside road hierarchy, because the specifications were not re-estimated in the external cities; doing so would have turned the external outcomes into tuning data.
+
+5.3 Why complementary cities matter
+
+No single city could answer both questions. Tokyo has the construction inputs but no street-level taxi outcome; NYC and Singapore have outcomes but not the Tokyo inputs. Using them as complementary tests rather than as replications avoids two errors: treating internal results from the construction city as validation, and treating non-equivalent external cities as if they measured the same thing. The two external outcomes have different weaknesses. Realized pickups mix demand and supply and depend on where matches happen, so a selector could look good in NYC by picking places where passengers already concentrate. Vacant-taxi positions measure supply alone, so a selector could look good in Singapore by picking places where empty taxis queue or pass without picking anyone up. A selector that improves both is more likely to identify streets where hailing is easier than one that improves either alone, but the evidence remains indirect. This use of multiple outcomes with different biases is a form of triangulation [50,51].
+
+5.4 Distance-dependent decision support
+
+External gains increased with search radius at diminishing marginal rates, while selected walking distances increased roughly with the radius. This frontier is the information a decision-support tool would need to choose a radius, but it is not enough by itself. The benefit of a higher pickup intensity or a larger number of vacant taxis depends on how those quantities translate into waiting time and the probability of a successful hail, which we did not observe. We therefore do not recommend a universal radius; the bend in the frontier also moved with the network representation. Destination-aligned walking, in which walking toward a destination is partly useful rather than a cost, could change the frontier, but it could not be estimated with these data. Safety, comfort, weather and accessibility for people with limited mobility would also alter the cost of walking and were not modeled.
+
+5.5 Implications for constructed spatial products
+
+Constructed spatial scores are often distributed with internal diagnostics such as sensitivity to weights, robustness to kernel bandwidths and agreement between specifications. These checks matter, but they address Levels 0–3. When a score is meant to support choices between locations, three additional reports would make its value clearer: the number of candidates searched and the corresponding search-space expectation; a comparison with a null that searches the same candidates with uninformative scores; and, where possible, a test against an independent outcome with the selector fixed beforehand. The same reports apply outside transportation. A suitability model that recommends the best parcel within a planning zone, an accessibility index used to choose a facility site among feasible lots, or a risk surface used to direct inspections all select maxima from candidate sets, and all will show large gains under their own score. Reporting the candidate count, a search-matched null and, where it exists, an independent outcome, such as later land use, observed facility use or recorded incidents, would separate the part of the reported gain that comes from search from the part that reflects information. Representation choices should be audited before outcomes are examined. In this study, how candidates were attached to the walk network changed the NYC estimate at short radii by an amount comparable to the effect itself, and a geometric repair changed the Singapore estimate in both directions.
+
+5.6 Limitations
+
+The study has several limitations. First, neither external outcome is a measure of the decision objective; neither waiting time nor hail success was observed, and the results do not show that following the recommendation shortens waits. Second, the design is observational, and the comparisons establish association between selected locations and outcomes, not causal effects of relocation. Third, the proxy kept the Tokyo temporal profile in both external cities, and its components may mean different things in different street networks. Fourth, the external cities were chosen after the Tokyo analyses, and the gate designs, although fixed before each outcome evaluation, were written with knowledge of earlier gates. Fifth, the NYC result was sensitive in magnitude to network representation, and the Singapore result depended on a geometry repair that was designed after the unrepaired result was known. Sixth, the Singapore geometry classification is rule-based and deliberately strict; a blinded human audit by one rater (the author), using OSM-only panels, accepted many links the rule rejects because it applied a broader reachability definition, and field checks or a second human rater were not used. Seventh, the NYC outcome is from 2016 and the Singapore outcome from one month in 2026, so seasonal and long-term changes in taxi markets, including the growth of app-based hailing, were not examined. Eighth, the two outcomes have different spatial support: pickups are assigned to the nearest segment, whereas vacant taxis are counted within a buffer around the segment midpoint, so a segment near a busy junction can gain supply from neighboring streets. Ninth, we report four radii, ten periods and several sensitivities without formal adjustment for multiple comparisons; the conclusions rest on the consistency of results across these settings rather than on any single interval. Finally, the study areas are central districts of three large cities and do not represent their whole metropolitan areas or cities with different taxi regulation.
+
+6 Conclusion
+
+Search creates apparent gain. A selector that chooses the best of k candidates improves its own score for roughly k/(k+1) of origins regardless of what the score means, and in Tokyo the street-hail proxy's self-improvement was close to that expectation. Independent outcomes test whether information survives beyond the search effect. In NYC and Singapore, the frozen proxy moved travelers toward more realized pickups and more vacant taxis, whereas random and permuted selections from the same candidates did not, and the gains grew with walking distance at diminishing rates. Much of the signal was carried by road hierarchy, and nothing here shows that the recommendations reduce waiting times. For constructed spatial selectors generally, search-space expectations and search-matched nulls should be reported with any self-improvement, and claims of usefulness should rest on outcomes the selector did not see.
+
+Data and code availability
+
+OpenStreetMap data are available under the Open Database License. NYC TLC trip records are published by the NYC Taxi and Limousine Commission. Singapore taxi-availability data are published under the Singapore Open Data Licence. The analysis code, acquisition ledgers with checksums, canonical result files and the registry used to generate this manuscript are maintained in a version-controlled repository and will be made publicly available.
+
+Funding
+
+This research received no specific grant from any funding agency in the public, commercial or not-for-profit sectors.
+
+Competing interests
+
+The author declares no competing interests.
+
+Use of AI tools
+
+An AI software agent was used to write analysis code, run analyses and draft text under the author's direction. It also performed the earlier visual Singapore geometry audit described in Section 4.6; the blinded human audit was performed by the author. The author is responsible for the content.
+
+References
+
+1. Hansen WG. How Accessibility Shapes Land Use. Journal of the American Institute of Planners. 1959;25(2):73–76. doi:10.1080/01944365908978307
+2. Geurs KT, van Wee B. Accessibility evaluation of land-use and transport strategies: review and research directions. Journal of Transport Geography. 2004;12(2):127–140. doi:10.1016/j.jtrangeo.2003.10.005
+3. OECD, European Union, Joint Research Centre - European Commission. Handbook on Constructing Composite Indicators: Methodology and User Guide. OECD; 2008. doi:10.1787/9789264043466-en
+4. Greco S, Ishizaka A, Tasiou M, Torrisi G. On the Methodological Framework of Composite Indices: A Review of the Issues of Weighting, Aggregation, and Robustness. Social Indicators Research. 2018;141(1):61–94. doi:10.1007/s11205-017-1832-9
+5. Hakimi SL. Optimum Locations of Switching Centers and the Absolute Centers and Medians of a Graph. Operations Research. 1964;12(3):450–459. doi:10.1287/opre.12.3.450
+6. Church R, ReVelle C. The maximal covering location problem. Papers of the Regional Science Association. 1974;32(1):101–118. doi:10.1007/bf01942293
+7. Murray AT. Advances in location modeling: GIS linkages and contributions. Journal of Geographical Systems. 2010;12(3):335–354. doi:10.1007/s10109-009-0105-9
+8. Murray AT, Baik J. Opensource spatial optimization in GIScience for strategic positioning. Transactions in GIS. 2023;27(3):646–662. doi:10.1111/tgis.13033
+9. David HA, Nagaraja HN. Order Statistics. Wiley; 2003. doi:10.1002/0471722162
+10. Smith JE, Winkler RL. The Optimizer’s Curse: Skepticism and Postdecision Surprise in Decision Analysis. Management Science. 2006;52(3):311–322. doi:10.1287/mnsc.1050.0451
+11. Capen EC, Clapp RV, Campbell WM. Competitive Bidding in High-Risk Situations. Journal of Petroleum Technology. 1971;23(06):641–653. doi:10.2118/2993-pa
+12. Thaler RH. Anomalies: The Winner's Curse. Journal of Economic Perspectives. 1988;2(1):191–202. doi:10.1257/jep.2.1.191
+13. Ioannidis JPA. Why Most Discovered True Associations Are Inflated. Epidemiology. 2008;19(5):640–648. doi:10.1097/ede.0b013e31818131e7
+14. Varma S, Simon R. Bias in error estimation when using cross-validation for model selection. BMC Bioinformatics. 2006;7(1):91. doi:10.1186/1471-2105-7-91
+15. Efron B. Tweedie’s Formula and Selection Bias. Journal of the American Statistical Association. 2011;106(496):1602–1614. doi:10.1198/jasa.2011.tm11181
+16. Andrews I, Kitagawa T, McCloskey A. Inference on Winners. The Quarterly Journal of Economics. 2023;139(1):305–358. doi:10.1093/qje/qjad043
+17. Barnett AG. Regression to the mean: what it is and how to deal with it. International Journal of Epidemiology. 2004;34(1):215–220. doi:10.1093/ije/dyh299
+18. Kriegeskorte N, Simmons WK, Bellgowan PSF, Baker CI. Circular analysis in systems neuroscience: the dangers of double dipping. Nature Neuroscience. 2009;12(5):535–540. doi:10.1038/nn.2303
+19. Strathern M. ‘Improving ratings’: audit in the British University system. European Review. 1997;5(3):305–321. doi:10.1002/(sici)1234-981x(199707)5:3<305::aid-euro184>3.0.co;2-4
+20. Openshaw S. The modifiable areal unit problem. Concepts and Techniques in Modern Geography No. 38. Norwich: Geo Books; 1984.
+21. Fotheringham AS, Wong DWS. The Modifiable Areal Unit Problem in Multivariate Statistical Analysis. Environment and Planning A: Economy and Space. 1991;23(7):1025–1044. doi:10.1068/a231025
+22. Kwan MP. The Uncertain Geographic Context Problem. Annals of the Association of American Geographers. 2012;102(5):958–968. doi:10.1080/00045608.2012.687349
+23. HEUVELINK GBM, BURROUGH PA, STEIN A. Propagation of errors in spatial modelling with GIS. International journal of geographical information systems. 1989;3(4):303–322. doi:10.1080/02693798908941518
+24. Couclelis H. The Certainty of Uncertainty: GIS and the Limits of Geographic Knowledge. Transactions in GIS. 2003;7(2):165–175. doi:10.1111/1467-9671.00138
+25. Devillers R, Stein A, Bédard Y, Chrisman N, Fisher P, Shi W. Thirty Years of Research on Spatial Data Quality: Achievements, Failures, and Opportunities. Transactions in GIS. 2010;14(4):387–400. doi:10.1111/j.1467-9671.2010.01212.x
+26. Simmons JP, Nelson LD, Simonsohn U. False-Positive Psychology. Psychological Science. 2011;22(11):1359–1366. doi:10.1177/0956797611417632
+27. Steegen S, Tuerlinckx F, Gelman A, Vanpaemel W. Increasing Transparency Through a Multiverse Analysis. Perspectives on Psychological Science. 2016;11(5):702–712. doi:10.1177/1745691616658637
+28. Simonsohn U, Simmons JP, Nelson LD. Specification curve analysis. Nature Human Behaviour. 2020;4(11):1208–1214. doi:10.1038/s41562-020-0912-z
+29. Aerts JCJH, Goodchild MF, Heuvelink GBM. Accounting for Spatial Uncertainty in Optimization with Spatial Decision Support Systems. Transactions in GIS. 2003;7(2):211–230. doi:10.1111/1467-9671.00141
+30. Roberts DR, Bahn V, Ciuti S, Boyce MS, Elith J, Guillera‐Arroita G, et al.. Cross‐validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure. Ecography. 2017;40(8):913–929. doi:10.1111/ecog.02881
+31. Ploton P, Mortier F, Réjou-Méchain M, Barbier N, Picard N, Rossi V, et al.. Spatial validation reveals poor predictive performance of large-scale ecological mapping models. Nature Communications. 2020;11(1):4540. doi:10.1038/s41467-020-18321-y
+32. Meyer H, Pebesma E. Predicting into unknown space? Estimating the area of applicability of spatial prediction models. Methods in Ecology and Evolution. 2021;12(9):1620–1633. doi:10.1111/2041-210x.13650
+33. Altman DG, Royston P. What do we mean by validating a prognostic model?. Statistics in Medicine. 2000;19(4):453–473. doi:10.1002/(sici)1097-0258(20000229)19:4<453::aid-sim350>3.0.co;2-5
+34. Steyerberg EW, Harrell FE. Prediction models need appropriate internal, internal–external, and external validation. Journal of Clinical Epidemiology. 2016;69:245–247. doi:10.1016/j.jclinepi.2015.04.005
+35. Wenger SJ, Olden JD. Assessing transferability of ecological models: an underappreciated aspect of statistical validation. Methods in Ecology and Evolution. 2012;3(2):260–267. doi:10.1111/j.2041-210x.2011.00170.x
+36. Besag J, Diggle PJ. Simple Monte Carlo Tests for Spatial Pattern. Applied Statistics. 1977;26(3):327. doi:10.2307/2346974
+37. Manly BFJ. Randomization, Bootstrap and Monte Carlo Methods in Biology. Chapman and Hall/CRC; 2018. doi:10.1201/9781315273075
+38. Wagner HH, Dray S. Generating spatially constrained null models for irregularly spaced data using M oran spectral randomization methods. Methods in Ecology and Evolution. 2015;6(10):1169–1178. doi:10.1111/2041-210x.12407
+39. OpenStreetMap contributors. OpenStreetMap [data set; Open Database License]. Available from: https://www.openstreetmap.org (snapshots retrieved via the Overpass API and OSMnx).
+40. Boeing G. OSMnx: New methods for acquiring, constructing, analyzing, and visualizing complex street networks. Computers, Environment and Urban Systems. 2017;65:126–139. doi:10.1016/j.compenvurbsys.2017.05.004
+41. Tokyo Taxi Center. Taxi user monitor survey: FY2023 tabulation report. Tokyo: Tokyo Taxi Center; 2024. Available from: https://www.tokyo-tc.or.jp/center/uploads/monitor_2024.pdf
+42. Ministry of Land, Infrastructure, Transport and Tourism, Japan. National Land Numerical Information: railway data (N02), FY2023 [data set]. Available from: https://nlftp.mlit.go.jp/ksj/
+43. New York City Taxi and Limousine Commission. TLC trip record data: yellow taxi trip records, April and June 2016 [data set]. Available from: https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page
+44. Land Transport Authority, Singapore. Taxi availability [real-time application programming interface, data.gov.sg; Singapore Open Data Licence]. Available from: https://api.data.gov.sg/v1/transport/taxi-availability
+45. Land Transport Authority, Singapore. Getting a ride: taxis and private hire cars. Available from: https://www.lta.gov.sg/content/ltagov/en/getting_around/taxis_and_private_hire_cars/getting_a_ride.html
+46. Yates KL, Bouchet PJ, Caley MJ, Mengersen K, Randin CF, Parnell S, et al.. Outstanding Challenges in the Transferability of Ecological Models. Trends in Ecology & Evolution. 2018;33(10):790–802. doi:10.1016/j.tree.2018.08.001
+47. Fréchette GR, Lizzeri A, Salz T. Frictions in a Competitive, Regulated Market: Evidence from Taxis. American Economic Review. 2019;109(8):2954–2992. doi:10.1257/aer.20161720
+48. Buchholz N. Spatial Equilibrium, Search Frictions, and Dynamic Efficiency in the Taxi Industry. The Review of Economic Studies. 2021;89(2):556–591. doi:10.1093/restud/rdab050
+49. Yang H, Leung CWY, Wong SC, Bell MGH. Equilibria of bilateral taxi–customer searching and meeting on networks. Transportation Research Part B: Methodological. 2010;44(8-9):1067–1083. doi:10.1016/j.trb.2009.12.010
+50. Munafò MR, Davey Smith G. Robust research needs many lines of evidence. Nature. 2018;553(7689):399–401. doi:10.1038/d41586-018-01023-3
+51. Lawlor DA, Tilling K, Davey Smith G. Triangulation in aetiological epidemiology. International Journal of Epidemiology. 2017:dyw314. doi:10.1093/ije/dyw314

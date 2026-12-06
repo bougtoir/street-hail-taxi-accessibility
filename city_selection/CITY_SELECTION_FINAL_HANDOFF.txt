@@ -1,0 +1,25 @@
+CITY-SELECTION / DATA-COMPARABILITY GATE - FINAL HANDOFF
+Project: bougtoir/wip street-hail-taxi; base f66eaf4b1 (TGIS head). No manuscript, analysis or number changed.
+Evidence: data/raw/city_selection/ (raw snapshots + acquisition_ledger.jsonl with SHA-256); curated ledger CITY_DATA_SOURCE_LEDGER.csv.
+
+1. Final decision: B. PARTIAL CROSS-CITY EXTENSION GO.
+2. Cities screened: 20 (Tokyo, Osaka, New York City, London, Singapore, Seoul, Hong Kong, Paris, Chicago, Washington DC, San Francisco, Boston, Toronto, Sydney, Melbourne, Berlin, Vienna, Madrid, Barcelona, Amsterdam).
+3. Top three: New York City, Singapore, Osaka.
+4. Strongest comparable city (construct and regime): Osaka (same national data stack and regime; only the hourly anchor is missing).
+5. Strongest external-validation city: New York City (2009-2015 yellow pickups and drop-offs at GPS points; street-hail-dominant fleet). Singapore is strongest on the supply side (vacant-taxi points about every 1 min, 2016-).
+6. Easiest replication city: Osaka (LOW burden).
+7. Same proxy at equivalent granularity: road, walk, POI and station layers yes in every OSM city (they are OSM or replaceable by OSM). The Tokyo-type hourly taxi-use survey anchor was found in no other city. Strict equivalence: none.
+8. Better real taxi outcome data than Tokyo: yes. NYC (pickups/drop-offs), Singapore (vacant supply), Chicago (tract/15 min) and Washington DC (block/hour). Tokyo has none public.
+9. Osaka genuinely useful: only for search-space / distance-gain theory (role D). It cannot address validity.
+10. NYC: an external-validation (and contrast) case, not a replication.
+11. London: feasible for proxy replication (OSM + 580 TfL ranks), but no public trip, GPS or hourly taxi-use data was found. Not selected.
+12. Taxi-location data: Singapore yes (all available taxis, historical API). Hong Kong partial (one fleet, Big Boss Taxi, current snapshot only; EPHEMERAL). Seoul not verified (JS-rendered portal; data.go.kr showed only disabled-person call taxis, tunnel counts and airport waiting).
+13. Licensing blockers: none for NYC (NYC Open Data ToU), Singapore (Open Data Licence permits redistribution) or Osaka (ODbL + NLNI). TfL and Washington DC terms were not captured. The Tokyo monitor-survey PDF has no open licence (cite only).
+14. Reproducibility blockers: NYC point data are closed historical files (HIGH). Singapore relies on an API back-query with no archival guarantee, so snapshots must be archived. Hong Kong is live-only. OSM needs history extracts matched to the outcome period.
+15. Engineering burden: NYC MODERATE, Singapore MODERATE, Osaka LOW.
+16. Recommended role of Tokyo: primary empirical city (construct city). NYC and Singapore are validation cities, not co-equal replicas.
+17. Defensible manuscript wording: "We did not identify another comparably large city for which the same spatial proxy, including a city-level hourly taxi-use profile of the same kind, could be reconstructed from openly accessible inputs at equivalent spatial and temporal granularity; the cities with richer public taxi data (New York City, Singapore) supply outcome or supply observations that Tokyo lacks, so we use them for external validation rather than as strict replications."
+18. Recommended next analytical step (author decision; not implemented): pre-register a NYC Manhattan (south of W110/E96) build on 2015 yellow trips with an OSM 2015 history extract. Run the frozen proxy rule unchanged (Tokyo hourly histogram as primary, TLC pickup profile as sensitivity). Test the association between segment-level proxy optimisation gain and observed pickup intensity, and compute D_j / P_j on observed trips. Then run the Singapore Central Area vacant-supply check.
+
+Unresolved: Seoul, Madrid and Amsterdam catalogue screens; Singapore CBD and London hail rules were not captured live.
+AUTHOR_ACTIONS_REQUIRED: choose among B (as recommended), C, or a narrower B (NYC only); confirm whether the redesign goes ahead before any new analysis; name the target journal for the retargeting handoff.

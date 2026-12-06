@@ -1,0 +1,1425 @@
+{
+  "id" : "2yzn-sicd",
+  "name" : "2015 Yellow Taxi Trip Data",
+  "assetType" : "dataset",
+  "attribution" : "Taxi and Limousine Commission (TLC)",
+  "attributionLink" : "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+  "averageRating" : 0,
+  "category" : "Transportation",
+  "createdAt" : 1438536321,
+  "description" : "These records are generated from the trip record submissions made by yellow taxi Technology Service Providers (TSPs). Each row represents a single trip in a yellow taxi. The trip records include fields capturing pick-up and drop-off dates/times, pick-up and drop-off taxi zone locations, trip distances, itemized fares, rate types, payment types, and driver-reported passenger counts.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 4463,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "indexUpdatedAt" : 1573137718,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 17449124,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1455839145,
+  "publicationGroup" : 3800526,
+  "publicationStage" : "published",
+  "rowClass" : "",
+  "rowsUpdatedAt" : 1482172008,
+  "tableId" : 7764590,
+  "totalTimesRated" : 0,
+  "viewCount" : 8140,
+  "viewLastModified" : 1702586732,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1573137717,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 1462162,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1573137717,
+    "targetAudience" : "public",
+    "workflowId" : 2285,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1573137717,
+      "failureCount" : 0,
+      "startedAt" : 1573137717,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "d5dp-fses",
+      "displayName" : "afinkel"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 241088497,
+    "name" : "passenger_count",
+    "dataTypeName" : "number",
+    "description" : "The number of passengers in the vehicle. This is a driver-entered value.",
+    "fieldName" : "passenger_count",
+    "position" : 1,
+    "renderTypeName" : "number",
+    "tableColumnId" : 30264500,
+    "width" : 280,
+    "cachedContents" : {
+      "largest" : "9",
+      "non_null" : "146087462",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1",
+        "count" : "102969250"
+      }, {
+        "item" : "2",
+        "count" : "20899227"
+      }, {
+        "item" : "5",
+        "count" : "7938444"
+      }, {
+        "item" : "3",
+        "count" : "6134616"
+      }, {
+        "item" : "6",
+        "count" : "5123592"
+      }, {
+        "item" : "4",
+        "count" : "2980936"
+      }, {
+        "item" : "0",
+        "count" : "40822"
+      }, {
+        "item" : "7",
+        "count" : "229"
+      }, {
+        "item" : "8",
+        "count" : "179"
+      }, {
+        "item" : "9",
+        "count" : "167"
+      } ],
+      "smallest" : "0",
+      "count" : "146087462",
+      "cardinality" : "10"
+    },
+    "format" : { }
+  }, {
+    "id" : 241088498,
+    "name" : "trip_distance",
+    "dataTypeName" : "number",
+    "description" : "The elapsed trip distance in miles reported by the taximeter.",
+    "fieldName" : "trip_distance",
+    "position" : 2,
+    "renderTypeName" : "number",
+    "tableColumnId" : 30264501,
+    "width" : 256,
+    "cachedContents" : {
+      "largest" : "198623013.6",
+      "non_null" : "146087462",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.9",
+        "count" : "3284429"
+      }, {
+        "item" : "1",
+        "count" : "3265436"
+      }, {
+        "item" : "0.8",
+        "count" : "3230370"
+      }, {
+        "item" : "1.1",
+        "count" : "3145340"
+      }, {
+        "item" : "0.7",
+        "count" : "3034354"
+      }, {
+        "item" : "1.2",
+        "count" : "3005961"
+      }, {
+        "item" : "1.3",
+        "count" : "2845632"
+      }, {
+        "item" : "1.4",
+        "count" : "2685181"
+      }, {
+        "item" : "0.6",
+        "count" : "2656283"
+      }, {
+        "item" : "1.5",
+        "count" : "2522805"
+      }, {
+        "item" : "1.6",
+        "count" : "2371784"
+      }, {
+        "item" : "1.7",
+        "count" : "2206051"
+      }, {
+        "item" : "0.5",
+        "count" : "2107456"
+      }, {
+        "item" : "1.8",
+        "count" : "2050850"
+      }, {
+        "item" : "1.9",
+        "count" : "1895267"
+      }, {
+        "item" : "2",
+        "count" : "1755600"
+      }, {
+        "item" : "2.1",
+        "count" : "1623249"
+      }, {
+        "item" : "2.2",
+        "count" : "1506597"
+      }, {
+        "item" : "0.4",
+        "count" : "1433539"
+      }, {
+        "item" : "2.3",
+        "count" : "1387754"
+      } ],
+      "smallest" : "-40840124.4",
+      "count" : "146087462",
+      "cardinality" : "8158"
+    },
+    "format" : { }
+  }, {
+    "id" : 241088499,
+    "name" : "pickup_longitude",
+    "dataTypeName" : "number",
+    "description" : "Longitude where the meter was engaged.",
+    "fieldName" : "pickup_longitude",
+    "position" : 3,
+    "renderTypeName" : "number",
+    "tableColumnId" : 30264502,
+    "width" : 292,
+    "cachedContents" : {
+      "largest" : "172.60000610351562",
+      "non_null" : "146087462",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "2299650"
+      }, {
+        "item" : "-73.982223510742188",
+        "count" : "56993"
+      }, {
+        "item" : "-73.98223876953125",
+        "count" : "54483"
+      }, {
+        "item" : "-73.982139587402344",
+        "count" : "54378"
+      }, {
+        "item" : "-73.982200622558594",
+        "count" : "53747"
+      }, {
+        "item" : "-73.98211669921875",
+        "count" : "53703"
+      }, {
+        "item" : "-73.982330322265625",
+        "count" : "53374"
+      }, {
+        "item" : "-73.982307434082031",
+        "count" : "53265"
+      }, {
+        "item" : "-73.982208251953125",
+        "count" : "53228"
+      }, {
+        "item" : "-73.982093811035156",
+        "count" : "53040"
+      }, {
+        "item" : "-73.982078552246094",
+        "count" : "52896"
+      }, {
+        "item" : "-73.982101440429688",
+        "count" : "52222"
+      }, {
+        "item" : "-73.982261657714844",
+        "count" : "51623"
+      }, {
+        "item" : "-73.982246398925781",
+        "count" : "51539"
+      }, {
+        "item" : "-73.982269287109375",
+        "count" : "51447"
+      }, {
+        "item" : "-73.9822998046875",
+        "count" : "51079"
+      }, {
+        "item" : "-73.982383728027344",
+        "count" : "50151"
+      }, {
+        "item" : "-73.982177734375",
+        "count" : "49746"
+      }, {
+        "item" : "-73.982162475585937",
+        "count" : "49432"
+      }, {
+        "item" : "-73.982368469238281",
+        "count" : "48703"
+      } ],
+      "smallest" : "-874.00262451171875",
+      "count" : "146087462",
+      "cardinality" : "69525"
+    },
+    "format" : { }
+  }, {
+    "id" : 241088500,
+    "name" : "pickup_latitude",
+    "dataTypeName" : "number",
+    "description" : "Latitude where the meter was engaged.",
+    "fieldName" : "pickup_latitude",
+    "position" : 4,
+    "renderTypeName" : "number",
+    "tableColumnId" : 30264503,
+    "width" : 280,
+    "cachedContents" : {
+      "largest" : "404.86666870117187",
+      "non_null" : "146087462",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "2299647"
+      }, {
+        "item" : "40.774070739746094",
+        "count" : "38227"
+      }, {
+        "item" : "40.77410888671875",
+        "count" : "37688"
+      }, {
+        "item" : "40.774078369140625",
+        "count" : "37092"
+      }, {
+        "item" : "40.774101257324219",
+        "count" : "36343"
+      }, {
+        "item" : "40.774051666259766",
+        "count" : "35858"
+      }, {
+        "item" : "40.774120330810547",
+        "count" : "35481"
+      }, {
+        "item" : "40.774089813232422",
+        "count" : "32013"
+      }, {
+        "item" : "40.774028778076172",
+        "count" : "31170"
+      }, {
+        "item" : "40.774131774902344",
+        "count" : "30588"
+      }, {
+        "item" : "40.774040222167969",
+        "count" : "29187"
+      }, {
+        "item" : "40.773738861083984",
+        "count" : "27645"
+      }, {
+        "item" : "40.774021148681641",
+        "count" : "27275"
+      }, {
+        "item" : "40.774093627929688",
+        "count" : "26912"
+      }, {
+        "item" : "40.774158477783203",
+        "count" : "26476"
+      }, {
+        "item" : "40.773761749267578",
+        "count" : "25683"
+      }, {
+        "item" : "40.774063110351562",
+        "count" : "25552"
+      }, {
+        "item" : "40.774139404296875",
+        "count" : "25513"
+      }, {
+        "item" : "40.774059295654297",
+        "count" : "25302"
+      }, {
+        "item" : "40.751178741455078",
+        "count" : "24877"
+      } ],
+      "smallest" : "-78.194679260253906",
+      "count" : "146087462",
+      "cardinality" : "97593"
+    },
+    "format" : { }
+  }, {
+    "id" : 241088501,
+    "name" : "RateCodeID",
+    "dataTypeName" : "number",
+    "fieldName" : "ratecodeid",
+    "position" : 5,
+    "renderTypeName" : "number",
+    "tableColumnId" : 30264504,
+    "width" : 220,
+    "cachedContents" : {
+      "largest" : "99",
+      "non_null" : "69006887",
+      "null" : "77080575",
+      "top" : [ {
+        "item" : "1",
+        "count" : "67054910"
+      }, {
+        "item" : "2",
+        "count" : "1567550"
+      }, {
+        "item" : "5",
+        "count" : "221578"
+      }, {
+        "item" : "3",
+        "count" : "129923"
+      }, {
+        "item" : "4",
+        "count" : "28920"
+      }, {
+        "item" : "99",
+        "count" : "3215"
+      }, {
+        "item" : "6",
+        "count" : "791"
+      } ],
+      "smallest" : "1",
+      "count" : "146087462",
+      "cardinality" : "7"
+    },
+    "format" : { }
+  }, {
+    "id" : 241088502,
+    "name" : "store_and_fwd_flag",
+    "dataTypeName" : "text",
+    "description" : "This flag indicates whether the trip record was held in vehicle memory before sending to the vendor, aka “store and forward,” because the vehicle did not have a connection to the server. Y= store and forward trip N= not a store and forward trip",
+    "fieldName" : "store_and_fwd_flag",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 30264505,
+    "width" : 316,
+    "cachedContents" : {
+      "largest" : "Y",
+      "non_null" : "146087462",
+      "null" : "0",
+      "top" : [ {
+        "item" : "N",
+        "count" : "144870812"
+      }, {
+        "item" : "Y",
+        "count" : "1216650"
+      } ],
+      "smallest" : "N",
+      "count" : "146087462",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 241088503,
+    "name" : "dropoff_longitude",
+    "dataTypeName" : "number",
+    "description" : "Longitude where the meter was disengaged.",
+    "fieldName" : "dropoff_longitude",
+    "position" : 7,
+    "renderTypeName" : "number",
+    "tableColumnId" : 30264506,
+    "width" : 304,
+    "cachedContents" : {
+      "largest" : "172.60000610351562",
+      "non_null" : "146087462",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "2206792"
+      }, {
+        "item" : "-73.982330322265625",
+        "count" : "41939"
+      }, {
+        "item" : "-73.982223510742188",
+        "count" : "41640"
+      }, {
+        "item" : "-73.982307434082031",
+        "count" : "40885"
+      }, {
+        "item" : "-73.982383728027344",
+        "count" : "40723"
+      }, {
+        "item" : "-73.98223876953125",
+        "count" : "39768"
+      }, {
+        "item" : "-73.982368469238281",
+        "count" : "39608"
+      }, {
+        "item" : "-73.9822998046875",
+        "count" : "38884"
+      }, {
+        "item" : "-73.982200622558594",
+        "count" : "38765"
+      }, {
+        "item" : "-73.982208251953125",
+        "count" : "38625"
+      }, {
+        "item" : "-73.98211669921875",
+        "count" : "38343"
+      }, {
+        "item" : "-73.982269287109375",
+        "count" : "38320"
+      }, {
+        "item" : "-73.982093811035156",
+        "count" : "38266"
+      }, {
+        "item" : "-73.982139587402344",
+        "count" : "38141"
+      }, {
+        "item" : "-73.982261657714844",
+        "count" : "38001"
+      }, {
+        "item" : "-73.991378784179688",
+        "count" : "37939"
+      }, {
+        "item" : "-73.982078552246094",
+        "count" : "37938"
+      }, {
+        "item" : "-73.982353210449219",
+        "count" : "37744"
+      }, {
+        "item" : "-73.982246398925781",
+        "count" : "37668"
+      }, {
+        "item" : "-73.991340637207031",
+        "count" : "37071"
+      } ],
+      "smallest" : "-781.83331298828125",
+      "count" : "146087462",
+      "cardinality" : "106572"
+    },
+    "format" : { }
+  }, {
+    "id" : 241088504,
+    "name" : "dropoff_latitude",
+    "dataTypeName" : "number",
+    "description" : "Latitude where the meter was disengaged.",
+    "fieldName" : "dropoff_latitude",
+    "position" : 8,
+    "renderTypeName" : "number",
+    "tableColumnId" : 30264507,
+    "width" : 292,
+    "cachedContents" : {
+      "largest" : "483.45001220703125",
+      "non_null" : "146087462",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "2206788"
+      }, {
+        "item" : "40.750148773193359",
+        "count" : "23970"
+      }, {
+        "item" : "40.750091552734375",
+        "count" : "23140"
+      }, {
+        "item" : "40.750110626220703",
+        "count" : "22463"
+      }, {
+        "item" : "40.750068664550781",
+        "count" : "22387"
+      }, {
+        "item" : "40.750171661376953",
+        "count" : "22345"
+      }, {
+        "item" : "40.750198364257813",
+        "count" : "22338"
+      }, {
+        "item" : "40.774341583251953",
+        "count" : "22268"
+      }, {
+        "item" : "40.750221252441406",
+        "count" : "21779"
+      }, {
+        "item" : "40.774311065673828",
+        "count" : "21741"
+      }, {
+        "item" : "40.774318695068359",
+        "count" : "21676"
+      }, {
+        "item" : "40.774330139160156",
+        "count" : "21652"
+      }, {
+        "item" : "40.750141143798828",
+        "count" : "21599"
+      }, {
+        "item" : "40.750038146972656",
+        "count" : "21497"
+      }, {
+        "item" : "40.750118255615234",
+        "count" : "20982"
+      }, {
+        "item" : "40.774288177490234",
+        "count" : "20857"
+      }, {
+        "item" : "40.750160217285156",
+        "count" : "20591"
+      }, {
+        "item" : "40.750331878662109",
+        "count" : "20586"
+      }, {
+        "item" : "40.750278472900391",
+        "count" : "20557"
+      }, {
+        "item" : "40.750240325927734",
+        "count" : "20536"
+      } ],
+      "smallest" : "-78.194679260253906",
+      "count" : "146087462",
+      "cardinality" : "130975"
+    },
+    "format" : { }
+  }, {
+    "id" : 241088506,
+    "name" : "fare_amount",
+    "dataTypeName" : "number",
+    "description" : "The time-and-distance fare calculated by the meter.",
+    "fieldName" : "fare_amount",
+    "position" : 9,
+    "renderTypeName" : "number",
+    "tableColumnId" : 30264509,
+    "width" : 232,
+    "cachedContents" : {
+      "largest" : "825998.61",
+      "non_null" : "146087462",
+      "null" : "0",
+      "top" : [ {
+        "item" : "6",
+        "count" : "6990861"
+      }, {
+        "item" : "6.5",
+        "count" : "6987832"
+      }, {
+        "item" : "7",
+        "count" : "6877526"
+      }, {
+        "item" : "5.5",
+        "count" : "6727798"
+      }, {
+        "item" : "7.5",
+        "count" : "6641175"
+      }, {
+        "item" : "8",
+        "count" : "6372774"
+      }, {
+        "item" : "5",
+        "count" : "6138922"
+      }, {
+        "item" : "8.5",
+        "count" : "6015551"
+      }, {
+        "item" : "9",
+        "count" : "5653930"
+      }, {
+        "item" : "9.5",
+        "count" : "5261203"
+      }, {
+        "item" : "4.5",
+        "count" : "5018753"
+      }, {
+        "item" : "10",
+        "count" : "4898779"
+      }, {
+        "item" : "10.5",
+        "count" : "4488507"
+      }, {
+        "item" : "11",
+        "count" : "4132754"
+      }, {
+        "item" : "11.5",
+        "count" : "3783666"
+      }, {
+        "item" : "4",
+        "count" : "3481967"
+      }, {
+        "item" : "12",
+        "count" : "3480984"
+      }, {
+        "item" : "12.5",
+        "count" : "3181906"
+      }, {
+        "item" : "52",
+        "count" : "3107792"
+      }, {
+        "item" : "13",
+        "count" : "2921492"
+      } ],
+      "smallest" : "-496",
+      "count" : "146087462",
+      "cardinality" : "6796"
+    },
+    "format" : { }
+  }, {
+    "id" : 241088507,
+    "name" : "extra",
+    "dataTypeName" : "number",
+    "description" : "Miscellaneous extras and surcharges. Currently, this only includes the $0.50 and $1 rush hour and overnight charges.",
+    "fieldName" : "extra",
+    "position" : 10,
+    "renderTypeName" : "number",
+    "tableColumnId" : 30264510,
+    "width" : 160,
+    "cachedContents" : {
+      "largest" : "652.42",
+      "non_null" : "146087462",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "75403138"
+      }, {
+        "item" : "0.5",
+        "count" : "49530458"
+      }, {
+        "item" : "1",
+        "count" : "21126979"
+      }, {
+        "item" : "-0.5",
+        "count" : "17602"
+      }, {
+        "item" : "-1",
+        "count" : "6564"
+      }, {
+        "item" : "1.5",
+        "count" : "1061"
+      }, {
+        "item" : "0.01",
+        "count" : "242"
+      }, {
+        "item" : "2",
+        "count" : "179"
+      }, {
+        "item" : "0.02",
+        "count" : "144"
+      }, {
+        "item" : "0.3",
+        "count" : "99"
+      }, {
+        "item" : "1.23",
+        "count" : "77"
+      }, {
+        "item" : "0.25",
+        "count" : "72"
+      }, {
+        "item" : "2.5",
+        "count" : "72"
+      }, {
+        "item" : "0.8",
+        "count" : "60"
+      }, {
+        "item" : "0.2",
+        "count" : "47"
+      }, {
+        "item" : "3",
+        "count" : "39"
+      }, {
+        "item" : "0.7",
+        "count" : "34"
+      }, {
+        "item" : "1.3",
+        "count" : "22"
+      }, {
+        "item" : "2.46",
+        "count" : "21"
+      }, {
+        "item" : "1.8",
+        "count" : "20"
+      } ],
+      "smallest" : "-79",
+      "count" : "146087462",
+      "cardinality" : "260"
+    },
+    "format" : { }
+  }, {
+    "id" : 241088508,
+    "name" : "mta_tax",
+    "dataTypeName" : "number",
+    "description" : "$0.50 MTA tax that is automatically triggered based on the metered rate in use.",
+    "fieldName" : "mta_tax",
+    "position" : 11,
+    "renderTypeName" : "number",
+    "tableColumnId" : 30264511,
+    "width" : 184,
+    "cachedContents" : {
+      "largest" : "91",
+      "non_null" : "146087462",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.5",
+        "count" : "145422260"
+      }, {
+        "item" : "0",
+        "count" : "614962"
+      }, {
+        "item" : "-0.5",
+        "count" : "49431"
+      }, {
+        "item" : "-1",
+        "count" : "141"
+      }, {
+        "item" : "0.25",
+        "count" : "134"
+      }, {
+        "item" : "3",
+        "count" : "120"
+      }, {
+        "item" : "1",
+        "count" : "71"
+      }, {
+        "item" : "0.65",
+        "count" : "49"
+      }, {
+        "item" : "0.4",
+        "count" : "35"
+      }, {
+        "item" : "0.9",
+        "count" : "26"
+      }, {
+        "item" : "20.5",
+        "count" : "18"
+      }, {
+        "item" : "0.32",
+        "count" : "16"
+      }, {
+        "item" : "7.49",
+        "count" : "16"
+      }, {
+        "item" : "33.65",
+        "count" : "14"
+      }, {
+        "item" : "2.38",
+        "count" : "13"
+      }, {
+        "item" : "1.95",
+        "count" : "9"
+      }, {
+        "item" : "-1.7",
+        "count" : "9"
+      }, {
+        "item" : "0.35",
+        "count" : "8"
+      }, {
+        "item" : "0.1",
+        "count" : "7"
+      }, {
+        "item" : "-1.45",
+        "count" : "5"
+      } ],
+      "smallest" : "-3",
+      "count" : "146087462",
+      "cardinality" : "115"
+    },
+    "format" : { }
+  }, {
+    "id" : 241088509,
+    "name" : "tip_amount",
+    "dataTypeName" : "number",
+    "description" : "Tip amount – This field is automatically populated for credit card tips. Cash tips are not included.",
+    "fieldName" : "tip_amount",
+    "position" : 12,
+    "renderTypeName" : "number",
+    "tableColumnId" : 30264512,
+    "width" : 220,
+    "cachedContents" : {
+      "largest" : "3950588.8",
+      "non_null" : "146087462",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "57878174"
+      }, {
+        "item" : "1",
+        "count" : "10628564"
+      }, {
+        "item" : "2",
+        "count" : "5421144"
+      }, {
+        "item" : "1.5",
+        "count" : "2621925"
+      }, {
+        "item" : "3",
+        "count" : "1706559"
+      }, {
+        "item" : "1.56",
+        "count" : "1244562"
+      }, {
+        "item" : "1.66",
+        "count" : "1241211"
+      }, {
+        "item" : "1.46",
+        "count" : "1230409"
+      }, {
+        "item" : "1.76",
+        "count" : "1209564"
+      }, {
+        "item" : "1.2",
+        "count" : "1195177"
+      }, {
+        "item" : "1.86",
+        "count" : "1181413"
+      }, {
+        "item" : "1.36",
+        "count" : "1162824"
+      }, {
+        "item" : "1.96",
+        "count" : "1137955"
+      }, {
+        "item" : "1.95",
+        "count" : "1112543"
+      }, {
+        "item" : "1.7",
+        "count" : "1111122"
+      }, {
+        "item" : "2.06",
+        "count" : "1083492"
+      }, {
+        "item" : "1.26",
+        "count" : "1043100"
+      }, {
+        "item" : "1.45",
+        "count" : "1023062"
+      }, {
+        "item" : "2.16",
+        "count" : "1001806"
+      }, {
+        "item" : "5",
+        "count" : "998776"
+      } ],
+      "smallest" : "-440",
+      "count" : "146087462",
+      "cardinality" : "7292"
+    },
+    "format" : { }
+  }, {
+    "id" : 241088510,
+    "name" : "tolls_amount",
+    "dataTypeName" : "number",
+    "description" : "Total amount of all tolls paid in trip.",
+    "fieldName" : "tolls_amount",
+    "position" : 13,
+    "renderTypeName" : "number",
+    "tableColumnId" : 30264513,
+    "width" : 244,
+    "cachedContents" : {
+      "largest" : "1901.4",
+      "non_null" : "146087462",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "138484983"
+      }, {
+        "item" : "5.54",
+        "count" : "5614586"
+      }, {
+        "item" : "5.33",
+        "count" : "1460332"
+      }, {
+        "item" : "11.75",
+        "count" : "104343"
+      }, {
+        "item" : "9.75",
+        "count" : "79041"
+      }, {
+        "item" : "2.54",
+        "count" : "48515"
+      }, {
+        "item" : "11.08",
+        "count" : "31209"
+      }, {
+        "item" : "2.44",
+        "count" : "19716"
+      }, {
+        "item" : "16.75",
+        "count" : "10269"
+      }, {
+        "item" : "8",
+        "count" : "10238"
+      }, {
+        "item" : "10.66",
+        "count" : "10042"
+      }, {
+        "item" : "17.29",
+        "count" : "9297"
+      }, {
+        "item" : "16.62",
+        "count" : "8460"
+      }, {
+        "item" : "14.75",
+        "count" : "8159"
+      }, {
+        "item" : "12.5",
+        "count" : "7392"
+      }, {
+        "item" : "10.5",
+        "count" : "6988"
+      }, {
+        "item" : "15.75",
+        "count" : "5779"
+      }, {
+        "item" : "15.29",
+        "count" : "5197"
+      }, {
+        "item" : "15",
+        "count" : "4797"
+      }, {
+        "item" : "17.75",
+        "count" : "4194"
+      } ],
+      "smallest" : "-99",
+      "count" : "146087462",
+      "cardinality" : "3627"
+    },
+    "format" : { }
+  }, {
+    "id" : 241088511,
+    "name" : "total_amount",
+    "dataTypeName" : "number",
+    "description" : "The total amount charged to passengers. Does not include cash tips.",
+    "fieldName" : "total_amount",
+    "position" : 14,
+    "renderTypeName" : "number",
+    "tableColumnId" : 30264514,
+    "width" : 244,
+    "cachedContents" : {
+      "largest" : "3950611.6",
+      "non_null" : "146087462",
+      "null" : "0",
+      "top" : [ {
+        "item" : "7.8",
+        "count" : "3803822"
+      }, {
+        "item" : "7.3",
+        "count" : "3771451"
+      }, {
+        "item" : "8.3",
+        "count" : "3768762"
+      }, {
+        "item" : "8.8",
+        "count" : "3694554"
+      }, {
+        "item" : "6.8",
+        "count" : "3653769"
+      }, {
+        "item" : "9.3",
+        "count" : "3402267"
+      }, {
+        "item" : "9.8",
+        "count" : "3279977"
+      }, {
+        "item" : "6.3",
+        "count" : "3253269"
+      }, {
+        "item" : "10.3",
+        "count" : "2979786"
+      }, {
+        "item" : "10.8",
+        "count" : "2828790"
+      }, {
+        "item" : "5.8",
+        "count" : "2781055"
+      }, {
+        "item" : "11.3",
+        "count" : "2577213"
+      }, {
+        "item" : "11.8",
+        "count" : "2408969"
+      }, {
+        "item" : "12.3",
+        "count" : "2228371"
+      }, {
+        "item" : "12.8",
+        "count" : "2146309"
+      }, {
+        "item" : "5.3",
+        "count" : "2119404"
+      }, {
+        "item" : "13.3",
+        "count" : "1946435"
+      }, {
+        "item" : "13.8",
+        "count" : "1791694"
+      }, {
+        "item" : "14.3",
+        "count" : "1638584"
+      }, {
+        "item" : "14.8",
+        "count" : "1505609"
+      } ],
+      "smallest" : "-496.3",
+      "count" : "146087462",
+      "cardinality" : "23695"
+    },
+    "format" : { }
+  }, {
+    "id" : 241262687,
+    "name" : "vendor_id",
+    "dataTypeName" : "text",
+    "description" : "A designation for the technology vendor that provided the record. CMT=Creative Mobile Technologies VTS= VeriFone, Inc. DDS=Digital Dispatch Systems",
+    "fieldName" : "vendor_id",
+    "position" : 15,
+    "renderTypeName" : "text",
+    "tableColumnId" : 34244404,
+    "cachedContents" : {
+      "largest" : "2",
+      "non_null" : "146087462",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2",
+        "count" : "76646690"
+      }, {
+        "item" : "1",
+        "count" : "69440772"
+      } ],
+      "smallest" : "1",
+      "count" : "146087462",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 241565031,
+    "name" : "pickup_datetime",
+    "dataTypeName" : "calendar_date",
+    "description" : "The date and time when the meter was engaged.",
+    "fieldName" : "pickup_datetime",
+    "position" : 16,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 34287508,
+    "cachedContents" : {
+      "largest" : "2015-12-31T23:59:59.000",
+      "non_null" : "146087462",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2015-10-16T13:12:11.000",
+        "count" : "48"
+      }, {
+        "item" : "2015-11-19T09:24:32.000",
+        "count" : "42"
+      }, {
+        "item" : "2015-11-22T15:15:06.000",
+        "count" : "34"
+      }, {
+        "item" : "2015-01-12T19:02:27.000",
+        "count" : "33"
+      }, {
+        "item" : "2015-01-12T18:55:17.000",
+        "count" : "32"
+      }, {
+        "item" : "2015-11-22T15:15:05.000",
+        "count" : "31"
+      }, {
+        "item" : "2015-01-24T15:15:44.000",
+        "count" : "28"
+      }, {
+        "item" : "2015-01-14T16:13:52.000",
+        "count" : "27"
+      }, {
+        "item" : "2015-03-28T19:51:39.000",
+        "count" : "26"
+      }, {
+        "item" : "2015-01-31T19:47:55.000",
+        "count" : "26"
+      }, {
+        "item" : "2015-11-01T01:42:46.000",
+        "count" : "26"
+      }, {
+        "item" : "2015-02-28T15:16:08.000",
+        "count" : "26"
+      }, {
+        "item" : "2015-01-23T15:15:14.000",
+        "count" : "25"
+      }, {
+        "item" : "2015-11-01T01:07:10.000",
+        "count" : "25"
+      }, {
+        "item" : "2015-11-01T01:30:58.000",
+        "count" : "25"
+      }, {
+        "item" : "2015-11-01T01:22:10.000",
+        "count" : "25"
+      }, {
+        "item" : "2015-01-14T13:20:13.000",
+        "count" : "25"
+      }, {
+        "item" : "2015-11-01T01:17:36.000",
+        "count" : "25"
+      }, {
+        "item" : "2015-01-25T15:16:35.000",
+        "count" : "25"
+      }, {
+        "item" : "2015-01-14T12:38:59.000",
+        "count" : "25"
+      } ],
+      "smallest" : "2015-01-01T00:00:00.000",
+      "count" : "146087462",
+      "cardinality" : "29228278"
+    },
+    "format" : { }
+  }, {
+    "id" : 241565045,
+    "name" : "dropoff_datetime",
+    "dataTypeName" : "calendar_date",
+    "description" : "The date and time when the meter was disengaged.",
+    "fieldName" : "dropoff_datetime",
+    "position" : 17,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 34287514,
+    "cachedContents" : {
+      "largest" : "9",
+      "non_null" : "146087462",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1",
+        "count" : "102969250"
+      }, {
+        "item" : "2",
+        "count" : "20899227"
+      }, {
+        "item" : "5",
+        "count" : "7938444"
+      }, {
+        "item" : "3",
+        "count" : "6134616"
+      }, {
+        "item" : "6",
+        "count" : "5123592"
+      }, {
+        "item" : "4",
+        "count" : "2980936"
+      }, {
+        "item" : "0",
+        "count" : "40822"
+      }, {
+        "item" : "7",
+        "count" : "229"
+      }, {
+        "item" : "8",
+        "count" : "179"
+      }, {
+        "item" : "9",
+        "count" : "167"
+      } ],
+      "smallest" : "0",
+      "count" : "146087462",
+      "cardinality" : "10"
+    },
+    "format" : { }
+  }, {
+    "id" : 241566247,
+    "name" : "rate_code",
+    "dataTypeName" : "text",
+    "description" : "The final rate code in effect at the end of the trip. 1= Standard rate 2=JFK 3=Newark 4=Nassau or Westchester 5=Negotiated fare 6=Group ride",
+    "fieldName" : "rate_code",
+    "position" : 18,
+    "renderTypeName" : "text",
+    "tableColumnId" : 34287559,
+    "cachedContents" : {
+      "largest" : "99",
+      "non_null" : "77080575",
+      "null" : "69006887",
+      "top" : [ {
+        "item" : "1",
+        "count" : "75175783"
+      }, {
+        "item" : "2",
+        "count" : "1516998"
+      }, {
+        "item" : "5",
+        "count" : "233808"
+      }, {
+        "item" : "3",
+        "count" : "123989"
+      }, {
+        "item" : "4",
+        "count" : "26823"
+      }, {
+        "item" : "99",
+        "count" : "2323"
+      }, {
+        "item" : "6",
+        "count" : "851"
+      } ],
+      "smallest" : "1",
+      "count" : "146087462",
+      "cardinality" : "7"
+    },
+    "format" : { }
+  }, {
+    "id" : 241566248,
+    "name" : "payment_type",
+    "dataTypeName" : "text",
+    "description" : "A numeric code signifying how the passenger paid for the trip. 1= Credit card 2= Cash 3= No charge 4= Dispute 5= Unknown 6= Voided trip",
+    "fieldName" : "payment_type",
+    "position" : 19,
+    "renderTypeName" : "text",
+    "tableColumnId" : 34287560,
+    "cachedContents" : {
+      "largest" : "5",
+      "non_null" : "146087462",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1",
+        "count" : "91566870"
+      }, {
+        "item" : "2",
+        "count" : "53847650"
+      }, {
+        "item" : "3",
+        "count" : "502382"
+      }, {
+        "item" : "4",
+        "count" : "170537"
+      }, {
+        "item" : "5",
+        "count" : "23"
+      } ],
+      "smallest" : "1",
+      "count" : "146087462",
+      "cardinality" : "5"
+    },
+    "format" : { }
+  }, {
+    "id" : 241566249,
+    "name" : "imp_surcharge",
+    "dataTypeName" : "number",
+    "description" : "$0.30 improvement surcharge assessed trips at the flag drop. The improvement surcharge began being levied in 2015.",
+    "fieldName" : "imp_surcharge",
+    "position" : 20,
+    "renderTypeName" : "number",
+    "tableColumnId" : 34287561,
+    "cachedContents" : {
+      "largest" : "137.63",
+      "non_null" : "69006887",
+      "null" : "77080575",
+      "top" : [ {
+        "item" : "0.3",
+        "count" : "68963686"
+      }, {
+        "item" : "-0.3",
+        "count" : "25437"
+      }, {
+        "item" : "0",
+        "count" : "17558"
+      }, {
+        "item" : "0.1",
+        "count" : "92"
+      }, {
+        "item" : "0.19",
+        "count" : "32"
+      }, {
+        "item" : "0.12",
+        "count" : "20"
+      }, {
+        "item" : "0.16",
+        "count" : "11"
+      }, {
+        "item" : "0.25",
+        "count" : "6"
+      }, {
+        "item" : "0.14",
+        "count" : "5"
+      }, {
+        "item" : "0.21",
+        "count" : "5"
+      }, {
+        "item" : "0.24",
+        "count" : "4"
+      }, {
+        "item" : "0.18",
+        "count" : "4"
+      }, {
+        "item" : "0.2",
+        "count" : "4"
+      }, {
+        "item" : "0.27",
+        "count" : "3"
+      }, {
+        "item" : "0.26",
+        "count" : "3"
+      }, {
+        "item" : "0.22",
+        "count" : "2"
+      }, {
+        "item" : "0.23",
+        "count" : "2"
+      }, {
+        "item" : "0.34",
+        "count" : "1"
+      }, {
+        "item" : "0.4",
+        "count" : "1"
+      }, {
+        "item" : "0.41",
+        "count" : "1"
+      } ],
+      "smallest" : "-0.3",
+      "count" : "146087462",
+      "cardinality" : "30"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "rdfClass" : "",
+    "rdfSubject" : "0",
+    "attachments" : [ {
+      "filename" : "Yellow_Taxi_Trip_Data_Data_Dictionary.xlsx",
+      "assetId" : "10388fde-8d3f-4abd-a44d-b0125a83ebdd",
+      "name" : "Yellow_Taxi_Trip_Data_Data_Dictionary.xlsx"
+    } ],
+    "overrideLink" : "https://s3-us-west-2.amazonaws.com/nyctlc/yellow_tripdata_2015-01-06.csv.gz",
+    "custom_fields" : {
+      "Data Collection" : {
+        "Data Collection" : "TLC Trip Data"
+      },
+      "Update" : {
+        "Automation" : "No",
+        "Update Frequency Details" : "As this is historical data, the dataset is only published once. The data will only be changed rarely if there are corrections needed.",
+        "Date Made Public" : "8/20/2015",
+        "Update Frequency" : "Historical data",
+        "Data Change Frequency" : "As needed"
+      },
+      "Dataset Information" : {
+        "Agency" : "Taxi and Limousine Commission (TLC)"
+      }
+    },
+    "rowLabel" : "taxi trip record",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ],
+    "renderTypeConfig" : {
+      "visible" : {
+        "metadata_table" : true
+      }
+    }
+  },
+  "owner" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "yellow taxi", "trip data", "fhv", "trip", "base", "high volume", "uber", "lyft", "via" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

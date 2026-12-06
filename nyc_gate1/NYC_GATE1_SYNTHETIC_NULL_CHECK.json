@@ -1,0 +1,121 @@
+{
+ "classification": "NOT VALIDATED",
+ "criteria": {
+  "100": {
+   "i_net_improve_ci_gt0": false,
+   "ii_perm_global_net_p_lt_05": false,
+   "ii_perm_band_net_p_lt_05": false,
+   "iii_beats_nearest_major_ci_gt0": false
+  },
+  "200": {
+   "i_net_improve_ci_gt0": false,
+   "ii_perm_global_net_p_lt_05": false,
+   "ii_perm_band_net_p_lt_05": false,
+   "iii_beats_nearest_major_ci_gt0": false
+  },
+  "300": {
+   "i_net_improve_ci_gt0": false,
+   "ii_perm_global_net_p_lt_05": false,
+   "ii_perm_band_net_p_lt_05": false,
+   "iii_beats_nearest_major_ci_gt0": false
+  },
+  "500": {
+   "i_net_improve_ci_gt0": false,
+   "ii_perm_global_net_p_lt_05": false,
+   "ii_perm_band_net_p_lt_05": false,
+   "iii_beats_nearest_major_ci_gt0": false
+  }
+ },
+ "COMB": {
+  "100": {
+   "P_improve": 0.38825,
+   "P_worse": 0.39725,
+   "net_improve": -0.009
+  },
+  "200": {
+   "P_improve": 0.48365,
+   "P_worse": 0.4827,
+   "net_improve": 0.00095
+  },
+  "300": {
+   "P_improve": 0.4912,
+   "P_worse": 0.4957,
+   "net_improve": -0.0045
+  },
+  "500": {
+   "P_improve": 0.4925,
+   "P_worse": 0.5016,
+   "net_improve": -0.0091
+  }
+ },
+ "nulls": {
+  "global": {
+   "100": {
+    "null_mean": 0.3477107,
+    "obs": 0.38825,
+    "p_one_sided": 0.001996007984031936,
+    "net_null_mean": -0.0039508,
+    "net_obs": -0.009,
+    "net_p_one_sided": 0.7704590818363274
+   },
+   "200": {
+    "null_mean": 0.4537002,
+    "obs": 0.48365,
+    "p_one_sided": 0.001996007984031936,
+    "net_null_mean": -0.0046589,
+    "net_obs": 0.00095,
+    "net_p_one_sided": 0.2934131736526946
+   },
+   "300": {
+    "null_mean": 0.4776469,
+    "obs": 0.4912,
+    "p_one_sided": 0.015968063872255488,
+    "net_null_mean": -0.0032985,
+    "net_obs": -0.0045,
+    "net_p_one_sided": 0.5249500998003992
+   },
+   "500": {
+    "null_mean": 0.4900536999999999,
+    "obs": 0.4925,
+    "p_one_sided": 0.3972055888223553,
+    "net_null_mean": -0.0028769,
+    "net_obs": -0.0091,
+    "net_p_one_sided": 0.6327345309381237
+   }
+  },
+  "band": {
+   "100": {
+    "null_mean": 0.3476396,
+    "obs": 0.38825,
+    "p_one_sided": 0.001996007984031936,
+    "net_null_mean": -0.0040347,
+    "net_obs": -0.009,
+    "net_p_one_sided": 0.7524950099800399
+   },
+   "200": {
+    "null_mean": 0.4536151,
+    "obs": 0.48365,
+    "p_one_sided": 0.001996007984031936,
+    "net_null_mean": -0.0048032000000000005,
+    "net_obs": 0.00095,
+    "net_p_one_sided": 0.2874251497005988
+   },
+   "300": {
+    "null_mean": 0.47765779999999997,
+    "obs": 0.4912,
+    "p_one_sided": 0.023952095808383235,
+    "net_null_mean": -0.0034679000000000003,
+    "net_obs": -0.0045,
+    "net_p_one_sided": 0.5389221556886228
+   },
+   "500": {
+    "null_mean": 0.49033360000000004,
+    "obs": 0.4925,
+    "p_one_sided": 0.4491017964071856,
+    "net_null_mean": -0.0021929,
+    "net_obs": -0.0091,
+    "net_p_one_sided": 0.6467065868263473
+   }
+  }
+ }
+}

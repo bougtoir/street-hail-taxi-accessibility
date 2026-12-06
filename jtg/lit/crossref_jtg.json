@@ -1,0 +1,254 @@
+{
+ "liu2015": {
+  "doi": "10.1016/j.jtrangeo.2015.01.016",
+  "ok": true,
+  "title": "Revealing travel patterns and city structure with taxi trip data",
+  "container": "Journal of Transport Geography",
+  "year": 2015,
+  "first_author": "Liu",
+  "n_authors": 4,
+  "volume": "43",
+  "issue": null,
+  "page": "78-90",
+  "article": null,
+  "authors": [
+   [
+    "Liu",
+    "Xi"
+   ],
+   [
+    "Gong",
+    "Li"
+   ],
+   [
+    "Gong",
+    "Yongxi"
+   ],
+   [
+    "Liu",
+    "Yu"
+   ]
+  ],
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "doi_returned": "10.1016/j.jtrangeo.2015.01.016",
+  "is_retracted_or_updated": false
+ },
+ "yang2018": {
+  "doi": "10.1016/j.jtrangeo.2017.10.021",
+  "ok": true,
+  "title": "Analysis of Washington, DC taxi demand using GPS and land-use data",
+  "container": "Journal of Transport Geography",
+  "year": 2018,
+  "first_author": "Yang",
+  "n_authors": 6,
+  "volume": "66",
+  "issue": null,
+  "page": "35-44",
+  "article": null,
+  "authors": [
+   [
+    "Yang",
+    "Zhuo"
+   ],
+   [
+    "Franz",
+    "Mark L."
+   ],
+   [
+    "Zhu",
+    "Shanjiang"
+   ],
+   [
+    "Mahmoudi",
+    "Jina"
+   ],
+   [
+    "Nasri",
+    "Arefeh"
+   ],
+   [
+    "Zhang",
+    "Lei"
+   ]
+  ],
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "doi_returned": "10.1016/j.jtrangeo.2017.10.021",
+  "is_retracted_or_updated": false
+ },
+ "zhang2018": {
+  "doi": "10.1016/j.jtrangeo.2018.05.002",
+  "ok": true,
+  "title": "Do different datasets tell the same story about urban mobility — A comparative study of public transit and taxi usage",
+  "container": "Journal of Transport Geography",
+  "year": 2018,
+  "first_author": "Zhang",
+  "n_authors": 4,
+  "volume": "70",
+  "issue": null,
+  "page": "78-90",
+  "article": null,
+  "authors": [
+   [
+    "Zhang",
+    "Xiaohu"
+   ],
+   [
+    "Xu",
+    "Yang"
+   ],
+   [
+    "Tu",
+    "Wei"
+   ],
+   [
+    "Ratti",
+    "Carlo"
+   ]
+  ],
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "doi_returned": "10.1016/j.jtrangeo.2018.05.002",
+  "is_retracted_or_updated": false
+ },
+ "pereira2019": {
+  "doi": "10.1016/j.jtrangeo.2018.12.005",
+  "ok": true,
+  "title": "Future accessibility impacts of transport policy scenarios: Equity and sensitivity to travel time thresholds for Bus Rapid Transit expansion in Rio de Janeiro",
+  "container": "Journal of Transport Geography",
+  "year": 2019,
+  "first_author": "Pereira",
+  "n_authors": 1,
+  "volume": "74",
+  "issue": null,
+  "page": "321-332",
+  "article": null,
+  "authors": [
+   [
+    "Pereira",
+    "Rafael H.M."
+   ]
+  ],
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "doi_returned": "10.1016/j.jtrangeo.2018.12.005",
+  "is_retracted_or_updated": false
+ },
+ "wang2011": {
+  "doi": "10.1016/j.jtrangeo.2010.01.004",
+  "ok": true,
+  "title": "Street centrality and land use intensity in Baton Rouge, Louisiana",
+  "container": "Journal of Transport Geography",
+  "year": 2011,
+  "first_author": "Wang",
+  "n_authors": 3,
+  "volume": "19",
+  "issue": "2",
+  "page": "285-293",
+  "article": null,
+  "authors": [
+   [
+    "Wang",
+    "Fahui"
+   ],
+   [
+    "Antipova",
+    "Anzhelika"
+   ],
+   [
+    "Porta",
+    "Sergio"
+   ]
+  ],
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "doi_returned": "10.1016/j.jtrangeo.2010.01.004",
+  "is_retracted_or_updated": false
+ },
+ "wang2017": {
+  "doi": "10.1016/j.jtrangeo.2017.08.013",
+  "ok": true,
+  "title": "Exploring built environment correlates of walking distance of transit egress in the Twin Cities",
+  "container": "Journal of Transport Geography",
+  "year": 2017,
+  "first_author": "Wang",
+  "n_authors": 2,
+  "volume": "64",
+  "issue": null,
+  "page": "132-138",
+  "article": null,
+  "authors": [
+   [
+    "Wang",
+    "Jueyu"
+   ],
+   [
+    "Cao",
+    "Xinyu"
+   ]
+  ],
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "doi_returned": "10.1016/j.jtrangeo.2017.08.013",
+  "is_retracted_or_updated": false
+ },
+ "lahoorpoor2020": {
+  "doi": "10.1016/j.jtrangeo.2019.102556",
+  "ok": true,
+  "title": "Catchment if you can: The effect of station entrance and exit locations on accessibility",
+  "container": "Journal of Transport Geography",
+  "year": 2020,
+  "first_author": "Lahoorpoor",
+  "n_authors": 2,
+  "volume": "82",
+  "issue": null,
+  "page": "102556",
+  "article": "102556",
+  "authors": [
+   [
+    "Lahoorpoor",
+    "Bahman"
+   ],
+   [
+    "Levinson",
+    "David M."
+   ]
+  ],
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "doi_returned": "10.1016/j.jtrangeo.2019.102556",
+  "is_retracted_or_updated": false
+ },
+ "willberg2023": {
+  "doi": "10.1016/j.jtrangeo.2022.103521",
+  "ok": true,
+  "title": "The 15-minute city for all? – Measuring individual and temporal variations in walking accessibility",
+  "container": "Journal of Transport Geography",
+  "year": 2023,
+  "first_author": "Willberg",
+  "n_authors": 3,
+  "volume": "106",
+  "issue": null,
+  "page": "103521",
+  "article": "103521",
+  "authors": [
+   [
+    "Willberg",
+    "Elias"
+   ],
+   [
+    "Fink",
+    "Christoph"
+   ],
+   [
+    "Toivonen",
+    "Tuuli"
+   ]
+  ],
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "doi_returned": "10.1016/j.jtrangeo.2022.103521",
+  "is_retracted_or_updated": false
+ }
+}

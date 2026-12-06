@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="">
+<meta name="keywords" content="">
+<title>公益財団法人大阪タクシーセンター</title>
+<link href="css/common.css?20250328" rel="stylesheet">
+<link rel="stylesheet" href="css/jquery.bxslider.css" type="text/css" media="screen,print">
+<link href="css/style.css?20250331" rel="stylesheet">
+
+<script src="js/jquery.js"></script> 
+<script src="js/common.js"></script>
+<script type="text/javascript" src="js/jquery.bxslider.min.js"></script>
+<script>
+  $(function() {
+    $('#top_slider').bxSlider({
+      mode: 'fade',
+      speed: 1200,
+      pause: 3200,
+      auto: true,
+      controls: false,
+      touchEnabled: false,
+	  infiniteLoop: true
+    });
+  });
+</script>
+</head>
+
+<body id="home">
+<div id="wrap"> 
+<div id="nav_wrap"> 
+  <!-- Header -->
+  <header class="head_def">
+    <h1><a href="index.html"><img src="img/common/logo.png" alt="公益財団法人大阪タクシーセンター"></a></h1>
+    <p class="icon"><a href="#"><img src="img/common/icon_menu.png" alt="MENU"></a></p>
+  </header>
+  <!--// Header --> 
+  <!-- Gnav -->
+  <nav class="index">
+   <div class="inner">
+      <div class="navbox">
+        <p class="close"><a href="#"><img src="img/common/icon_menu_close.png" alt="CLOSE"></a></p>
+        <ul>
+          <li class="bg1"><a href="aboutus.html"><img src="img/common/bt1.png" alt="センター概要"><span>センター概要</span></a></li>
+          <li class="bg2"><a href="index.html#goriyou" onClick="location.reload()"><img src="img/common/bt2.png" alt="タクシーをご利用のお客様など"><span>タクシーをご利用のお客様など</span></a></li>
+          <li class="bg3"><a href="agency.html"><img src="img/common/bt3.png" alt="事業者・運転者の皆様"><span>事業者・運転者の皆様</span></a></li>
+          <li class="bg4"><a href="index.html#topics" onClick="location.reload()"><img src="img/common/bt4.png" alt="トピックス"><span>トピックス</span></a></li>
+          <li class="bg5"><a href="pdf/english.pdf" target="_blank"><img src="img/common/bt_english.png" alt="English"><span>English</span></a></li>
+          <li class="bg5"><a href="pdf/chinese.pdf" target="_blank"><img src="img/common/bt_chinese.png" alt="中文"><span>中文</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- //Gnav -->
+  </div>
+
+<div class="top_main">
+<ul id="top_slider">
+<!-- 20260821 アンケート実施中のリンク先は追加しているアンケートボタンの部分へ 
+<li class="slide5"><a href="#goriyou"></a></li>
+ -->
+<li class="slide1"><a href="ag_evaluation_system.html"></a></li>
+<li class="slide5"><a href="#enquete"></a></li>
+<li class="slide3"><a href="https://www.youtube.com/@%E5%85%AC%E7%9B%8A%E8%B2%A1%E5%9B%A3%E6%B3%95%E4%BA%BA%E5%A4%A7%E9%98%AA%E3%82%BF%E3%82%AF%E3%82%B7%E3%83%BC/streams" target="_blank"></a></li>
+<li class="slide2"><a href="https://www.osaka-tc.or.jp/intaxi.html" target="_blank"></a></li>
+<li class="slide4"><a href="https://www.osaka-tc.or.jp/application/form/index.html" target="_blank"></a></li>
+</ul>
+</div>
+
+<div class="top_obi">
+<div class="contents"><p>大阪タクシーセンターは、適正なタクシー事業を推進するために運転者指導、研修、乗場の設置・運営、<br class="smp_none">苦情の申告受付など、お客様にタクシーを安心・快適にご利用いただける取り組みをしています。</p></div></div>
+
+<div class="contents">
+<div class="custom-marquee-wrapper">
+    <style>
+        /* 全体の配置調整（枠が角丸であることを際立たせるために左右に少し隙間を作っています） */
+        .custom-marquee-wrapper {
+            margin: 20px auto;
+            max-width: 95%; /* 画面端に密着せず、角丸が見えやすくなります */
+        }
+
+        /* 枠を大きめにして色をつけ、角を丸くする */
+        .custom-marquee-wrapper .marquee-container {
+            width: 100%;
+            overflow: hidden;
+            background-color: #ff5252; /* 枠の背景色（鮮やかな赤） */
+            padding: 25px 0;           /* 上下の余白（枠を大きく見せる） */
+            border-radius: 50px;       /* 枠の角を大きく丸くします */
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15); /* 影をつけて立体感をアップ */
+        }
+
+        /* 文字を1行に納めて右端に配置 */
+        .custom-marquee-wrapper .marquee-content {
+            display: inline-block;
+            white-space: nowrap;
+            padding-left: 100%;
+            animation: custom-scroll-rounded 15s linear infinite; /* 15秒で1周 */
+        }
+
+        /* 大きなフォントの設定 */
+        .custom-marquee-wrapper .marquee-content p {
+            margin: 0;
+            font-size: 3.5rem;         /* フォントの大きさ */
+            font-weight: bold;         /* 太字 */
+            font-family: sans-serif;
+        }
+
+        /* リンクのスタイル設定（フォントサイズを引き継ぎ、下線を消す） */
+        .custom-marquee-wrapper .marquee-content a {
+            color: #ffffff;            /* 文字の色（白） */
+            text-decoration: none;     /* 下線を消す */
+            transition: opacity 0.2s;  /* ホバー時の変化を滑らかに */
+        }
+
+        /* マウスを乗せたときに少し透明にする効果 */
+        .custom-marquee-wrapper .marquee-content a:hover {
+            opacity: 0.8;
+        }
+
+        /* 左へ流れるアニメーション */
+        @keyframes custom-scroll-rounded {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }
+    </style>
+    
+    <!-- 緊急連絡用表示 ここから -->
+    <!-- <div class="marquee-container">
+            <div class="marquee-content">
+              <p>                         -->
+                <!-- href="..." の部分にジャンプさせたいページのURLを入れてください -->
+    <!--        <a href="https://www.osaka-tc.or.jp/pdf/%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E9%80%9A%E4%BF%A1/taxi_study_news_KR80602.pdf">【お知らせ】本日の講習・試験は通常どおり実施します。</a>
+              </p>
+            </div>
+        </div>                            -->
+    <!-- 緊急連絡用表示 ここまで-->
+
+</div>
+<!-- スクロール文字の塊 ここまで -->
+
+<!-- 20260821 アンケート実施中のみ使用 ここから -->
+<div id="enquete" class="anchor"></div>
+<div class ="btn bgc_col2"><a href="https://www.osaka-tc.or.jp/application2/form9/" target="_blank"><img src="https://www.osaka-tc.or.jp/2026enqueteBtn.png" alt="タクシーアンケート"></a></div>
+<!-- 20260821 アンケート実施中のみ使用 ここまで -->
+
+<div class="btn bgc_col8"><a href="https://www.osaka-tc.or.jp/inqlost.html" target="_blank"><b>タクシーの忘れ物は受付しておりません。</b></a></div>
+
+<br>
+
+<!-- align="left" で左寄せ、hspace="15" で文字との間に余白を作成 -->
+<img src="img/index/top_magnet.png" alt="優良事業者表示票" align="right" width="200" hspace="-15" vspace="5">
+<br> 
+<br>
+<a name="excellent_taxi2026"></a>
+<h3 class="txt_col5">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;優良事業者等評価制度について</h3>
+<div class="btn bgc_col5"><a href="https://www.osaka-tc.or.jp/ag_evaluation_system.html#excellent_taxi" target="_blank"><b>令和８年度認定優良事業者の公表</b></a></div>
+
+<div id="goriyou" class="anchor"></div>
+<div class="goriyou_back">
+<h3 class="txt_col1">タクシーをご利用のお客様など</h3>
+<ul class="box3">
+<li class="btn bgc_col1"><a href="inqlost.html">忘れ物について</a></li>
+<li class="btn bgc_col1 btn_line2"><a href="complaint/index.html">タクシー利用者の<br class="smp_none">苦情の受付</a></li>
+<li class="btn bgc_col1 btndemand"><a href="demand/index.html">利用者以外 <br class="smp_none">運転マナーについての<br>意見・ご要望等の受付</a></li>
+</ul>
+</div>
+
+<div class="h3_mark"><img src="img/index/noriba_mark.png" alt="タクシー乗り場のご案内"></div>
+<h3 class="txt_col3">タクシー乗り場のご案内</h3>
+<ul class="box2">
+<li class="btn livecamera"><a href="https://www.youtube.com/@%E5%85%AC%E7%9B%8A%E8%B2%A1%E5%9B%A3%E6%B3%95%E4%BA%BA%E5%A4%A7%E9%98%AA%E3%82%BF%E3%82%AF%E3%82%B7%E3%83%BC/streams" target="_blank"><img src="img/index/btn_livecamera.png" alt="乗場LIVEカメラ Youtube"></a></li>
+<li class="btn bgc_col3"><a href="take_place.html">北新地・南地タクシー乗場周辺規制図</a></li>
+<li class="btn bgc_col3"><a href="chief_stand.html">主要ターミナル乗場</a></li>
+<li class="btn bgc_col3"><a href="chief_stand.html#osaka">大阪市内・大阪市外乗場</a></li>
+</ul>
+
+<div class="h3_mark"><img src="img/index/taxi_mark.png" alt="いろいろなタクシー"></div>
+<h3 class="txt_col4">いろいろなタクシーを<br class="pc_none">ご利用ください</h3>
+<p>大阪府内のタクシー会社や運賃計算は、「一般社団法人大阪タクシー協会」のサイトをご覧ください。</p>
+<ul class="box2">
+<li class="btn bgc_col4"><a href="intaxi.html">インターナショナルビジターズタクシー</a></li>
+<li class="btn bgc_col4"><a href="http://www.osakataxi.or.jp/" target="_blank">大阪タクシー協会</a></li>
+</ul>
+<p class="txt14">※当センターではタクシーの配車業務は行っておりません。</p>
+
+</div>
+
+<div id="topics">
+<div class="contents">
+<div class="topics_frame">
+<h4><img src="img/index/topics.png" alt="Topics"></h4>
+<iframe src="topics.html" name="topics" title="Topics" scrolling="yes" frameborder="0"></iframe>
+</div>
+<div class="news_frame">
+<h4><img src="img/index/news.png" alt="センター通信"></h4>
+<iframe src="news.html" name="news" title="NEWS" scrolling="yes" frameborder="0"></iframe>
+</div>
+<div class="noriba_frame">
+<h4><img src="img/index/noriba.png" alt="乗り場に関するお知らせ"></h4>
+<iframe src="noriba.html" name="noriba" title="NEWS" scrolling="yes" frameborder="0"></iframe>
+</div>
+</div>
+</div>
+
+<div class="contents">
+<div class="h3_mark h3_links"><img src="img/index/link_mark.png" alt="LINKS"></div>
+<ul class="top_links">
+<li><a href="http://www.osakataxi.or.jp/" target="_blank"><img src="img/index/link1.png" alt="大阪タクシー協会"></a></li>
+<li><a href="https://kojin-taxi-kinki.or.jp/" target="_blank"><img src="img/index/link2.png" alt="全大阪個人タクシー協会"></a></li>
+<li><a href="https://wwwtb.mlit.go.jp/kinki/index.html" target="_blank"><img src="img/index/link3.png" alt="近畿運輸局"></a></li>
+<li><a href="https://wwwtb.mlit.go.jp/kinki/osaka/" target="_blank"><img src="img/index/link4.png" alt="大阪運輸支局"></a></li>
+<li><a href="https://www.police.pref.osaka.lg.jp/index.html" target="_blank"><img src="img/index/link5.png" alt="大阪府警察"></a></li>
+</ul>
+
+</div>
+
+  <footer>
+  <div class="footer_in">
+    <ul class="fbox1 fmgt">
+       <li><a href="index.html">TOP</a></li>
+       <li><a href="aboutus.html">センター概要</a></li>
+       <li><a href="index.html#goriyou">タクシーをご利用のお客様など</a></li>
+       <li><a href="agency.html">事業者・運転者の皆様</a></li>
+    </ul>
+    <ul class="fbox2 fmgt">
+       <li><a href="inqlost.html">忘れ物について</a></li>
+       <li><a href="complaint/index.html">タクシー利用者の苦情の受付</a></li>
+       <li class="wide"><a href="demand/index.html">利用者以外<br class="smp_none">運転マナーについての<br class="smp_none">意見・ご要望等の受付</a></li>
+       <li class="wide"><a href="individualinfo.html">個人情報保護に関する基本方針</a></li>
+    </ul>
+    <ul class="fbox3">
+    <div class="fnavi_sub bg1">タクシー乗り場のご案内</div>
+       <li><a href="https://www.youtube.com/@%E5%85%AC%E7%9B%8A%E8%B2%A1%E5%9B%A3%E6%B3%95%E4%BA%BA%E5%A4%A7%E9%98%AA%E3%82%BF%E3%82%AF%E3%82%B7%E3%83%BC/streams" target="_blank">乗り場ライブカメラ</a></li>
+       <li><a href="take_place.html">北新地・南地タクシー乗場<br class="smp_none">周辺規制図</a></li>
+       <li><a href="chief_stand.html">主要ターミナル乗場</a></li>
+       <li><a href="chief_stand.html#osaka">大阪市内・大阪市外乗場</a></li>
+    </ul>
+    <ul class="fbox4">
+    <div class="fnavi_sub bg2">いろいろなタクシー</div>
+       <li class="int"><a href="intaxi.html">インターナショナルビジターズタクシー</a></li>
+       <li><a href="http://www.osakataxi.or.jp/" target="_blank">大阪タクシー協会</a></li>
+    </ul>
+  </div>
+  </footer>
+
+<div id="footer_contact">
+<h2><img src="img/common/logo.png" alt="公益財団法人大阪タクシーセンター"></h2>
+<div class="f_add">大阪府大阪市鶴見区鶴見4丁目5番9号<br>TEL 06-6933-5611</div>
+<div class="f_note">※当センターではタクシーの配車業務は行っておりません。配車をご希望の方は、お近くの事業者にご連絡ください。<br>
+※当サイトの内容、テキスト、画像などは転載禁止です。ご注意ください。</div>
+<div class="f_yt"><a href="https://www.youtube.com/@%E5%85%AC%E7%9B%8A%E8%B2%A1%E5%9B%A3%E6%B3%95%E4%BA%BA%E5%A4%A7%E9%98%AA%E3%82%BF%E3%82%AF%E3%82%B7%E3%83%BC/streams" target="_blank"><img src="img/common/f_youtube.png" alt="Youtube"></a></div>
+</div>
+
+<div id="copyright">COPYRIGHT &copy; 公益財団法人大阪タクシーセンター All Rights Reserved.</div>
+
+</div>
+<!-- /#wrap --> 
+<div class="floatbtn"><a href="https://www.osaka-tc.or.jp/application/form/index.html" target="_blank"><img src="img/common/fltbtn_mail.png" alt="タクシーセンター メール配信事業者募集"></a></div>
+</body>
+</html>

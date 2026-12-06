@@ -1,0 +1,176 @@
+{
+ "font_times_new_roman": {
+  "pass": true,
+  "runs_checked": 411,
+  "violations": []
+ },
+ "font_sizes": {
+  "pass": true,
+  "body_sizes": [
+   10.0,
+   12.0
+  ],
+  "caption_sizes": [
+   10.0
+  ],
+  "violations": []
+ },
+ "visible_text_black": {
+  "pass": true,
+  "violations": []
+ },
+ "manual_line_breaks_in_runs": {
+  "pass": true,
+  "count": 0
+ },
+ "omml_equations": {
+  "pass": true,
+  "oMath_count": 49,
+  "display_equations": {
+   "selection": 1,
+   "kk1": 2,
+   "detour": 3,
+   "net": 4
+  }
+ },
+ "markdown_artifacts": {
+  "pass": true,
+  "docx_asterisks": 0,
+  "plain_asterisks_outside_equations": 0
+ },
+ "figures_cited_and_ordered": {
+  "pass": true,
+  "captions": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "first_citation_order": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "tables_cited_and_ordered": {
+  "pass": true,
+  "captions": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "first_citation_order": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "inline_figures": {
+  "pass": true,
+  "pictures": 6
+ },
+ "citations": {
+  "pass": true,
+  "n_references": 51,
+  "max_cited": 51,
+  "orphans": [],
+  "order_ok": true
+ },
+ "literature_existence": {
+  "pass": true,
+  "doi_verified_crossref": 44,
+  "non_doi_sources": [
+   "openshaw1984",
+   "osm",
+   "monitor",
+   "nlni",
+   "tlc",
+   "sgtaxi",
+   "lta"
+  ]
+ },
+ "hardcoded_numbers": {
+  "pass": true,
+  "registry_values_rendered": 243,
+  "explained_constants": {
+   "83": "analytical illustration 5/6",
+   "98": "analytical illustration 50/51",
+   "501": "number of permutations plus one (p-value denominator)",
+   "95": "confidence level"
+  },
+  "unexplained": [],
+  "explained_hits": [
+   [
+    "83",
+    "of origins that self-improve is already 83%; with 50 it is 98%."
+   ],
+   [
+    "98",
+    "f-improve is already 83%; with 50 it is 98%. A high self-improv"
+   ],
+   [
+    "95",
+    "e same improvement.   In Tokyo and NYC, 95% confidence interval"
+   ],
+   [
+    "501",
+    "ues are one-sided, (1+#{null≥observed})/501; the smallest attai"
+   ],
+   [
+    "95",
+    "Tokyo k/(k + 1) | Tokyo observed share [95% CI] | Tokyo permuta"
+   ],
+   [
+    "95",
+    "n increased the frozen COMB score, with 95% origin-clustered bo"
+   ],
+   [
+    "95",
+    "d 27.8%. The net improvement was 0.176 (95% CI [0.148, 0.202]) "
+   ],
+   [
+    "95",
+    " m was 0.53 pickups per hour per 100 m (95% CI [0.40, 0.65]). A"
+   ],
+   [
+    "95",
+    "026, repaired geometry). Error bars are 95% bootstrap intervals"
+   ],
+   [
+    "95",
+    "earch radius. Radius | Net improvement [95% CI] | Random feasib"
+   ],
+   [
+    "95",
+    " was better at 300 m (difference 0.079, 95% CI [0.035, 0.118]) "
+   ]
+  ]
+ },
+ "stale_journal_artifacts": {
+  "pass": true,
+  "hits": []
+ },
+ "public_repository_safety": {
+  "pass": true,
+  "dot_files": [],
+  "secret_like_lines": []
+ },
+ "word_counts": {
+  "pass": true,
+  "main_text": 6853,
+  "abstract": 266
+ },
+ "p_values_retained": {
+  "pass": true,
+  "count": 8
+ }
+}

@@ -1,0 +1,1138 @@
+{
+ "generated_utc": "2026-12-05T10:55:20+00:00",
+ "terminology": "human labels = independent human reference classification (single human rater; not ground truth)",
+ "inputs": {
+  "responses": "human_audit/outputs/human_audit_responses.csv",
+  "responses_sha256": "5de2f95c87058edead386284790004159f3a4c1b90a9c07825149a2bd3f8cbfa",
+  "devin_labels": "sg_gate25/SG_GATE25_MANUAL_GEOMETRY_AUDIT.csv",
+  "devin_labels_sha256": "63924258e80a3e9bc4e202c53ddccc051e58c563ebc45931780425dc9a78c479",
+  "randomization_sha256": "e1354d39abce0e32752ad3f29864dbd6dc5db20033077dd71cd16cb689e978d9",
+  "manifest_sha256": "9ef93fc1bd50fff465352437dc6840e9cc49501f8a9d1cf218b76c6757435b40"
+ },
+ "n_cases": 188,
+ "human_counts": {
+  "VALID": 159,
+  "INVALID": 29,
+  "UNCERTAIN": 0
+ },
+ "sample_note": "The 188 cases are a stratified, flag-enriched sample; diagnostic metrics describe this sample and are not prevalence-weighted.",
+ "primary_binary_excluding_uncertain": {
+  "raw_agreement": 0.4734042553191489,
+  "n": 188,
+  "n_agree": 89,
+  "raw_agreement_wilson95": [
+   0.4032816421035862,
+   0.5445919819739572
+  ],
+  "cohen_kappa": {
+   "n": 188,
+   "observed_agreement": 0.4734042553191489,
+   "expected_agreement": 0.397012222725215,
+   "kappa": 0.1266891891891892,
+   "kappa_se_fleiss_cohen_everitt": 0.03653366686037389,
+   "kappa_ci95_asymptotic": [
+    0.05508320214285638,
+    0.198295176235522
+   ]
+  }
+ },
+ "secondary_three_category": {
+  "raw_agreement_uncertain_counted_as_disagreement": 0.4734042553191489,
+  "n": 188,
+  "n_uncertain": 0,
+  "cohen_kappa_3cat": {
+   "n": 188,
+   "observed_agreement": 0.4734042553191489,
+   "expected_agreement": 0.397012222725215,
+   "kappa": 0.1266891891891892,
+   "kappa_se_fleiss_cohen_everitt": 0.03653366686037389,
+   "kappa_ci95_asymptotic": [
+    0.05508320214285638,
+    0.198295176235522
+   ]
+  }
+ },
+ "confusion_human_x_devin": {
+  "VALID": {
+   "VALID": 63,
+   "INVALID": 96
+  },
+  "INVALID": {
+   "VALID": 3,
+   "INVALID": 26
+  },
+  "UNCERTAIN": {
+   "VALID": 0,
+   "INVALID": 0
+  }
+ },
+ "confusion_human_x_automated_flag": {
+  "VALID": {
+   "NOT_FLAGGED": 45,
+   "FLAGGED": 114
+  },
+  "INVALID": {
+   "NOT_FLAGGED": 1,
+   "FLAGGED": 28
+  },
+  "UNCERTAIN": {
+   "NOT_FLAGGED": 0,
+   "FLAGGED": 0
+  }
+ },
+ "automated_gate2_flag_vs_human_reference": {
+  "tp": 28,
+  "fp": 114,
+  "fn": 1,
+  "tn": 45,
+  "sensitivity": {
+   "k": 28,
+   "n": 29,
+   "value": 0.9655172413793104,
+   "wilson95": [
+    0.8282447812067973,
+    0.9938867857072374
+   ]
+  },
+  "specificity": {
+   "k": 45,
+   "n": 159,
+   "value": 0.2830188679245283,
+   "wilson95": [
+    0.2187609832750424,
+    0.35751399915448506
+   ]
+  },
+  "ppv": {
+   "k": 28,
+   "n": 142,
+   "value": 0.19718309859154928,
+   "wilson95": [
+    0.14009557324033284,
+    0.2702229966957143
+   ]
+  },
+  "npv": {
+   "k": 45,
+   "n": 46,
+   "value": 0.9782608695652174,
+   "wilson95": [
+    0.8866470547848865,
+    0.9961521457419497
+   ]
+  }
+ },
+ "devin_manual_label_vs_human_reference": {
+  "tp": 26,
+  "fp": 96,
+  "fn": 3,
+  "tn": 63,
+  "sensitivity": {
+   "k": 26,
+   "n": 29,
+   "value": 0.896551724137931,
+   "wilson95": [
+    0.736149189092262,
+    0.9641851086493229
+   ]
+  },
+  "specificity": {
+   "k": 63,
+   "n": 159,
+   "value": 0.39622641509433965,
+   "wilson95": [
+    0.32351132630032897,
+    0.47383757833987994
+   ]
+  },
+  "ppv": {
+   "k": 26,
+   "n": 122,
+   "value": 0.21311475409836064,
+   "wilson95": [
+    0.14979010202777848,
+    0.29395442655608134
+   ]
+  },
+  "npv": {
+   "k": 63,
+   "n": 66,
+   "value": 0.9545454545454546,
+   "wilson95": [
+    0.8746668588675778,
+    0.9844217256655664
+   ]
+  }
+ },
+ "repaired_rule_rejection_vs_human_reference": {
+  "tp": 28,
+  "fp": 120,
+  "fn": 1,
+  "tn": 39,
+  "sensitivity": {
+   "k": 28,
+   "n": 29,
+   "value": 0.9655172413793104,
+   "wilson95": [
+    0.8282447812067973,
+    0.9938867857072374
+   ]
+  },
+  "specificity": {
+   "k": 39,
+   "n": 159,
+   "value": 0.24528301886792453,
+   "wilson95": [
+    0.18493596375808752,
+    0.3176477112678795
+   ]
+  },
+  "ppv": {
+   "k": 28,
+   "n": 148,
+   "value": 0.1891891891891892,
+   "wilson95": [
+    0.13426203726459196,
+    0.25984283557754423
+   ]
+  },
+  "npv": {
+   "k": 39,
+   "n": 40,
+   "value": 0.975,
+   "wilson95": [
+    0.8711863103652591,
+    0.9955731684973186
+   ]
+  }
+ },
+ "category_agreement_both_invalid": {
+  "n": 26,
+  "n_exact_mapped_agreement": 2,
+  "exact_mapped_agreement": 0.07692307692307693,
+  "mapping": {
+   "CROSS_CARRIAGEWAY": "OPPOSITE_CARRIAGEWAY",
+   "CROSS_STREET": "CROSS_BARRIER",
+   "CROSS_BARRIER": "CROSS_BARRIER",
+   "WRONG_STREET": "EXCESSIVE_OFFSET",
+   "ADJACENT_SEGMENT_SHORTCUT": "EXCESSIVE_OFFSET",
+   "GRADE_SEPARATED": "GRADE_SEPARATED",
+   "INDOOR_NODE": "GRADE_SEPARATED",
+   "NONPED_LINK": "NON_PEDESTRIAN"
+  },
+  "confusion_human_x_devin_mapped": {
+   "CROSS_BARRIER": {
+    "CROSS_BARRIER": 2,
+    "EXCESSIVE_OFFSET": 1,
+    "GRADE_SEPARATED": 1,
+    "OPPOSITE_CARRIAGEWAY": 0
+   },
+   "GRADE_SEPARATED": {
+    "CROSS_BARRIER": 1,
+    "EXCESSIVE_OFFSET": 1,
+    "GRADE_SEPARATED": 0,
+    "OPPOSITE_CARRIAGEWAY": 2
+   },
+   "NON_PEDESTRIAN": {
+    "CROSS_BARRIER": 10,
+    "EXCESSIVE_OFFSET": 0,
+    "GRADE_SEPARATED": 0,
+    "OPPOSITE_CARRIAGEWAY": 8
+   }
+  },
+  "confusion_human_x_devin_native": {
+   "CROSS_BARRIER": {
+    "CROSS_BARRIER": 1,
+    "CROSS_CARRIAGEWAY": 0,
+    "CROSS_STREET": 1,
+    "INDOOR_NODE": 1,
+    "WRONG_STREET": 1
+   },
+   "GRADE_SEPARATED": {
+    "CROSS_BARRIER": 0,
+    "CROSS_CARRIAGEWAY": 2,
+    "CROSS_STREET": 1,
+    "INDOOR_NODE": 0,
+    "WRONG_STREET": 1
+   },
+   "NON_PEDESTRIAN": {
+    "CROSS_BARRIER": 0,
+    "CROSS_CARRIAGEWAY": 8,
+    "CROSS_STREET": 10,
+    "INDOOR_NODE": 0,
+    "WRONG_STREET": 0
+   }
+  }
+ },
+ "disagreements_binary": {
+  "count": 99,
+  "cases": [
+   {
+    "case_id": "A054",
+    "blinded_case": "Case 004",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "ADJACENT_SEGMENT_SHORTCUT",
+    "human_category": ""
+   },
+   {
+    "case_id": "A177",
+    "blinded_case": "Case 006",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A129",
+    "blinded_case": "Case 007",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A063",
+    "blinded_case": "Case 009",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "ADJACENT_SEGMENT_SHORTCUT",
+    "human_category": ""
+   },
+   {
+    "case_id": "A077",
+    "blinded_case": "Case 010",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A070",
+    "blinded_case": "Case 012",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A116",
+    "blinded_case": "Case 019",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "WRONG_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A043",
+    "blinded_case": "Case 020",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "WRONG_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A042",
+    "blinded_case": "Case 021",
+    "human": "INVALID",
+    "devin": "VALID",
+    "devin_category": "CLASSIFIER_ARTEFACT",
+    "human_category": "CROSS_BARRIER"
+   },
+   {
+    "case_id": "A068",
+    "blinded_case": "Case 022",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A009",
+    "blinded_case": "Case 023",
+    "human": "INVALID",
+    "devin": "VALID",
+    "devin_category": "JUNCTION_CORNER",
+    "human_category": "NON_PEDESTRIAN"
+   },
+   {
+    "case_id": "A088",
+    "blinded_case": "Case 024",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A045",
+    "blinded_case": "Case 025",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A162",
+    "blinded_case": "Case 026",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "ADJACENT_SEGMENT_SHORTCUT",
+    "human_category": ""
+   },
+   {
+    "case_id": "A023",
+    "blinded_case": "Case 027",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "WRONG_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A115",
+    "blinded_case": "Case 028",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "WRONG_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A076",
+    "blinded_case": "Case 029",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "WRONG_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A007",
+    "blinded_case": "Case 030",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "WRONG_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A041",
+    "blinded_case": "Case 032",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "WRONG_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A119",
+    "blinded_case": "Case 033",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A170",
+    "blinded_case": "Case 035",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A072",
+    "blinded_case": "Case 036",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A133",
+    "blinded_case": "Case 039",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "WRONG_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A066",
+    "blinded_case": "Case 040",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A171",
+    "blinded_case": "Case 044",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A112",
+    "blinded_case": "Case 047",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A168",
+    "blinded_case": "Case 050",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A086",
+    "blinded_case": "Case 051",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "ADJACENT_SEGMENT_SHORTCUT",
+    "human_category": ""
+   },
+   {
+    "case_id": "A127",
+    "blinded_case": "Case 054",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "ADJACENT_SEGMENT_SHORTCUT",
+    "human_category": ""
+   },
+   {
+    "case_id": "A085",
+    "blinded_case": "Case 055",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A064",
+    "blinded_case": "Case 056",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A047",
+    "blinded_case": "Case 057",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A036",
+    "blinded_case": "Case 058",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A026",
+    "blinded_case": "Case 059",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A002",
+    "blinded_case": "Case 060",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A019",
+    "blinded_case": "Case 064",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "NONPED_LINK",
+    "human_category": ""
+   },
+   {
+    "case_id": "A166",
+    "blinded_case": "Case 065",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A073",
+    "blinded_case": "Case 066",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A000",
+    "blinded_case": "Case 067",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A165",
+    "blinded_case": "Case 068",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A010",
+    "blinded_case": "Case 069",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A183",
+    "blinded_case": "Case 070",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A048",
+    "blinded_case": "Case 073",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "ADJACENT_SEGMENT_SHORTCUT",
+    "human_category": ""
+   },
+   {
+    "case_id": "A069",
+    "blinded_case": "Case 074",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A135",
+    "blinded_case": "Case 077",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A013",
+    "blinded_case": "Case 078",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A033",
+    "blinded_case": "Case 079",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A046",
+    "blinded_case": "Case 080",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A124",
+    "blinded_case": "Case 081",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_BARRIER",
+    "human_category": ""
+   },
+   {
+    "case_id": "A096",
+    "blinded_case": "Case 082",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A050",
+    "blinded_case": "Case 083",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "ADJACENT_SEGMENT_SHORTCUT",
+    "human_category": ""
+   },
+   {
+    "case_id": "A059",
+    "blinded_case": "Case 084",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "WRONG_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A180",
+    "blinded_case": "Case 085",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A164",
+    "blinded_case": "Case 088",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A092",
+    "blinded_case": "Case 089",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "ADJACENT_SEGMENT_SHORTCUT",
+    "human_category": ""
+   },
+   {
+    "case_id": "A034",
+    "blinded_case": "Case 091",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A055",
+    "blinded_case": "Case 092",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A057",
+    "blinded_case": "Case 095",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A058",
+    "blinded_case": "Case 096",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A051",
+    "blinded_case": "Case 101",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A061",
+    "blinded_case": "Case 102",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "ADJACENT_SEGMENT_SHORTCUT",
+    "human_category": ""
+   },
+   {
+    "case_id": "A184",
+    "blinded_case": "Case 105",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A122",
+    "blinded_case": "Case 107",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A137",
+    "blinded_case": "Case 109",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "ADJACENT_SEGMENT_SHORTCUT",
+    "human_category": ""
+   },
+   {
+    "case_id": "A011",
+    "blinded_case": "Case 111",
+    "human": "INVALID",
+    "devin": "VALID",
+    "devin_category": "SEPARATE_SIDEWALK",
+    "human_category": "NON_PEDESTRIAN"
+   },
+   {
+    "case_id": "A163",
+    "blinded_case": "Case 114",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A126",
+    "blinded_case": "Case 116",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "WRONG_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A128",
+    "blinded_case": "Case 117",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A179",
+    "blinded_case": "Case 119",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A120",
+    "blinded_case": "Case 122",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_BARRIER",
+    "human_category": ""
+   },
+   {
+    "case_id": "A113",
+    "blinded_case": "Case 124",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "GRADE_SEPARATED",
+    "human_category": ""
+   },
+   {
+    "case_id": "A105",
+    "blinded_case": "Case 126",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "WRONG_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A020",
+    "blinded_case": "Case 128",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "WRONG_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A140",
+    "blinded_case": "Case 129",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "GRADE_SEPARATED",
+    "human_category": ""
+   },
+   {
+    "case_id": "A062",
+    "blinded_case": "Case 130",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A173",
+    "blinded_case": "Case 131",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "WRONG_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A144",
+    "blinded_case": "Case 132",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "ADJACENT_SEGMENT_SHORTCUT",
+    "human_category": ""
+   },
+   {
+    "case_id": "A141",
+    "blinded_case": "Case 133",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "WRONG_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A012",
+    "blinded_case": "Case 137",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A018",
+    "blinded_case": "Case 140",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A065",
+    "blinded_case": "Case 144",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "WRONG_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A038",
+    "blinded_case": "Case 147",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A093",
+    "blinded_case": "Case 148",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "ADJACENT_SEGMENT_SHORTCUT",
+    "human_category": ""
+   },
+   {
+    "case_id": "A060",
+    "blinded_case": "Case 150",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "WRONG_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A067",
+    "blinded_case": "Case 153",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "WRONG_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A082",
+    "blinded_case": "Case 155",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A125",
+    "blinded_case": "Case 161",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "ADJACENT_SEGMENT_SHORTCUT",
+    "human_category": ""
+   },
+   {
+    "case_id": "A049",
+    "blinded_case": "Case 162",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "ADJACENT_SEGMENT_SHORTCUT",
+    "human_category": ""
+   },
+   {
+    "case_id": "A087",
+    "blinded_case": "Case 166",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A017",
+    "blinded_case": "Case 171",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A080",
+    "blinded_case": "Case 174",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A132",
+    "blinded_case": "Case 175",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A176",
+    "blinded_case": "Case 176",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A078",
+    "blinded_case": "Case 178",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A081",
+    "blinded_case": "Case 182",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "WRONG_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A052",
+    "blinded_case": "Case 184",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "WRONG_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A130",
+    "blinded_case": "Case 186",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "WRONG_STREET",
+    "human_category": ""
+   },
+   {
+    "case_id": "A175",
+    "blinded_case": "Case 187",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "CROSS_CARRIAGEWAY",
+    "human_category": ""
+   },
+   {
+    "case_id": "A185",
+    "blinded_case": "Case 188",
+    "human": "VALID",
+    "devin": "INVALID",
+    "devin_category": "WRONG_STREET",
+    "human_category": ""
+   }
+  ]
+ },
+ "uncertain_cases": [],
+ "identical_panel_pairs_human_consistency": [
+  {
+   "case_ids": [
+    "A006",
+    "A021"
+   ],
+   "human_judgments": [
+    "VALID",
+    "VALID"
+   ],
+   "consistent": true
+  },
+  {
+   "case_ids": [
+    "A014",
+    "A032"
+   ],
+   "human_judgments": [
+    "VALID",
+    "VALID"
+   ],
+   "consistent": true
+  },
+  {
+   "case_ids": [
+    "A015",
+    "A037"
+   ],
+   "human_judgments": [
+    "VALID",
+    "VALID"
+   ],
+   "consistent": true
+  }
+ ],
+ "by_stratum_descriptive": {
+  "E-IMP": {
+   "n": 25,
+   "human_invalid": 6,
+   "human_uncertain": 0,
+   "devin_invalid": 22
+  },
+  "O-IMP": {
+   "n": 38,
+   "human_invalid": 8,
+   "human_uncertain": 0,
+   "devin_invalid": 21
+  },
+  "S-BAR": {
+   "n": 25,
+   "human_invalid": 6,
+   "human_uncertain": 0,
+   "devin_invalid": 23
+  },
+  "S-IMP": {
+   "n": 50,
+   "human_invalid": 8,
+   "human_uncertain": 0,
+   "devin_invalid": 45
+  },
+  "S-LEG": {
+   "n": 25,
+   "human_invalid": 1,
+   "human_uncertain": 0,
+   "devin_invalid": 7
+  },
+  "S-OK": {
+   "n": 25,
+   "human_invalid": 0,
+   "human_uncertain": 0,
+   "devin_invalid": 4
+  }
+ }
+}

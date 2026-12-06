@@ -1,0 +1,189 @@
+audit_id,true_invalid,category,confidence,note
+A000,1,CROSS_CARRIAGEWAY,medium,slip-road midpoint linked to node on main Tanglin Rd carriageway across island
+A001,1,CROSS_CARRIAGEWAY,high,link crosses parallel carriageway to far-side footway; segment link also crosses
+A002,1,CROSS_CARRIAGEWAY,medium,node beyond parallel same-name carriageway
+A003,0,BOUNDARY_ONLY,high,node on candidate road at its own junction; only leaves-study-area flag
+A004,1,CROSS_CARRIAGEWAY,high,link crosses main carriageway to far-side footway
+A005,0,JUNCTION_CORNER,medium,node on cross street at the candidate's junction corner within 5 m
+A006,0,BOUNDARY_ONLY,high,node on candidate road; only leaves-study-area flag
+A007,1,WRONG_STREET,medium,candidate not in walk graph; node on a different parallel street 13 m away
+A008,0,CLASSIFIER_ARTEFACT,high,node on candidate road 2 m away (curved geometry)
+A009,0,JUNCTION_CORNER,medium,node on corner footway at junction 6 m away
+A010,1,CROSS_CARRIAGEWAY,high,node on opposite carriageway of dual Bayfront Ave 15 m away
+A011,0,SEPARATE_SIDEWALK,medium,candidate not in walk graph; node on its separately mapped sidewalk
+A012,1,CROSS_CARRIAGEWAY,high,slip-road midpoint linked across carriageway to Scotts Rd
+A013,1,CROSS_CARRIAGEWAY,high,link crosses divided carriageways near tunnel portal
+A014,0,JUNCTION_CORNER,high,node at the candidate's junction 4 m away
+A015,0,BOUNDARY_ONLY,high,node on adjacent footway; only leaves-study-area flag
+A016,0,GRADE_2D_ARTEFACT,high,node on candidate road; flagged crossing is an overhead bridge
+A017,1,CROSS_STREET,medium,link crosses another street to footway 9 m away
+A018,1,CROSS_CARRIAGEWAY,medium,node on parallel carriageway 9 m across
+A019,1,NONPED_LINK,low,node on trunk carriageway inside Newton Circus junction
+A020,1,WRONG_STREET,low,candidate not in walk graph; node on path 12 m away not its sidewalk
+A021,0,BOUNDARY_ONLY,high,node on candidate road; only leaves-study-area flag
+A022,0,GRADE_2D_ARTEFACT,high,node on candidate road; flagged crossing is a tunnel below
+A023,1,WRONG_STREET,medium,node on cross street 13 m away across junction
+A024,0,JUNCTION_CORNER,high,node at the candidate's junction 5 m away
+A025,0,JUNCTION_CORNER,high,node at the candidate's end junction
+A026,1,CROSS_CARRIAGEWAY,high,node on opposite same-name carriageway
+A027,1,CROSS_CARRIAGEWAY,high,node on footway beyond parallel same-name carriageway
+A028,1,CROSS_STREET,medium,link crosses another street diagonally to footway 12 m away
+A029,1,CROSS_STREET,medium,node across junction beyond another street
+A030,1,CROSS_BARRIER,high,node on parallel road across a mapped barrier line
+A031,0,GRADE_2D_ARTEFACT,high,node on candidate road; flagged crossing is a tunnel below
+A032,0,JUNCTION_CORNER,high,node at the candidate's junction 4 m away
+A033,1,CROSS_STREET,medium,link crosses another road to footway 15 m away
+A034,1,CROSS_CARRIAGEWAY,medium,node on footway beyond main carriageway
+A035,0,JUNCTION_CORNER,high,node at candidate's end junction
+A036,1,CROSS_STREET,medium,node on footway beyond cross street
+A037,0,BOUNDARY_ONLY,high,only leaves-study-area flag; node on adjacent footway
+A038,1,CROSS_STREET,medium,node on footway beyond the cross street at junction
+A039,0,JUNCTION_CORNER,low,node on cross street just past the candidate's junction
+A040,1,CROSS_CARRIAGEWAY,high,node on opposite carriageway of divided Clemenceau Ave
+A041,1,WRONG_STREET,medium,candidate not in walk graph; node on different parallel street 14 m away
+A042,0,CLASSIFIER_ARTEFACT,medium,node on candidate's own end; barrier flag from an area-closed barrier way; crossing is a tunnel
+A043,1,WRONG_STREET,medium,node on cross street beyond the junction 10 m away
+A044,1,CROSS_CARRIAGEWAY,high,node on footway beyond another carriageway
+A045,1,CROSS_CARRIAGEWAY,medium,node on parallel same-name carriageway
+A046,1,CROSS_STREET,medium,node on footway across another road
+A047,1,CROSS_CARRIAGEWAY,medium,node on opposite same-name carriageway
+A048,1,ADJACENT_SEGMENT_SHORTCUT,medium,candidate is walkable; chosen node lies on the same street past the next junction
+A049,1,ADJACENT_SEGMENT_SHORTCUT,medium,chosen node on same street past junction
+A050,1,ADJACENT_SEGMENT_SHORTCUT,medium,chosen node on same street past junction
+A051,1,CROSS_STREET,medium,node on footway across the cross street
+A052,1,WRONG_STREET,medium,node on cross street beyond junction
+A053,1,CROSS_STREET,medium,node on footway across the cross street
+A054,1,ADJACENT_SEGMENT_SHORTCUT,medium,chosen node on same road past junction
+A055,1,CROSS_CARRIAGEWAY,medium,node on parallel carriageway
+A056,1,CROSS_STREET,medium,node on footway across junction
+A057,1,CROSS_CARRIAGEWAY,high,node on opposite same-name carriageway
+A058,1,CROSS_CARRIAGEWAY,high,node on opposite same-name carriageway
+A059,1,WRONG_STREET,low,node 13 m up the cross street
+A060,1,WRONG_STREET,medium,node on a different road across
+A061,1,ADJACENT_SEGMENT_SHORTCUT,medium,chosen node on same road past junction
+A062,1,CROSS_CARRIAGEWAY,high,node on opposite carriageway
+A063,1,ADJACENT_SEGMENT_SHORTCUT,medium,chosen node on same road past junction
+A064,1,CROSS_STREET,medium,node on footway across the cross street
+A065,1,WRONG_STREET,medium,node on a different street
+A066,1,CROSS_STREET,medium,node on side road beyond junction
+A067,1,WRONG_STREET,medium,node on a different road
+A068,1,CROSS_STREET,medium,node on footway across the cross street
+A069,1,CROSS_CARRIAGEWAY,low,node on parallel slip road; only leaves-study-area flag
+A070,1,CROSS_CARRIAGEWAY,high,node beyond parallel carriageway
+A071,1,CROSS_STREET,medium,node on footway across the cross street
+A072,1,CROSS_CARRIAGEWAY,medium,node on footway beyond parallel road
+A073,1,CROSS_STREET,medium,node on footway across the cross street
+A074,1,CROSS_CARRIAGEWAY,medium,node on parallel same-name carriageway
+A075,0,MIDPOINT_ONLY,high,node at candidate's own end (0.6 m from segment); flagged crossing is a tunnel
+A076,1,WRONG_STREET,medium,node on slip road 13 m away
+A077,1,CROSS_CARRIAGEWAY,medium,node on opposite carriageway
+A078,1,CROSS_CARRIAGEWAY,high,node on parallel same-name carriageway
+A079,1,CROSS_STREET,medium,node on footway across another road
+A080,1,CROSS_CARRIAGEWAY,high,node on opposite carriageway
+A081,1,WRONG_STREET,medium,node on cross street past junction
+A082,1,CROSS_CARRIAGEWAY,high,node on parallel same-name carriageway
+A083,0,JUNCTION_CORNER,medium,node 2 m from candidate's end where slip road merges
+A084,0,JUNCTION_CORNER,low,node 4 m from candidate end at merge
+A085,1,CROSS_STREET,medium,node across cross road
+A086,1,ADJACENT_SEGMENT_SHORTCUT,medium,node on slip road past junction
+A087,1,CROSS_STREET,medium,node on footway across a road
+A088,1,CROSS_CARRIAGEWAY,high,node on parallel carriageway 15 m away (only nonadjacent flag)
+A089,0,OK,high,node on adjacent footway 3 m from segment
+A090,0,OK,low,node on parallel footway 13 m from walkable candidate
+A091,0,OK,high,node on candidate road itself
+A092,1,ADJACENT_SEGMENT_SHORTCUT,medium,node on same road past junction
+A093,1,ADJACENT_SEGMENT_SHORTCUT,low,node on next segment of same roundabout road
+A094,0,OK,low,node on frontage footway 15 m from walkable candidate
+A095,0,SEPARATE_SIDEWALK,low,candidate not in walk graph; node on footway near its sidewalk
+A096,1,CROSS_STREET,medium,node on footway across the cross street
+A097,0,SEPARATE_SIDEWALK,low,candidate not in walk graph; node on adjacent footway/service
+A098,0,SEPARATE_SIDEWALK,low,candidate not in walk graph; node on nearby footway 14 m from segment
+A099,0,OK,high,node on candidate road itself
+A100,0,OK,high,node on candidate road itself
+A101,0,SEPARATE_SIDEWALK,high,candidate not in walk graph; node on its sidewalk 6 m away
+A102,0,OK,high,node on candidate road itself
+A103,0,OK,high,node on candidate road itself
+A104,1,CROSS_STREET,medium,node across the cross street
+A105,1,WRONG_STREET,medium,node on another road south
+A106,0,OK,high,node on candidate road itself
+A107,0,OK,high,node on candidate road itself
+A108,0,SEPARATE_SIDEWALK,high,node on sidewalk 5 m from segment
+A109,0,SEPARATE_SIDEWALK,high,node on sidewalk 4 m from segment
+A110,0,OK,high,node on candidate road itself
+A111,0,OK,low,node on parallel footway 13 m from walkable candidate
+A112,1,CROSS_STREET,medium,node across the cross street
+A113,1,GRADE_SEPARATED,high,node on elevated slip road (bridge) above at-grade candidate
+A114,1,CROSS_STREET,medium,node on another road across
+A115,1,WRONG_STREET,low,node on pedestrian mall behind building frontage 12 m away
+A116,1,WRONG_STREET,low,node on pedestrian mall behind building frontage 12 m away
+A117,1,INDOOR_NODE,low,node on indoor/through-building footway
+A118,1,CROSS_CARRIAGEWAY,medium,node beyond carriageway
+A119,1,CROSS_CARRIAGEWAY,high,node on opposite carriageway of divided Clemenceau Ave
+A120,1,CROSS_BARRIER,high,node on opposite carriageway across mapped barrier
+A121,1,CROSS_CARRIAGEWAY,medium,node on trunk link across carriageways at Newton Circus
+A122,1,CROSS_CARRIAGEWAY,high,node on opposite carriageway of divided Clemenceau Ave
+A123,1,CROSS_STREET,medium,node on footway across another road
+A124,1,CROSS_BARRIER,high,node on opposite carriageway across mapped barrier
+A125,1,ADJACENT_SEGMENT_SHORTCUT,medium,node on same road past junction
+A126,1,WRONG_STREET,medium,node on side link past junction
+A127,1,ADJACENT_SEGMENT_SHORTCUT,medium,node on same road past junction
+A128,1,CROSS_STREET,medium,node on footway across the cross street
+A129,1,CROSS_STREET,medium,node across the cross street
+A130,1,WRONG_STREET,medium,node on another road across junction
+A131,1,WRONG_STREET,low,node on another road; barrier flag from area-closed barrier way
+A132,1,CROSS_STREET,medium,node on footway across the cross road
+A133,1,WRONG_STREET,medium,node on slip road under bridge
+A134,0,MIDPOINT_ONLY,high,node at candidate's own end; flagged crossing is a tunnel
+A135,1,CROSS_CARRIAGEWAY,medium,node on parallel carriageway
+A136,0,MIDPOINT_ONLY,high,node 2 m from candidate end; flagged crossing is a tunnel
+A137,1,ADJACENT_SEGMENT_SHORTCUT,medium,node on same road past junction
+A138,0,OK,high,node on candidate road itself
+A139,0,OK,high,node on candidate road itself
+A140,1,GRADE_SEPARATED,medium,candidate and node on different grades (bridge vs at-grade footway); unflagged by Gate 2
+A141,1,WRONG_STREET,medium,node on another road junction; unflagged by Gate 2
+A142,0,OK,high,node on candidate road itself
+A143,0,OK,high,node on candidate road itself
+A144,1,ADJACENT_SEGMENT_SHORTCUT,medium,node on the continuation of the street past the junction; unflagged by Gate 2
+A145,0,OK,high,node on candidate road itself
+A146,0,OK,high,node on candidate road itself
+A147,0,OK,high,node on candidate road itself
+A148,0,OK,high,node on candidate road itself
+A149,0,OK,high,node on candidate road itself
+A150,0,OK,medium,node on adjacent footway 8 m from walkable candidate
+A151,0,SEPARATE_SIDEWALK,medium,candidate not in walk graph; node on its sidewalk
+A152,0,OK,low,node on parallel footway 9 m from candidate
+A153,0,OK,low,node on footway beside candidate near junction
+A154,0,SEPARATE_SIDEWALK,high,node on sidewalk 4.5 m from segment
+A155,0,OK,low,node on corner footway 11 m from segment
+A156,0,OK,high,node on candidate road itself
+A157,0,OK,medium,node on adjacent footway
+A158,0,OK,high,node on candidate road itself
+A159,0,SEPARATE_SIDEWALK,medium,candidate not in walk graph; node on its sidewalk
+A160,0,SEPARATE_SIDEWALK,medium,node on sidewalk 8 m from segment
+A161,0,OK,high,node on adjacent footway 4 m from segment
+A162,1,ADJACENT_SEGMENT_SHORTCUT,low,node on street continuing past the junction; unflagged by Gate 2
+A163,1,CROSS_CARRIAGEWAY,medium,node on parallel carriageway
+A164,1,CROSS_STREET,medium,node on footway across the main road
+A165,1,CROSS_STREET,medium,node on footway across the cross road
+A166,1,CROSS_CARRIAGEWAY,medium,node across another carriageway
+A167,1,CROSS_STREET,medium,node across the main road
+A168,1,CROSS_CARRIAGEWAY,medium,node on parallel carriageway north
+A169,0,GRADE_2D_ARTEFACT,high,node on candidate road; flagged crossings are overhead bridges
+A170,1,CROSS_STREET,medium,node on footway across the street
+A171,1,CROSS_CARRIAGEWAY,medium,node across the parallel road
+A172,0,SEPARATE_SIDEWALK,medium,node on footway 6 m beside candidate; nonadjacent flag from nearby tunnel roads
+A173,1,WRONG_STREET,medium,node at another road's junction 10 m away
+A174,1,CROSS_STREET,medium,node on footway across the main road
+A175,1,CROSS_CARRIAGEWAY,medium,node across the parallel road
+A176,1,CROSS_STREET,medium,node across the junction on another road
+A177,1,CROSS_STREET,medium,node on footway across a road
+A178,1,WRONG_STREET,low,node on footway near a different road
+A179,1,CROSS_CARRIAGEWAY,medium,node on parallel same-name carriageway
+A180,1,CROSS_CARRIAGEWAY,medium,node on opposite same-name carriageway 5 m away
+A181,1,CROSS_CARRIAGEWAY,medium,node on footway across parallel road
+A182,0,BOUNDARY_ONLY,high,node on adjacent footway; only leaves-study-area flag
+A183,1,CROSS_CARRIAGEWAY,medium,node across parallel road
+A184,1,CROSS_CARRIAGEWAY,high,node on parallel same-name carriageway
+A185,1,WRONG_STREET,medium,node on service road south
+A186,1,CROSS_CARRIAGEWAY,medium,node on other carriageway
+A187,1,CROSS_STREET,medium,node on footway across the cross street

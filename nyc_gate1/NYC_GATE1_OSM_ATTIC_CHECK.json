@@ -1,0 +1,54 @@
+{
+ "second_ave_stations|2016-06-15": [
+  [
+   "77th Street (6)",
+   "2014-02-19T13:57:12Z"
+  ],
+  [
+   "86th Street (4,5,6)",
+   "2014-02-19T13:57:13Z"
+  ],
+  [
+   "96th Street (6)",
+   "2014-02-19T13:57:13Z"
+  ]
+ ],
+ "second_ave_stations|current": [
+  [
+   "72nd Street",
+   "2026-10-26T16:31:19Z"
+  ],
+  [
+   "77th Street",
+   "2026-10-26T16:31:13Z"
+  ],
+  [
+   "86th Street",
+   "2026-10-26T16:31:10Z"
+  ],
+  [
+   "86th Street",
+   "2026-10-26T16:31:19Z"
+  ],
+  [
+   "96th Street",
+   "2026-10-26T16:31:13Z"
+  ],
+  [
+   "96th Street",
+   "2026-10-26T16:31:19Z"
+  ]
+ ],
+ "hudson_yards_station|2016-06-15": [
+  [
+   "34th Street - Hudson Yards (7)",
+   "2015-09-13T13:45:30Z"
+  ]
+ ],
+ "hudson_yards_station|current": [
+  [
+   "34th Street\u2013Hudson Yards",
+   "2026-10-26T16:31:22Z"
+  ]
+ ]
+}

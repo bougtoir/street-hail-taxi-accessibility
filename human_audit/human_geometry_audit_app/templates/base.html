@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><title>幾何監査</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body><header><strong>幾何監査</strong> <span class="progress">{{ n_total }}件中 {{ n_done }}件完了</span>
+<a href="{{ url_for('next_unanswered') }}">未回答の症例へ移動</a></header>
+<main>{% block body %}{% endblock %}</main></body></html>

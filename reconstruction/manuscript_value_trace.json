@@ -1,0 +1,1772 @@
+[
+ {
+  "where": "text",
+  "path": "tokyo/by_radius/100/self_improve",
+  "fmt": "pct0",
+  "value": 0.8388067312595614,
+  "rendered": "84%"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/by_radius/500/self_improve",
+  "fmt": "pct1",
+  "value": 0.995247623811906,
+  "rendered": "99.5%"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/100/net_improve",
+  "fmt": "f2",
+  "value": 0.17595,
+  "rendered": "0.18"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/500/net_improve",
+  "fmt": "f2",
+  "value": 0.42905,
+  "rendered": "0.43"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/100/net",
+  "fmt": "f2",
+  "value": 0.11611111111111111,
+  "rendered": "0.12"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/500/net",
+  "fmt": "f2",
+  "value": 0.374320987654321,
+  "rendered": "0.37"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/kernel_sigma_m",
+  "fmt": "int",
+  "value": 300,
+  "rendered": "300"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/config/monitor_survey_n",
+  "fmt": "int",
+  "value": 2662,
+  "rendered": "2,662"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/n_segments_hail_ok",
+  "fmt": "int",
+  "value": 27887,
+  "rendered": "27,887"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/n_walk_nodes",
+  "fmt": "int",
+  "value": 60804,
+  "rendered": "60,804"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/n_walk_edges",
+  "fmt": "int",
+  "value": 182538,
+  "rendered": "182,538"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/n_origins",
+  "fmt": "int",
+  "value": 2000,
+  "rendered": "2,000"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/seed",
+  "fmt": "int",
+  "value": 42,
+  "rendered": "42"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/attach_tolerance_m",
+  "fmt": "int",
+  "value": 25,
+  "rendered": "25"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/kcount_check/ablation_rows",
+  "fmt": "int",
+  "value": 317840,
+  "rendered": "317,840"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/by_radius/100/origin_in_set_share",
+  "fmt": "pct0",
+  "value": 0.7832738398776135,
+  "rendered": "78%"
+ },
+ {
+  "where": "text",
+  "path": "nyc/study_area/n_zones",
+  "fmt": "int",
+  "value": 51,
+  "rendered": "51"
+ },
+ {
+  "where": "text",
+  "path": "nyc/study_area/area_km2",
+  "fmt": "f1",
+  "value": 36.18249242932727,
+  "rendered": "36.2"
+ },
+ {
+  "where": "text",
+  "path": "nyc/outcome_cleaning/2016-06/rows_raw",
+  "fmt": "int",
+  "value": 2845430,
+  "rendered": "2,845,430"
+ },
+ {
+  "where": "text",
+  "path": "nyc/outcome_cleaning/2016-06/rows_snapped_50m",
+  "fmt": "int",
+  "value": 2482877,
+  "rendered": "2,482,877"
+ },
+ {
+  "where": "text",
+  "path": "singapore/acquisition/planned_requests",
+  "fmt": "int",
+  "value": 1800,
+  "rendered": "1,800"
+ },
+ {
+  "where": "text",
+  "path": "singapore/support/n_blocks",
+  "fmt": "int",
+  "value": 140,
+  "rendered": "140"
+ },
+ {
+  "where": "text",
+  "path": "singapore/support/n_days",
+  "fmt": "int",
+  "value": 28,
+  "rendered": "28"
+ },
+ {
+  "where": "text",
+  "path": "nyc/plausibility_selected_share/25/implausible",
+  "fmt": "pct1",
+  "value": 0.11242389292707132,
+  "rendered": "11.2%"
+ },
+ {
+  "where": "text",
+  "path": "nyc/plausibility_selected_share/15/implausible",
+  "fmt": "pct1",
+  "value": 0.03719640466628418,
+  "rendered": "3.7%"
+ },
+ {
+  "where": "text",
+  "path": "singapore/audit/n_links",
+  "fmt": "int",
+  "value": 188,
+  "rendered": "188"
+ },
+ {
+  "where": "text",
+  "path": "singapore/audit_metrics/selected.true_positive_rate_among_flagged/k",
+  "fmt": "int",
+  "value": 45.0,
+  "rendered": "45"
+ },
+ {
+  "where": "text",
+  "path": "singapore/audit_metrics/selected.true_positive_rate_among_flagged/n",
+  "fmt": "int",
+  "value": 50.0,
+  "rendered": "50"
+ },
+ {
+  "where": "text",
+  "path": "singapore/audit_metrics/selected.estimated_true_invalid_prevalence/estimate",
+  "fmt": "pct0",
+  "value": 0.266896413658983,
+  "rendered": "27%"
+ },
+ {
+  "where": "text",
+  "path": "singapore/retained_origins_primary",
+  "fmt": "int",
+  "value": 1620,
+  "rendered": "1,620"
+ },
+ {
+  "where": "text",
+  "path": "singapore/n_origins_planned",
+  "fmt": "int",
+  "value": 2000,
+  "rendered": "2,000"
+ },
+ {
+  "where": "text",
+  "path": "singapore/human_audit/n",
+  "fmt": "int",
+  "value": 188,
+  "rendered": "188"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/config/bootstrap_replicates",
+  "fmt": "int",
+  "value": 5000,
+  "rendered": "5,000"
+ },
+ {
+  "where": "text",
+  "path": "singapore/boot_B",
+  "fmt": "int",
+  "value": 2000,
+  "rendered": "2,000"
+ },
+ {
+  "where": "text",
+  "path": "singapore/constants/walk_speed_m_per_min",
+  "fmt": "int",
+  "value": 75.0,
+  "rendered": "75"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/by_radius/100/k_mean",
+  "fmt": "f1",
+  "value": 13.245792962774095,
+  "rendered": "13.2"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/by_radius/500/k_mean",
+  "fmt": "f1",
+  "value": 181.39419709854928,
+  "rendered": "181.4"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/by_radius/100/k_median",
+  "fmt": "int",
+  "value": 11.0,
+  "rendered": "11"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/by_radius/500/k_median",
+  "fmt": "int",
+  "value": 167.0,
+  "rendered": "167"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/by_radius/100/theory_k_over_k1",
+  "fmt": "f3",
+  "value": 0.8735929342856398,
+  "rendered": "0.874"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/by_radius/500/theory_k_over_k1",
+  "fmt": "f3",
+  "value": 0.992132486772321,
+  "rendered": "0.992"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/by_radius/100/self_improve",
+  "fmt": "f3",
+  "value": 0.8388067312595614,
+  "rendered": "0.839"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/by_radius/500/self_improve",
+  "fmt": "f3",
+  "value": 0.995247623811906,
+  "rendered": "0.995"
+ },
+ {
+  "where": "text",
+  "path": "nyc/k_alt_mean_primary/100",
+  "fmt": "f1",
+  "value": 5.0175,
+  "rendered": "5.0"
+ },
+ {
+  "where": "text",
+  "path": "nyc/k_alt_mean_primary/500",
+  "fmt": "f1",
+  "value": 94.942,
+  "rendered": "94.9"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/by_radius/100/perm/weekday_17/null_frac",
+  "fmt": "f3",
+  "value": 0.8739377868434471,
+  "rendered": "0.874"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/by_radius/500/perm/weekday_17/null_frac",
+  "fmt": "f3",
+  "value": 0.9921400700350175,
+  "rendered": "0.992"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/by_radius/100/perm/weekday_17/obs_frac",
+  "fmt": "f3",
+  "value": 0.8388577256501785,
+  "rendered": "0.839"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/by_radius/100/perm/weekday_17/emp_p_frac",
+  "fmt": "f3",
+  "value": 1.0,
+  "rendered": "1.000"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/by_radius/500/perm/weekday_17/obs_frac",
+  "fmt": "f3",
+  "value": 0.9949974987493747,
+  "rendered": "0.995"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/by_radius/500/perm/weekday_17/null_frac",
+  "fmt": "f3",
+  "value": 0.9921400700350175,
+  "rendered": "0.992"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/by_radius/200/perm/weekend_23/emp_p_frac",
+  "fmt": "f3",
+  "value": 0.001996007984031936,
+  "rendered": "0.002"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/by_radius/500/perm/weekday_17/emp_p_frac",
+  "fmt": "f3",
+  "value": 0.08582834331337326,
+  "rendered": "0.086"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/by_radius/500/mean_gain_sd",
+  "fmt": "f2",
+  "value": 1.9310225706311652,
+  "rendered": "1.93"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/by_radius/500/perm/weekday_17/null_gain",
+  "fmt": "f2",
+  "value": 2.896566523338949,
+  "rendered": "2.90"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/by_radius/500/perm/weekday_17/emp_p_gain",
+  "fmt": "f3",
+  "value": 1.0,
+  "rendered": "1.000"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/by_radius/100/road_self_improve",
+  "fmt": "f3",
+  "value": 0.7149413564507904,
+  "rendered": "0.715"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/by_radius/500/road_self_improve",
+  "fmt": "f3",
+  "value": 0.9834917458729364,
+  "rendered": "0.983"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/agreement/spearman_min",
+  "fmt": "f2",
+  "value": 0.5464383150721018,
+  "rendered": "0.55"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/agreement/spearman_max",
+  "fmt": "f2",
+  "value": 0.969997434389258,
+  "rendered": "0.97"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/sigma/rho_150",
+  "fmt": "f3",
+  "value": 0.9835742460293792,
+  "rendered": "0.984"
+ },
+ {
+  "where": "text",
+  "path": "tokyo/sigma/rho_500",
+  "fmt": "f3",
+  "value": 0.9948553280292404,
+  "rendered": "0.995"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/100/P_improve",
+  "fmt": "pct1",
+  "value": 0.4342,
+  "rendered": "43.4%"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/500/P_improve",
+  "fmt": "pct1",
+  "value": 0.7075,
+  "rendered": "70.8%"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/100/P_worse",
+  "fmt": "pct1",
+  "value": 0.25825,
+  "rendered": "25.8%"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/500/P_worse",
+  "fmt": "pct1",
+  "value": 0.27845,
+  "rendered": "27.8%"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/100/net_improve",
+  "fmt": "f3",
+  "value": 0.17595,
+  "rendered": "0.176"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/100/net_improve_ci",
+  "fmt": "ci3",
+  "value": [
+   0.14829499999999998,
+   0.2019
+  ],
+  "rendered": "[0.148, 0.202]"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/200/net_improve",
+  "fmt": "f3",
+  "value": 0.3272,
+  "rendered": "0.327"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/200/net_improve_ci",
+  "fmt": "ci3",
+  "value": [
+   0.2959,
+   0.35805125
+  ],
+  "rendered": "[0.296, 0.358]"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/300/net_improve",
+  "fmt": "f3",
+  "value": 0.36915,
+  "rendered": "0.369"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/300/net_improve_ci",
+  "fmt": "ci3",
+  "value": [
+   0.338195,
+   0.39905
+  ],
+  "rendered": "[0.338, 0.399]"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/500/net_improve",
+  "fmt": "f3",
+  "value": 0.42905,
+  "rendered": "0.429"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/500/net_improve_ci",
+  "fmt": "ci3",
+  "value": [
+   0.3987475,
+   0.45800375
+  ],
+  "rendered": "[0.399, 0.458]"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/100/mean_dY",
+  "fmt": "f2",
+  "value": 0.5280435539751981,
+  "rendered": "0.53"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/100/mean_dY_ci",
+  "fmt": "ci2",
+  "value": [
+   0.4004415662793174,
+   0.650697731574861
+  ],
+  "rendered": "[0.40, 0.65]"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/100/stay_share",
+  "fmt": "pct0",
+  "value": 0.28165,
+  "rendered": "28%"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/300/stay_share",
+  "fmt": "pct1",
+  "value": 0.01305,
+  "rendered": "1.3%"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/100/random_net",
+  "fmt": "f3",
+  "value": -0.00471120437335687,
+  "rendered": "\u22120.005"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/200/random_net",
+  "fmt": "f3",
+  "value": 0.0237783044340657,
+  "rendered": "0.024"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/100/perm_net_mean",
+  "fmt": "f3",
+  "value": -0.003907,
+  "rendered": "\u22120.004"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/200/perm_net_mean",
+  "fmt": "f3",
+  "value": 0.0246116,
+  "rendered": "0.025"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/100/perm_net_p",
+  "fmt": "f3",
+  "value": 0.001996007984031936,
+  "rendered": "0.002"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/100/nm_net",
+  "fmt": "f3",
+  "value": 0.15697151424287856,
+  "rendered": "0.157"
+ },
+ {
+  "where": "text",
+  "path": "nyc/by_radius/500/nm_net",
+  "fmt": "f3",
+  "value": 0.28448804414469653,
+  "rendered": "0.284"
+ },
+ {
+  "where": "text",
+  "path": "nyc/densification_net_nostay/0/0",
+  "fmt": "f3",
+  "value": -0.04769094138543517,
+  "rendered": "\u22120.048"
+ },
+ {
+  "where": "text",
+  "path": "nyc/densification_net_stay/0/0",
+  "fmt": "f3",
+  "value": 0.0359,
+  "rendered": "0.036"
+ },
+ {
+  "where": "text",
+  "path": "nyc/tolerance_net/10/0",
+  "fmt": "f3",
+  "value": 0.1728,
+  "rendered": "0.173"
+ },
+ {
+  "where": "text",
+  "path": "nyc/tolerance_net/50/0",
+  "fmt": "f3",
+  "value": 0.28795,
+  "rendered": "0.288"
+ },
+ {
+  "where": "text",
+  "path": "nyc/tolerance_net/10/3",
+  "fmt": "f3",
+  "value": 0.43085,
+  "rendered": "0.431"
+ },
+ {
+  "where": "text",
+  "path": "nyc/tolerance_net/50/3",
+  "fmt": "f3",
+  "value": 0.4586,
+  "rendered": "0.459"
+ },
+ {
+  "where": "text",
+  "path": "nyc/common/15_500/net_improve",
+  "fmt": "f3",
+  "value": 0.36843033509700174,
+  "rendered": "0.368"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/100/p_improve",
+  "fmt": "pct1",
+  "value": 0.35462962962962963,
+  "rendered": "35.5%"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/500/p_improve",
+  "fmt": "pct1",
+  "value": 0.6731481481481482,
+  "rendered": "67.3%"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/100/net",
+  "fmt": "f3",
+  "value": 0.11611111111111111,
+  "rendered": "0.116"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/100/net_ci",
+  "fmt": "ci3",
+  "value": [
+   0.08605210722477066,
+   0.14041057306619956
+  ],
+  "rendered": "[0.086, 0.140]"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/200/net",
+  "fmt": "f3",
+  "value": 0.26172839506172846,
+  "rendered": "0.262"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/200/net_ci",
+  "fmt": "ci3",
+  "value": [
+   0.2145663105781279,
+   0.28402413777248153
+  ],
+  "rendered": "[0.215, 0.284]"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/300/net",
+  "fmt": "f3",
+  "value": 0.36734567901234566,
+  "rendered": "0.367"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/300/net_ci",
+  "fmt": "ci3",
+  "value": [
+   0.3139486970839044,
+   0.38988481503309447
+  ],
+  "rendered": "[0.314, 0.390]"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/500/net",
+  "fmt": "f3",
+  "value": 0.374320987654321,
+  "rendered": "0.374"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/500/net_ci",
+  "fmt": "ci3",
+  "value": [
+   0.329504461949563,
+   0.4063305488694909
+  ],
+  "rendered": "[0.330, 0.406]"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/100/random_net",
+  "fmt": "f3",
+  "value": 0.010449898832368496,
+  "rendered": "0.010"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/200/random_net",
+  "fmt": "f3",
+  "value": 0.02222046325248379,
+  "rendered": "0.022"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/100/perm_global/p",
+  "fmt": "f3",
+  "value": 0.001996007984031936,
+  "rendered": "0.002"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/500/perm_zone/null_mean",
+  "fmt": "f3",
+  "value": 0.14729592592592594,
+  "rendered": "0.147"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/100/stay_fraction",
+  "fmt": "pct0",
+  "value": 0.38123456790123456,
+  "rendered": "38%"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/100/mean",
+  "fmt": "f3",
+  "value": 0.04141126543209876,
+  "rendered": "0.041"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/100/mean_ci",
+  "fmt": "ci3",
+  "value": [
+   0.02864682600845517,
+   0.054965196744827735
+  ],
+  "rendered": "[0.029, 0.055]"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/300/contrast_minus_nearest_major/point",
+  "fmt": "f3",
+  "value": 0.07890285662791746,
+  "rendered": "0.079"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/300/contrast_minus_nearest_major/ci",
+  "fmt": "ci3",
+  "value": [
+   0.03507702517526386,
+   0.11781199331628953
+  ],
+  "rendered": "[0.035, 0.118]"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/100/contrast_minus_ROAD/point",
+  "fmt": "f3",
+  "value": 0.02043209876543209,
+  "rendered": "0.020"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/200/contrast_minus_ROAD/point",
+  "fmt": "f3",
+  "value": 0.05024691358024702,
+  "rendered": "0.050"
+ },
+ {
+  "where": "text",
+  "path": "singapore/gate2_original/100/net",
+  "fmt": "f3",
+  "value": 0.19119170984455958,
+  "rendered": "0.191"
+ },
+ {
+  "where": "text",
+  "path": "singapore/gate2_original/500/net",
+  "fmt": "f3",
+  "value": 0.4082383419689119,
+  "rendered": "0.408"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/100/net",
+  "fmt": "f3",
+  "value": 0.11611111111111111,
+  "rendered": "0.116"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/500/net",
+  "fmt": "f3",
+  "value": 0.374320987654321,
+  "rendered": "0.374"
+ },
+ {
+  "where": "text",
+  "path": "singapore/common_sample/n_origins",
+  "fmt": "int",
+  "value": 1601,
+  "rendered": "1,601"
+ },
+ {
+  "where": "text",
+  "path": "singapore/common_sample/repaired_minus_gate2/0/point",
+  "fmt": "neg3",
+  "value": -0.09000624609618985,
+  "rendered": "0.090"
+ },
+ {
+  "where": "text",
+  "path": "singapore/pedestrian/pairs",
+  "fmt": "int",
+  "value": 5863,
+  "rendered": "5,863"
+ },
+ {
+  "where": "text",
+  "path": "singapore/human_audit/human_invalid",
+  "fmt": "int",
+  "value": 29,
+  "rendered": "29"
+ },
+ {
+  "where": "text",
+  "path": "singapore/human_audit/n",
+  "fmt": "int",
+  "value": 188,
+  "rendered": "188"
+ },
+ {
+  "where": "text",
+  "path": "singapore/human_audit/devin_invalid",
+  "fmt": "int",
+  "value": 122,
+  "rendered": "122"
+ },
+ {
+  "where": "text",
+  "path": "singapore/human_audit/agree",
+  "fmt": "pct0",
+  "value": 0.4734042553191489,
+  "rendered": "47%"
+ },
+ {
+  "where": "text",
+  "path": "singapore/human_audit/kappa",
+  "fmt": "f2",
+  "value": 0.1266891891891892,
+  "rendered": "0.13"
+ },
+ {
+  "where": "text",
+  "path": "singapore/human_audit/disagree_earlier_stricter",
+  "fmt": "int",
+  "value": 96,
+  "rendered": "96"
+ },
+ {
+  "where": "text",
+  "path": "singapore/human_audit/n_disagree",
+  "fmt": "int",
+  "value": 99,
+  "rendered": "99"
+ },
+ {
+  "where": "text",
+  "path": "singapore/human_audit/repaired_rejects_human_invalid/k",
+  "fmt": "int",
+  "value": 28,
+  "rendered": "28"
+ },
+ {
+  "where": "text",
+  "path": "singapore/human_audit/repaired_rejects_human_invalid/n",
+  "fmt": "int",
+  "value": 29,
+  "rendered": "29"
+ },
+ {
+  "where": "text",
+  "path": "singapore/human_audit/repaired_rejects_human_valid/k",
+  "fmt": "int",
+  "value": 120,
+  "rendered": "120"
+ },
+ {
+  "where": "text",
+  "path": "singapore/human_audit/repaired_rejects_human_valid/n",
+  "fmt": "int",
+  "value": 159,
+  "rendered": "159"
+ },
+ {
+  "where": "text",
+  "path": "singapore/human_audit/estimated_invalid_selected_human",
+  "fmt": "pct1",
+  "value": 0.023112738088428755,
+  "rendered": "2.3%"
+ },
+ {
+  "where": "text",
+  "path": "singapore/gate2_original/100/net",
+  "fmt": "f3",
+  "value": 0.19119170984455958,
+  "rendered": "0.191"
+ },
+ {
+  "where": "text",
+  "path": "singapore/audit_metrics/selected.repaired_rule_rejects_true_invalid/k",
+  "fmt": "int",
+  "value": 45.0,
+  "rendered": "45"
+ },
+ {
+  "where": "text",
+  "path": "singapore/audit_metrics/selected.repaired_rule_rejects_true_invalid/n",
+  "fmt": "int",
+  "value": 45.0,
+  "rendered": "45"
+ },
+ {
+  "where": "text",
+  "path": "nyc/frontier/walk_m_mean/0",
+  "fmt": "int",
+  "value": 51.64378420935079,
+  "rendered": "52"
+ },
+ {
+  "where": "text",
+  "path": "nyc/frontier/walk_m_mean/3",
+  "fmt": "int",
+  "value": 396.8692340424667,
+  "rendered": "397"
+ },
+ {
+  "where": "text",
+  "path": "nyc/frontier/marginal/0",
+  "fmt": "f3",
+  "value": 0.15125,
+  "rendered": "0.151"
+ },
+ {
+  "where": "text",
+  "path": "nyc/frontier/marginal/1",
+  "fmt": "f3",
+  "value": 0.04194999999999999,
+  "rendered": "0.042"
+ },
+ {
+  "where": "text",
+  "path": "nyc/frontier/marginal/2",
+  "fmt": "f3",
+  "value": 0.05990000000000001,
+  "rendered": "0.060"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/100/mean_walk_m",
+  "fmt": "int",
+  "value": 41.76057498374141,
+  "rendered": "42"
+ },
+ {
+  "where": "text",
+  "path": "singapore/by_radius/500/mean_walk_m",
+  "fmt": "int",
+  "value": 354.95878877691973,
+  "rendered": "355"
+ },
+ {
+  "where": "text",
+  "path": "singapore/frontier/marginal_net_per_100m/0",
+  "fmt": "f3",
+  "value": 0.14561728395061735,
+  "rendered": "0.146"
+ },
+ {
+  "where": "text",
+  "path": "singapore/frontier/marginal_net_per_100m/2",
+  "fmt": "f3",
+  "value": 0.00348765432098766,
+  "rendered": "0.003"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/n_origins",
+  "fmt": "int",
+  "value": 2000,
+  "rendered": "2,000"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/n_segments_hail_ok",
+  "fmt": "int",
+  "value": 27887,
+  "rendered": "27,887"
+ },
+ {
+  "where": "table",
+  "path": "nyc/n_attached_primary",
+  "fmt": "int",
+  "value": 2000,
+  "rendered": "2,000"
+ },
+ {
+  "where": "table",
+  "path": "nyc/outcome_cleaning/2016-06/rows_snapped_50m",
+  "fmt": "int",
+  "value": 2482877,
+  "rendered": "2,482,877"
+ },
+ {
+  "where": "table",
+  "path": "singapore/retained_origins_primary",
+  "fmt": "int",
+  "value": 1620,
+  "rendered": "1,620"
+ },
+ {
+  "where": "table",
+  "path": "singapore/support/n_blocks",
+  "fmt": "int",
+  "value": 140,
+  "rendered": "140"
+ },
+ {
+  "where": "table",
+  "path": "singapore/support/n_days",
+  "fmt": "int",
+  "value": 28,
+  "rendered": "28"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/kernel_sigma_m",
+  "fmt": "int",
+  "value": 300,
+  "rendered": "300"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/config/monitor_survey_n",
+  "fmt": "int",
+  "value": 2662,
+  "rendered": "2,662"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/n_origins",
+  "fmt": "int",
+  "value": 2000,
+  "rendered": "2,000"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/seed",
+  "fmt": "int",
+  "value": 42,
+  "rendered": "42"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/attach_tolerance_m",
+  "fmt": "int",
+  "value": 25,
+  "rendered": "25"
+ },
+ {
+  "where": "table",
+  "path": "nyc/primary_tolerance_m",
+  "fmt": "int",
+  "value": 15,
+  "rendered": "15"
+ },
+ {
+  "where": "table",
+  "path": "nyc/densification_m",
+  "fmt": "int",
+  "value": 10,
+  "rendered": "10"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/by_radius/100/k_mean",
+  "fmt": "f1",
+  "value": 13.245792962774095,
+  "rendered": "13.2"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/by_radius/100/theory_k_over_k1",
+  "fmt": "f3",
+  "value": 0.8735929342856398,
+  "rendered": "0.874"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/by_radius/100/self_improve",
+  "fmt": "f3",
+  "value": 0.8388067312595614,
+  "rendered": "0.839"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/by_radius/100/self_improve_ci",
+  "fmt": "ci3",
+  "value": [
+   0.8225395206527282,
+   0.8551249362570117
+  ],
+  "rendered": "[0.823, 0.855]"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/by_radius/100/perm/weekday_17/null_frac",
+  "fmt": "f3",
+  "value": 0.8739377868434471,
+  "rendered": "0.874"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/by_radius/100/perm/weekday_17/emp_p_frac",
+  "fmt": "f3",
+  "value": 1.0,
+  "rendered": "1.000"
+ },
+ {
+  "where": "table",
+  "path": "nyc/k_alt_mean_primary/100",
+  "fmt": "f1",
+  "value": 5.0175,
+  "rendered": "5.0"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/by_radius/200/k_mean",
+  "fmt": "f1",
+  "value": 37.93112116641528,
+  "rendered": "37.9"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/by_radius/200/theory_k_over_k1",
+  "fmt": "f3",
+  "value": 0.9572251504337934,
+  "rendered": "0.957"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/by_radius/200/self_improve",
+  "fmt": "f3",
+  "value": 0.966365007541478,
+  "rendered": "0.966"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/by_radius/200/self_improve_ci",
+  "fmt": "ci3",
+  "value": [
+   0.9586726998491705,
+   0.9738574660633483
+  ],
+  "rendered": "[0.959, 0.974]"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/by_radius/200/perm/weekday_17/null_frac",
+  "fmt": "f3",
+  "value": 0.9572810457516339,
+  "rendered": "0.957"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/by_radius/200/perm/weekday_17/emp_p_frac",
+  "fmt": "f3",
+  "value": 0.029940119760479042,
+  "rendered": "0.030"
+ },
+ {
+  "where": "table",
+  "path": "nyc/k_alt_mean_primary/200",
+  "fmt": "f1",
+  "value": 16.923,
+  "rendered": "16.9"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/by_radius/300/k_mean",
+  "fmt": "f1",
+  "value": 74.74111166750126,
+  "rendered": "74.7"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/by_radius/300/theory_k_over_k1",
+  "fmt": "f3",
+  "value": 0.9789399814968559,
+  "rendered": "0.979"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/by_radius/300/self_improve",
+  "fmt": "f3",
+  "value": 0.98442663995994,
+  "rendered": "0.984"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/by_radius/300/self_improve_ci",
+  "fmt": "ci3",
+  "value": [
+   0.9792188282423635,
+   0.989134952428643
+  ],
+  "rendered": "[0.979, 0.989]"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/by_radius/300/perm/weekday_17/null_frac",
+  "fmt": "f3",
+  "value": 0.9789694541812719,
+  "rendered": "0.979"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/by_radius/300/perm/weekday_17/emp_p_frac",
+  "fmt": "f3",
+  "value": 0.07385229540918163,
+  "rendered": "0.074"
+ },
+ {
+  "where": "table",
+  "path": "nyc/k_alt_mean_primary/300",
+  "fmt": "f1",
+  "value": 36.5365,
+  "rendered": "36.5"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/by_radius/500/k_mean",
+  "fmt": "f1",
+  "value": 181.39419709854928,
+  "rendered": "181.4"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/by_radius/500/theory_k_over_k1",
+  "fmt": "f3",
+  "value": 0.992132486772321,
+  "rendered": "0.992"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/by_radius/500/self_improve",
+  "fmt": "f3",
+  "value": 0.995247623811906,
+  "rendered": "0.995"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/by_radius/500/self_improve_ci",
+  "fmt": "ci3",
+  "value": [
+   0.992496248124062,
+   0.9976488244122061
+  ],
+  "rendered": "[0.992, 0.998]"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/by_radius/500/perm/weekday_17/null_frac",
+  "fmt": "f3",
+  "value": 0.9921400700350175,
+  "rendered": "0.992"
+ },
+ {
+  "where": "table",
+  "path": "tokyo/by_radius/500/perm/weekday_17/emp_p_frac",
+  "fmt": "f3",
+  "value": 0.08582834331337326,
+  "rendered": "0.086"
+ },
+ {
+  "where": "table",
+  "path": "nyc/k_alt_mean_primary/500",
+  "fmt": "f1",
+  "value": 94.942,
+  "rendered": "94.9"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/100/net_improve",
+  "fmt": "f3",
+  "value": 0.17595,
+  "rendered": "0.176"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/100/net_improve_ci",
+  "fmt": "ci3",
+  "value": [
+   0.14829499999999998,
+   0.2019
+  ],
+  "rendered": "[0.148, 0.202]"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/100/random_net",
+  "fmt": "f3",
+  "value": -0.00471120437335687,
+  "rendered": "\u22120.005"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/100/perm_net_mean",
+  "fmt": "f3",
+  "value": -0.003907,
+  "rendered": "\u22120.004"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/100/nm_net",
+  "fmt": "f3",
+  "value": 0.15697151424287856,
+  "rendered": "0.157"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/100/stay_share",
+  "fmt": "f3",
+  "value": 0.28165,
+  "rendered": "0.282"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/100/walk_m_mean",
+  "fmt": "int",
+  "value": 51.64378420935079,
+  "rendered": "52"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/200/net_improve",
+  "fmt": "f3",
+  "value": 0.3272,
+  "rendered": "0.327"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/200/net_improve_ci",
+  "fmt": "ci3",
+  "value": [
+   0.2959,
+   0.35805125
+  ],
+  "rendered": "[0.296, 0.358]"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/200/random_net",
+  "fmt": "f3",
+  "value": 0.0237783044340657,
+  "rendered": "0.024"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/200/perm_net_mean",
+  "fmt": "f3",
+  "value": 0.0246116,
+  "rendered": "0.025"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/200/nm_net",
+  "fmt": "f3",
+  "value": 0.26541871921182264,
+  "rendered": "0.265"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/200/stay_share",
+  "fmt": "f3",
+  "value": 0.0388,
+  "rendered": "0.039"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/200/walk_m_mean",
+  "fmt": "int",
+  "value": 142.76653921586566,
+  "rendered": "143"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/300/net_improve",
+  "fmt": "f3",
+  "value": 0.36915,
+  "rendered": "0.369"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/300/net_improve_ci",
+  "fmt": "ci3",
+  "value": [
+   0.338195,
+   0.39905
+  ],
+  "rendered": "[0.338, 0.399]"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/300/random_net",
+  "fmt": "f3",
+  "value": 0.00683222490338159,
+  "rendered": "0.007"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/300/perm_net_mean",
+  "fmt": "f3",
+  "value": 0.009054600000000001,
+  "rendered": "0.009"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/300/nm_net",
+  "fmt": "f3",
+  "value": 0.26666666666666666,
+  "rendered": "0.267"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/300/stay_share",
+  "fmt": "f3",
+  "value": 0.01305,
+  "rendered": "0.013"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/300/walk_m_mean",
+  "fmt": "int",
+  "value": 230.4351369896886,
+  "rendered": "230"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/500/net_improve",
+  "fmt": "f3",
+  "value": 0.42905,
+  "rendered": "0.429"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/500/net_improve_ci",
+  "fmt": "ci3",
+  "value": [
+   0.3987475,
+   0.45800375
+  ],
+  "rendered": "[0.399, 0.458]"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/500/random_net",
+  "fmt": "f3",
+  "value": 0.003306076293367155,
+  "rendered": "0.003"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/500/perm_net_mean",
+  "fmt": "f3",
+  "value": 0.007993599999999998,
+  "rendered": "0.008"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/500/nm_net",
+  "fmt": "f3",
+  "value": 0.28448804414469653,
+  "rendered": "0.284"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/500/stay_share",
+  "fmt": "f3",
+  "value": 0.0062,
+  "rendered": "0.006"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/500/walk_m_mean",
+  "fmt": "int",
+  "value": 396.8692340424667,
+  "rendered": "397"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/100/net",
+  "fmt": "f3",
+  "value": 0.11611111111111111,
+  "rendered": "0.116"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/100/net_ci",
+  "fmt": "ci3",
+  "value": [
+   0.08605210722477066,
+   0.14041057306619956
+  ],
+  "rendered": "[0.086, 0.140]"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/100/random_net",
+  "fmt": "f3",
+  "value": 0.010449898832368496,
+  "rendered": "0.010"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/100/perm_global/null_mean",
+  "fmt": "f3",
+  "value": 0.009432592592592591,
+  "rendered": "0.009"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/100/nearest_major_net",
+  "fmt": "f3",
+  "value": 0.08329466357308585,
+  "rendered": "0.083"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/100/stay_fraction",
+  "fmt": "f3",
+  "value": 0.38123456790123456,
+  "rendered": "0.381"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/100/mean_walk_m",
+  "fmt": "int",
+  "value": 41.76057498374141,
+  "rendered": "42"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/200/net",
+  "fmt": "f3",
+  "value": 0.26172839506172846,
+  "rendered": "0.262"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/200/net_ci",
+  "fmt": "ci3",
+  "value": [
+   0.2145663105781279,
+   0.28402413777248153
+  ],
+  "rendered": "[0.215, 0.284]"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/200/random_net",
+  "fmt": "f3",
+  "value": 0.02222046325248379,
+  "rendered": "0.022"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/200/perm_global/null_mean",
+  "fmt": "f3",
+  "value": 0.022543456790123456,
+  "rendered": "0.023"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/200/nearest_major_net",
+  "fmt": "f3",
+  "value": 0.2189102564102564,
+  "rendered": "0.219"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/200/stay_fraction",
+  "fmt": "f3",
+  "value": 0.12697530864197532,
+  "rendered": "0.127"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/200/mean_walk_m",
+  "fmt": "int",
+  "value": 120.85135897741331,
+  "rendered": "121"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/300/net",
+  "fmt": "f3",
+  "value": 0.36734567901234566,
+  "rendered": "0.367"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/300/net_ci",
+  "fmt": "ci3",
+  "value": [
+   0.3139486970839044,
+   0.38988481503309447
+  ],
+  "rendered": "[0.314, 0.390]"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/300/random_net",
+  "fmt": "f3",
+  "value": 0.02017686671215006,
+  "rendered": "0.020"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/300/perm_global/null_mean",
+  "fmt": "f3",
+  "value": 0.020584938271604937,
+  "rendered": "0.021"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/300/nearest_major_net",
+  "fmt": "f3",
+  "value": 0.2884428223844282,
+  "rendered": "0.288"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/300/stay_fraction",
+  "fmt": "f3",
+  "value": 0.05401234567901234,
+  "rendered": "0.054"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/300/mean_walk_m",
+  "fmt": "int",
+  "value": 198.6996638279024,
+  "rendered": "199"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/500/net",
+  "fmt": "f3",
+  "value": 0.374320987654321,
+  "rendered": "0.374"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/500/net_ci",
+  "fmt": "ci3",
+  "value": [
+   0.329504461949563,
+   0.4063305488694909
+  ],
+  "rendered": "[0.330, 0.406]"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/500/random_net",
+  "fmt": "f3",
+  "value": 0.020186119209836057,
+  "rendered": "0.020"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/500/perm_global/null_mean",
+  "fmt": "f3",
+  "value": 0.018723827160493825,
+  "rendered": "0.019"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/500/nearest_major_net",
+  "fmt": "f3",
+  "value": 0.2800858369098712,
+  "rendered": "0.280"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/500/stay_fraction",
+  "fmt": "f3",
+  "value": 0.01962962962962963,
+  "rendered": "0.020"
+ },
+ {
+  "where": "table",
+  "path": "singapore/by_radius/500/mean_walk_m",
+  "fmt": "int",
+  "value": 354.95878877691973,
+  "rendered": "355"
+ },
+ {
+  "where": "table",
+  "path": "nyc/by_radius/100/perm_net_p",
+  "fmt": "f3",
+  "value": 0.001996007984031936,
+  "rendered": "0.002"
+ }
+]

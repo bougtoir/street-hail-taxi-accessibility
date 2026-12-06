@@ -1,0 +1,1697 @@
+{
+ "n_cases": 188,
+ "cases": [
+  {
+   "display_order": 1,
+   "case_label": "Case 001",
+   "panels": {
+    "local": "case_001_local.png",
+    "context": "case_001_context.png"
+   },
+   "artifact_revision": "ccf51a7663a84833"
+  },
+  {
+   "display_order": 2,
+   "case_label": "Case 002",
+   "panels": {
+    "local": "case_002_local.png",
+    "context": "case_002_context.png"
+   },
+   "artifact_revision": "308a0f2099e59779"
+  },
+  {
+   "display_order": 3,
+   "case_label": "Case 003",
+   "panels": {
+    "local": "case_003_local.png",
+    "context": "case_003_context.png"
+   },
+   "artifact_revision": "622c9388a5bf85df"
+  },
+  {
+   "display_order": 4,
+   "case_label": "Case 004",
+   "panels": {
+    "local": "case_004_local.png",
+    "context": "case_004_context.png"
+   },
+   "artifact_revision": "f51b65f505086508"
+  },
+  {
+   "display_order": 5,
+   "case_label": "Case 005",
+   "panels": {
+    "local": "case_005_local.png",
+    "context": "case_005_context.png"
+   },
+   "artifact_revision": "d83096e6fdda0b1c"
+  },
+  {
+   "display_order": 6,
+   "case_label": "Case 006",
+   "panels": {
+    "local": "case_006_local.png",
+    "context": "case_006_context.png"
+   },
+   "artifact_revision": "aec047de50e8c541"
+  },
+  {
+   "display_order": 7,
+   "case_label": "Case 007",
+   "panels": {
+    "local": "case_007_local.png",
+    "context": "case_007_context.png"
+   },
+   "artifact_revision": "81340a69d25237af"
+  },
+  {
+   "display_order": 8,
+   "case_label": "Case 008",
+   "panels": {
+    "local": "case_008_local.png",
+    "context": "case_008_context.png"
+   },
+   "artifact_revision": "0621fbe18d6791b7"
+  },
+  {
+   "display_order": 9,
+   "case_label": "Case 009",
+   "panels": {
+    "local": "case_009_local.png",
+    "context": "case_009_context.png"
+   },
+   "artifact_revision": "682cb2b5a5d74173"
+  },
+  {
+   "display_order": 10,
+   "case_label": "Case 010",
+   "panels": {
+    "local": "case_010_local.png",
+    "context": "case_010_context.png"
+   },
+   "artifact_revision": "f3d1e54bbf33e7ba"
+  },
+  {
+   "display_order": 11,
+   "case_label": "Case 011",
+   "panels": {
+    "local": "case_011_local.png",
+    "context": "case_011_context.png"
+   },
+   "artifact_revision": "77c0e26603d5bf9f"
+  },
+  {
+   "display_order": 12,
+   "case_label": "Case 012",
+   "panels": {
+    "local": "case_012_local.png",
+    "context": "case_012_context.png"
+   },
+   "artifact_revision": "d6d31db1b7cb4aa8"
+  },
+  {
+   "display_order": 13,
+   "case_label": "Case 013",
+   "panels": {
+    "local": "case_013_local.png",
+    "context": "case_013_context.png"
+   },
+   "artifact_revision": "69434186792902c4"
+  },
+  {
+   "display_order": 14,
+   "case_label": "Case 014",
+   "panels": {
+    "local": "case_014_local.png",
+    "context": "case_014_context.png"
+   },
+   "artifact_revision": "00916f45918970ab"
+  },
+  {
+   "display_order": 15,
+   "case_label": "Case 015",
+   "panels": {
+    "local": "case_015_local.png",
+    "context": "case_015_context.png"
+   },
+   "artifact_revision": "6e80edd67765210b"
+  },
+  {
+   "display_order": 16,
+   "case_label": "Case 016",
+   "panels": {
+    "local": "case_016_local.png",
+    "context": "case_016_context.png"
+   },
+   "artifact_revision": "caf4f222be9f0f7a"
+  },
+  {
+   "display_order": 17,
+   "case_label": "Case 017",
+   "panels": {
+    "local": "case_017_local.png",
+    "context": "case_017_context.png"
+   },
+   "artifact_revision": "29c67dfd71fe3dd0"
+  },
+  {
+   "display_order": 18,
+   "case_label": "Case 018",
+   "panels": {
+    "local": "case_018_local.png",
+    "context": "case_018_context.png"
+   },
+   "artifact_revision": "700718da014fb12e"
+  },
+  {
+   "display_order": 19,
+   "case_label": "Case 019",
+   "panels": {
+    "local": "case_019_local.png",
+    "context": "case_019_context.png"
+   },
+   "artifact_revision": "de1be5ddc91f4009"
+  },
+  {
+   "display_order": 20,
+   "case_label": "Case 020",
+   "panels": {
+    "local": "case_020_local.png",
+    "context": "case_020_context.png"
+   },
+   "artifact_revision": "1fcdee401102b1cd"
+  },
+  {
+   "display_order": 21,
+   "case_label": "Case 021",
+   "panels": {
+    "local": "case_021_local.png",
+    "context": "case_021_context.png"
+   },
+   "artifact_revision": "2d3d95afd48cc635"
+  },
+  {
+   "display_order": 22,
+   "case_label": "Case 022",
+   "panels": {
+    "local": "case_022_local.png",
+    "context": "case_022_context.png"
+   },
+   "artifact_revision": "52b6b8686df3c0f0"
+  },
+  {
+   "display_order": 23,
+   "case_label": "Case 023",
+   "panels": {
+    "local": "case_023_local.png",
+    "context": "case_023_context.png"
+   },
+   "artifact_revision": "1eb9d3fe0bfea36a"
+  },
+  {
+   "display_order": 24,
+   "case_label": "Case 024",
+   "panels": {
+    "local": "case_024_local.png",
+    "context": "case_024_context.png"
+   },
+   "artifact_revision": "99af7eea072fdca3"
+  },
+  {
+   "display_order": 25,
+   "case_label": "Case 025",
+   "panels": {
+    "local": "case_025_local.png",
+    "context": "case_025_context.png"
+   },
+   "artifact_revision": "6eb315027d9a7762"
+  },
+  {
+   "display_order": 26,
+   "case_label": "Case 026",
+   "panels": {
+    "local": "case_026_local.png",
+    "context": "case_026_context.png"
+   },
+   "artifact_revision": "abd96552ba300dff"
+  },
+  {
+   "display_order": 27,
+   "case_label": "Case 027",
+   "panels": {
+    "local": "case_027_local.png",
+    "context": "case_027_context.png"
+   },
+   "artifact_revision": "dcb9bb6c4e4a9405"
+  },
+  {
+   "display_order": 28,
+   "case_label": "Case 028",
+   "panels": {
+    "local": "case_028_local.png",
+    "context": "case_028_context.png"
+   },
+   "artifact_revision": "406bfb7d6f3bb8f6"
+  },
+  {
+   "display_order": 29,
+   "case_label": "Case 029",
+   "panels": {
+    "local": "case_029_local.png",
+    "context": "case_029_context.png"
+   },
+   "artifact_revision": "b5dd3741ac8a09c1"
+  },
+  {
+   "display_order": 30,
+   "case_label": "Case 030",
+   "panels": {
+    "local": "case_030_local.png",
+    "context": "case_030_context.png"
+   },
+   "artifact_revision": "4152a8286d4c451e"
+  },
+  {
+   "display_order": 31,
+   "case_label": "Case 031",
+   "panels": {
+    "local": "case_031_local.png",
+    "context": "case_031_context.png"
+   },
+   "artifact_revision": "d8af8b94c32f0a3e"
+  },
+  {
+   "display_order": 32,
+   "case_label": "Case 032",
+   "panels": {
+    "local": "case_032_local.png",
+    "context": "case_032_context.png"
+   },
+   "artifact_revision": "087245e294f7a335"
+  },
+  {
+   "display_order": 33,
+   "case_label": "Case 033",
+   "panels": {
+    "local": "case_033_local.png",
+    "context": "case_033_context.png"
+   },
+   "artifact_revision": "127698399653ad9d"
+  },
+  {
+   "display_order": 34,
+   "case_label": "Case 034",
+   "panels": {
+    "local": "case_034_local.png",
+    "context": "case_034_context.png"
+   },
+   "artifact_revision": "b6e32071590d39be"
+  },
+  {
+   "display_order": 35,
+   "case_label": "Case 035",
+   "panels": {
+    "local": "case_035_local.png",
+    "context": "case_035_context.png"
+   },
+   "artifact_revision": "4c5d044bd979ca67"
+  },
+  {
+   "display_order": 36,
+   "case_label": "Case 036",
+   "panels": {
+    "local": "case_036_local.png",
+    "context": "case_036_context.png"
+   },
+   "artifact_revision": "395d51a3889b32d7"
+  },
+  {
+   "display_order": 37,
+   "case_label": "Case 037",
+   "panels": {
+    "local": "case_037_local.png",
+    "context": "case_037_context.png"
+   },
+   "artifact_revision": "ca945f866b299b20"
+  },
+  {
+   "display_order": 38,
+   "case_label": "Case 038",
+   "panels": {
+    "local": "case_038_local.png",
+    "context": "case_038_context.png"
+   },
+   "artifact_revision": "150f1880d02a0199"
+  },
+  {
+   "display_order": 39,
+   "case_label": "Case 039",
+   "panels": {
+    "local": "case_039_local.png",
+    "context": "case_039_context.png"
+   },
+   "artifact_revision": "3b686950d40cb409"
+  },
+  {
+   "display_order": 40,
+   "case_label": "Case 040",
+   "panels": {
+    "local": "case_040_local.png",
+    "context": "case_040_context.png"
+   },
+   "artifact_revision": "41f52f688a80a6c2"
+  },
+  {
+   "display_order": 41,
+   "case_label": "Case 041",
+   "panels": {
+    "local": "case_041_local.png",
+    "context": "case_041_context.png"
+   },
+   "artifact_revision": "d83d72eb79dcea46"
+  },
+  {
+   "display_order": 42,
+   "case_label": "Case 042",
+   "panels": {
+    "local": "case_042_local.png",
+    "context": "case_042_context.png"
+   },
+   "artifact_revision": "5611db385f2f795f"
+  },
+  {
+   "display_order": 43,
+   "case_label": "Case 043",
+   "panels": {
+    "local": "case_043_local.png",
+    "context": "case_043_context.png"
+   },
+   "artifact_revision": "25ebc9dd36a69e97"
+  },
+  {
+   "display_order": 44,
+   "case_label": "Case 044",
+   "panels": {
+    "local": "case_044_local.png",
+    "context": "case_044_context.png"
+   },
+   "artifact_revision": "f4bb75ef9d25db3b"
+  },
+  {
+   "display_order": 45,
+   "case_label": "Case 045",
+   "panels": {
+    "local": "case_045_local.png",
+    "context": "case_045_context.png"
+   },
+   "artifact_revision": "ad2fa2b089f8a0a2"
+  },
+  {
+   "display_order": 46,
+   "case_label": "Case 046",
+   "panels": {
+    "local": "case_046_local.png",
+    "context": "case_046_context.png"
+   },
+   "artifact_revision": "9f5ba8feb4353eee"
+  },
+  {
+   "display_order": 47,
+   "case_label": "Case 047",
+   "panels": {
+    "local": "case_047_local.png",
+    "context": "case_047_context.png"
+   },
+   "artifact_revision": "de3e51a7b12f0743"
+  },
+  {
+   "display_order": 48,
+   "case_label": "Case 048",
+   "panels": {
+    "local": "case_048_local.png",
+    "context": "case_048_context.png"
+   },
+   "artifact_revision": "8e4e47d99c7d1465"
+  },
+  {
+   "display_order": 49,
+   "case_label": "Case 049",
+   "panels": {
+    "local": "case_049_local.png",
+    "context": "case_049_context.png"
+   },
+   "artifact_revision": "1a0353adbbbd1d4f"
+  },
+  {
+   "display_order": 50,
+   "case_label": "Case 050",
+   "panels": {
+    "local": "case_050_local.png",
+    "context": "case_050_context.png"
+   },
+   "artifact_revision": "a22b459e6a169158"
+  },
+  {
+   "display_order": 51,
+   "case_label": "Case 051",
+   "panels": {
+    "local": "case_051_local.png",
+    "context": "case_051_context.png"
+   },
+   "artifact_revision": "02175689c9a884dd"
+  },
+  {
+   "display_order": 52,
+   "case_label": "Case 052",
+   "panels": {
+    "local": "case_052_local.png",
+    "context": "case_052_context.png"
+   },
+   "artifact_revision": "6fab83ac9eb77865"
+  },
+  {
+   "display_order": 53,
+   "case_label": "Case 053",
+   "panels": {
+    "local": "case_053_local.png",
+    "context": "case_053_context.png"
+   },
+   "artifact_revision": "900c4309d1d841d5"
+  },
+  {
+   "display_order": 54,
+   "case_label": "Case 054",
+   "panels": {
+    "local": "case_054_local.png",
+    "context": "case_054_context.png"
+   },
+   "artifact_revision": "4d603cad1c8ef7df"
+  },
+  {
+   "display_order": 55,
+   "case_label": "Case 055",
+   "panels": {
+    "local": "case_055_local.png",
+    "context": "case_055_context.png"
+   },
+   "artifact_revision": "1e5528c61192f13c"
+  },
+  {
+   "display_order": 56,
+   "case_label": "Case 056",
+   "panels": {
+    "local": "case_056_local.png",
+    "context": "case_056_context.png"
+   },
+   "artifact_revision": "81be2d82e4ed814c"
+  },
+  {
+   "display_order": 57,
+   "case_label": "Case 057",
+   "panels": {
+    "local": "case_057_local.png",
+    "context": "case_057_context.png"
+   },
+   "artifact_revision": "44b03e0fac184c05"
+  },
+  {
+   "display_order": 58,
+   "case_label": "Case 058",
+   "panels": {
+    "local": "case_058_local.png",
+    "context": "case_058_context.png"
+   },
+   "artifact_revision": "0c8bfa77d12328e6"
+  },
+  {
+   "display_order": 59,
+   "case_label": "Case 059",
+   "panels": {
+    "local": "case_059_local.png",
+    "context": "case_059_context.png"
+   },
+   "artifact_revision": "ad9336f0d1d4eb8b"
+  },
+  {
+   "display_order": 60,
+   "case_label": "Case 060",
+   "panels": {
+    "local": "case_060_local.png",
+    "context": "case_060_context.png"
+   },
+   "artifact_revision": "84de456103387805"
+  },
+  {
+   "display_order": 61,
+   "case_label": "Case 061",
+   "panels": {
+    "local": "case_061_local.png",
+    "context": "case_061_context.png"
+   },
+   "artifact_revision": "c33fb0ca2ecd6d89"
+  },
+  {
+   "display_order": 62,
+   "case_label": "Case 062",
+   "panels": {
+    "local": "case_062_local.png",
+    "context": "case_062_context.png"
+   },
+   "artifact_revision": "86ba429d2b6679c2"
+  },
+  {
+   "display_order": 63,
+   "case_label": "Case 063",
+   "panels": {
+    "local": "case_063_local.png",
+    "context": "case_063_context.png"
+   },
+   "artifact_revision": "59afc51a413afc2e"
+  },
+  {
+   "display_order": 64,
+   "case_label": "Case 064",
+   "panels": {
+    "local": "case_064_local.png",
+    "context": "case_064_context.png"
+   },
+   "artifact_revision": "ed02ea40c899a533"
+  },
+  {
+   "display_order": 65,
+   "case_label": "Case 065",
+   "panels": {
+    "local": "case_065_local.png",
+    "context": "case_065_context.png"
+   },
+   "artifact_revision": "843e8f349ce6d9a4"
+  },
+  {
+   "display_order": 66,
+   "case_label": "Case 066",
+   "panels": {
+    "local": "case_066_local.png",
+    "context": "case_066_context.png"
+   },
+   "artifact_revision": "dafb06af5fc76a69"
+  },
+  {
+   "display_order": 67,
+   "case_label": "Case 067",
+   "panels": {
+    "local": "case_067_local.png",
+    "context": "case_067_context.png"
+   },
+   "artifact_revision": "f9c45e08e84c0fd0"
+  },
+  {
+   "display_order": 68,
+   "case_label": "Case 068",
+   "panels": {
+    "local": "case_068_local.png",
+    "context": "case_068_context.png"
+   },
+   "artifact_revision": "2925477914247664"
+  },
+  {
+   "display_order": 69,
+   "case_label": "Case 069",
+   "panels": {
+    "local": "case_069_local.png",
+    "context": "case_069_context.png"
+   },
+   "artifact_revision": "0a76de7475ecec27"
+  },
+  {
+   "display_order": 70,
+   "case_label": "Case 070",
+   "panels": {
+    "local": "case_070_local.png",
+    "context": "case_070_context.png"
+   },
+   "artifact_revision": "d44a0ff2ffa95864"
+  },
+  {
+   "display_order": 71,
+   "case_label": "Case 071",
+   "panels": {
+    "local": "case_071_local.png",
+    "context": "case_071_context.png"
+   },
+   "artifact_revision": "8f7efb8abeb57918"
+  },
+  {
+   "display_order": 72,
+   "case_label": "Case 072",
+   "panels": {
+    "local": "case_072_local.png",
+    "context": "case_072_context.png"
+   },
+   "artifact_revision": "9e838ab9884a2e41"
+  },
+  {
+   "display_order": 73,
+   "case_label": "Case 073",
+   "panels": {
+    "local": "case_073_local.png",
+    "context": "case_073_context.png"
+   },
+   "artifact_revision": "f973e953581c9684"
+  },
+  {
+   "display_order": 74,
+   "case_label": "Case 074",
+   "panels": {
+    "local": "case_074_local.png",
+    "context": "case_074_context.png"
+   },
+   "artifact_revision": "5950849647630ebc"
+  },
+  {
+   "display_order": 75,
+   "case_label": "Case 075",
+   "panels": {
+    "local": "case_075_local.png",
+    "context": "case_075_context.png"
+   },
+   "artifact_revision": "5df4bb67408dc45c"
+  },
+  {
+   "display_order": 76,
+   "case_label": "Case 076",
+   "panels": {
+    "local": "case_076_local.png",
+    "context": "case_076_context.png"
+   },
+   "artifact_revision": "d24fde57bafe0f8b"
+  },
+  {
+   "display_order": 77,
+   "case_label": "Case 077",
+   "panels": {
+    "local": "case_077_local.png",
+    "context": "case_077_context.png"
+   },
+   "artifact_revision": "23de9ace66751800"
+  },
+  {
+   "display_order": 78,
+   "case_label": "Case 078",
+   "panels": {
+    "local": "case_078_local.png",
+    "context": "case_078_context.png"
+   },
+   "artifact_revision": "4a72b4741867ea90"
+  },
+  {
+   "display_order": 79,
+   "case_label": "Case 079",
+   "panels": {
+    "local": "case_079_local.png",
+    "context": "case_079_context.png"
+   },
+   "artifact_revision": "9e02c67acf270686"
+  },
+  {
+   "display_order": 80,
+   "case_label": "Case 080",
+   "panels": {
+    "local": "case_080_local.png",
+    "context": "case_080_context.png"
+   },
+   "artifact_revision": "9fa42cb32c486cf3"
+  },
+  {
+   "display_order": 81,
+   "case_label": "Case 081",
+   "panels": {
+    "local": "case_081_local.png",
+    "context": "case_081_context.png"
+   },
+   "artifact_revision": "fea1bc6ddaf06f18"
+  },
+  {
+   "display_order": 82,
+   "case_label": "Case 082",
+   "panels": {
+    "local": "case_082_local.png",
+    "context": "case_082_context.png"
+   },
+   "artifact_revision": "301565fd8b9069b4"
+  },
+  {
+   "display_order": 83,
+   "case_label": "Case 083",
+   "panels": {
+    "local": "case_083_local.png",
+    "context": "case_083_context.png"
+   },
+   "artifact_revision": "86186cff19fe0037"
+  },
+  {
+   "display_order": 84,
+   "case_label": "Case 084",
+   "panels": {
+    "local": "case_084_local.png",
+    "context": "case_084_context.png"
+   },
+   "artifact_revision": "4ee384bc52bb8210"
+  },
+  {
+   "display_order": 85,
+   "case_label": "Case 085",
+   "panels": {
+    "local": "case_085_local.png",
+    "context": "case_085_context.png"
+   },
+   "artifact_revision": "ba5baec835007c25"
+  },
+  {
+   "display_order": 86,
+   "case_label": "Case 086",
+   "panels": {
+    "local": "case_086_local.png",
+    "context": "case_086_context.png"
+   },
+   "artifact_revision": "5cbc9fe2edbf29cc"
+  },
+  {
+   "display_order": 87,
+   "case_label": "Case 087",
+   "panels": {
+    "local": "case_087_local.png",
+    "context": "case_087_context.png"
+   },
+   "artifact_revision": "41fb9dd297f1db0a"
+  },
+  {
+   "display_order": 88,
+   "case_label": "Case 088",
+   "panels": {
+    "local": "case_088_local.png",
+    "context": "case_088_context.png"
+   },
+   "artifact_revision": "4ce8e7ea9c5ce116"
+  },
+  {
+   "display_order": 89,
+   "case_label": "Case 089",
+   "panels": {
+    "local": "case_089_local.png",
+    "context": "case_089_context.png"
+   },
+   "artifact_revision": "da821d70ffc237f7"
+  },
+  {
+   "display_order": 90,
+   "case_label": "Case 090",
+   "panels": {
+    "local": "case_090_local.png",
+    "context": "case_090_context.png"
+   },
+   "artifact_revision": "d9be77c0f944734c"
+  },
+  {
+   "display_order": 91,
+   "case_label": "Case 091",
+   "panels": {
+    "local": "case_091_local.png",
+    "context": "case_091_context.png"
+   },
+   "artifact_revision": "23fb3fd06a028f49"
+  },
+  {
+   "display_order": 92,
+   "case_label": "Case 092",
+   "panels": {
+    "local": "case_092_local.png",
+    "context": "case_092_context.png"
+   },
+   "artifact_revision": "0256f9a68ae174ab"
+  },
+  {
+   "display_order": 93,
+   "case_label": "Case 093",
+   "panels": {
+    "local": "case_093_local.png",
+    "context": "case_093_context.png"
+   },
+   "artifact_revision": "5cd3485feb16c804"
+  },
+  {
+   "display_order": 94,
+   "case_label": "Case 094",
+   "panels": {
+    "local": "case_094_local.png",
+    "context": "case_094_context.png"
+   },
+   "artifact_revision": "0be9ae9c3face1a8"
+  },
+  {
+   "display_order": 95,
+   "case_label": "Case 095",
+   "panels": {
+    "local": "case_095_local.png",
+    "context": "case_095_context.png"
+   },
+   "artifact_revision": "f97c31acc595a79e"
+  },
+  {
+   "display_order": 96,
+   "case_label": "Case 096",
+   "panels": {
+    "local": "case_096_local.png",
+    "context": "case_096_context.png"
+   },
+   "artifact_revision": "1fdff49fbb36bff3"
+  },
+  {
+   "display_order": 97,
+   "case_label": "Case 097",
+   "panels": {
+    "local": "case_097_local.png",
+    "context": "case_097_context.png"
+   },
+   "artifact_revision": "93dd5f38b0406eb5"
+  },
+  {
+   "display_order": 98,
+   "case_label": "Case 098",
+   "panels": {
+    "local": "case_098_local.png",
+    "context": "case_098_context.png"
+   },
+   "artifact_revision": "203e709234d7ee5f"
+  },
+  {
+   "display_order": 99,
+   "case_label": "Case 099",
+   "panels": {
+    "local": "case_099_local.png",
+    "context": "case_099_context.png"
+   },
+   "artifact_revision": "7a08a022d5bc017a"
+  },
+  {
+   "display_order": 100,
+   "case_label": "Case 100",
+   "panels": {
+    "local": "case_100_local.png",
+    "context": "case_100_context.png"
+   },
+   "artifact_revision": "778c8b5b212c53f6"
+  },
+  {
+   "display_order": 101,
+   "case_label": "Case 101",
+   "panels": {
+    "local": "case_101_local.png",
+    "context": "case_101_context.png"
+   },
+   "artifact_revision": "704bab3ff4119b6d"
+  },
+  {
+   "display_order": 102,
+   "case_label": "Case 102",
+   "panels": {
+    "local": "case_102_local.png",
+    "context": "case_102_context.png"
+   },
+   "artifact_revision": "6b1c86f23f13c613"
+  },
+  {
+   "display_order": 103,
+   "case_label": "Case 103",
+   "panels": {
+    "local": "case_103_local.png",
+    "context": "case_103_context.png"
+   },
+   "artifact_revision": "3327f3dea0db6d71"
+  },
+  {
+   "display_order": 104,
+   "case_label": "Case 104",
+   "panels": {
+    "local": "case_104_local.png",
+    "context": "case_104_context.png"
+   },
+   "artifact_revision": "63cf1bb81add175a"
+  },
+  {
+   "display_order": 105,
+   "case_label": "Case 105",
+   "panels": {
+    "local": "case_105_local.png",
+    "context": "case_105_context.png"
+   },
+   "artifact_revision": "f5a2dfab7241c9c7"
+  },
+  {
+   "display_order": 106,
+   "case_label": "Case 106",
+   "panels": {
+    "local": "case_106_local.png",
+    "context": "case_106_context.png"
+   },
+   "artifact_revision": "9a9aaa6d10549b94"
+  },
+  {
+   "display_order": 107,
+   "case_label": "Case 107",
+   "panels": {
+    "local": "case_107_local.png",
+    "context": "case_107_context.png"
+   },
+   "artifact_revision": "c96cfed54b629af0"
+  },
+  {
+   "display_order": 108,
+   "case_label": "Case 108",
+   "panels": {
+    "local": "case_108_local.png",
+    "context": "case_108_context.png"
+   },
+   "artifact_revision": "42d1f5516c81be14"
+  },
+  {
+   "display_order": 109,
+   "case_label": "Case 109",
+   "panels": {
+    "local": "case_109_local.png",
+    "context": "case_109_context.png"
+   },
+   "artifact_revision": "65c332d8827bc292"
+  },
+  {
+   "display_order": 110,
+   "case_label": "Case 110",
+   "panels": {
+    "local": "case_110_local.png",
+    "context": "case_110_context.png"
+   },
+   "artifact_revision": "29df774737d1aced"
+  },
+  {
+   "display_order": 111,
+   "case_label": "Case 111",
+   "panels": {
+    "local": "case_111_local.png",
+    "context": "case_111_context.png"
+   },
+   "artifact_revision": "fa9d766dca15864e"
+  },
+  {
+   "display_order": 112,
+   "case_label": "Case 112",
+   "panels": {
+    "local": "case_112_local.png",
+    "context": "case_112_context.png"
+   },
+   "artifact_revision": "c737957160e7f31b"
+  },
+  {
+   "display_order": 113,
+   "case_label": "Case 113",
+   "panels": {
+    "local": "case_113_local.png",
+    "context": "case_113_context.png"
+   },
+   "artifact_revision": "adb707740d2342eb"
+  },
+  {
+   "display_order": 114,
+   "case_label": "Case 114",
+   "panels": {
+    "local": "case_114_local.png",
+    "context": "case_114_context.png"
+   },
+   "artifact_revision": "955e2c148df815b2"
+  },
+  {
+   "display_order": 115,
+   "case_label": "Case 115",
+   "panels": {
+    "local": "case_115_local.png",
+    "context": "case_115_context.png"
+   },
+   "artifact_revision": "cb44ebd5636f8254"
+  },
+  {
+   "display_order": 116,
+   "case_label": "Case 116",
+   "panels": {
+    "local": "case_116_local.png",
+    "context": "case_116_context.png"
+   },
+   "artifact_revision": "46a70c92fe74d1a2"
+  },
+  {
+   "display_order": 117,
+   "case_label": "Case 117",
+   "panels": {
+    "local": "case_117_local.png",
+    "context": "case_117_context.png"
+   },
+   "artifact_revision": "4f89c1351efce53b"
+  },
+  {
+   "display_order": 118,
+   "case_label": "Case 118",
+   "panels": {
+    "local": "case_118_local.png",
+    "context": "case_118_context.png"
+   },
+   "artifact_revision": "8405ead7b5d7facd"
+  },
+  {
+   "display_order": 119,
+   "case_label": "Case 119",
+   "panels": {
+    "local": "case_119_local.png",
+    "context": "case_119_context.png"
+   },
+   "artifact_revision": "ac89ef4b156a0634"
+  },
+  {
+   "display_order": 120,
+   "case_label": "Case 120",
+   "panels": {
+    "local": "case_120_local.png",
+    "context": "case_120_context.png"
+   },
+   "artifact_revision": "faf5e383cf0f95c0"
+  },
+  {
+   "display_order": 121,
+   "case_label": "Case 121",
+   "panels": {
+    "local": "case_121_local.png",
+    "context": "case_121_context.png"
+   },
+   "artifact_revision": "c80e16a246090450"
+  },
+  {
+   "display_order": 122,
+   "case_label": "Case 122",
+   "panels": {
+    "local": "case_122_local.png",
+    "context": "case_122_context.png"
+   },
+   "artifact_revision": "6eaff0221e6db4d6"
+  },
+  {
+   "display_order": 123,
+   "case_label": "Case 123",
+   "panels": {
+    "local": "case_123_local.png",
+    "context": "case_123_context.png"
+   },
+   "artifact_revision": "295f5273c15bfa3d"
+  },
+  {
+   "display_order": 124,
+   "case_label": "Case 124",
+   "panels": {
+    "local": "case_124_local.png",
+    "context": "case_124_context.png"
+   },
+   "artifact_revision": "6a7e064f1e697190"
+  },
+  {
+   "display_order": 125,
+   "case_label": "Case 125",
+   "panels": {
+    "local": "case_125_local.png",
+    "context": "case_125_context.png"
+   },
+   "artifact_revision": "12ad80f15bbe7c4b"
+  },
+  {
+   "display_order": 126,
+   "case_label": "Case 126",
+   "panels": {
+    "local": "case_126_local.png",
+    "context": "case_126_context.png"
+   },
+   "artifact_revision": "c6af7bfa08cc8f75"
+  },
+  {
+   "display_order": 127,
+   "case_label": "Case 127",
+   "panels": {
+    "local": "case_127_local.png",
+    "context": "case_127_context.png"
+   },
+   "artifact_revision": "74ee2216599f7d82"
+  },
+  {
+   "display_order": 128,
+   "case_label": "Case 128",
+   "panels": {
+    "local": "case_128_local.png",
+    "context": "case_128_context.png"
+   },
+   "artifact_revision": "5672478118d8ce2a"
+  },
+  {
+   "display_order": 129,
+   "case_label": "Case 129",
+   "panels": {
+    "local": "case_129_local.png",
+    "context": "case_129_context.png"
+   },
+   "artifact_revision": "92d44b0c062c152b"
+  },
+  {
+   "display_order": 130,
+   "case_label": "Case 130",
+   "panels": {
+    "local": "case_130_local.png",
+    "context": "case_130_context.png"
+   },
+   "artifact_revision": "b04de0c591efb73c"
+  },
+  {
+   "display_order": 131,
+   "case_label": "Case 131",
+   "panels": {
+    "local": "case_131_local.png",
+    "context": "case_131_context.png"
+   },
+   "artifact_revision": "04cc3f843fee9d38"
+  },
+  {
+   "display_order": 132,
+   "case_label": "Case 132",
+   "panels": {
+    "local": "case_132_local.png",
+    "context": "case_132_context.png"
+   },
+   "artifact_revision": "2cddd60f60b63bd0"
+  },
+  {
+   "display_order": 133,
+   "case_label": "Case 133",
+   "panels": {
+    "local": "case_133_local.png",
+    "context": "case_133_context.png"
+   },
+   "artifact_revision": "b8e6ef90b9709357"
+  },
+  {
+   "display_order": 134,
+   "case_label": "Case 134",
+   "panels": {
+    "local": "case_134_local.png",
+    "context": "case_134_context.png"
+   },
+   "artifact_revision": "e83b03892049d583"
+  },
+  {
+   "display_order": 135,
+   "case_label": "Case 135",
+   "panels": {
+    "local": "case_135_local.png",
+    "context": "case_135_context.png"
+   },
+   "artifact_revision": "d7f41d19c5a9e3cf"
+  },
+  {
+   "display_order": 136,
+   "case_label": "Case 136",
+   "panels": {
+    "local": "case_136_local.png",
+    "context": "case_136_context.png"
+   },
+   "artifact_revision": "462f421bc3b18034"
+  },
+  {
+   "display_order": 137,
+   "case_label": "Case 137",
+   "panels": {
+    "local": "case_137_local.png",
+    "context": "case_137_context.png"
+   },
+   "artifact_revision": "49b5bdaccff1180d"
+  },
+  {
+   "display_order": 138,
+   "case_label": "Case 138",
+   "panels": {
+    "local": "case_138_local.png",
+    "context": "case_138_context.png"
+   },
+   "artifact_revision": "048b24a5a04b7441"
+  },
+  {
+   "display_order": 139,
+   "case_label": "Case 139",
+   "panels": {
+    "local": "case_139_local.png",
+    "context": "case_139_context.png"
+   },
+   "artifact_revision": "b05b9310697828da"
+  },
+  {
+   "display_order": 140,
+   "case_label": "Case 140",
+   "panels": {
+    "local": "case_140_local.png",
+    "context": "case_140_context.png"
+   },
+   "artifact_revision": "98a050abcd97075d"
+  },
+  {
+   "display_order": 141,
+   "case_label": "Case 141",
+   "panels": {
+    "local": "case_141_local.png",
+    "context": "case_141_context.png"
+   },
+   "artifact_revision": "13a966cba3b88b7f"
+  },
+  {
+   "display_order": 142,
+   "case_label": "Case 142",
+   "panels": {
+    "local": "case_142_local.png",
+    "context": "case_142_context.png"
+   },
+   "artifact_revision": "0953ad729f368016"
+  },
+  {
+   "display_order": 143,
+   "case_label": "Case 143",
+   "panels": {
+    "local": "case_143_local.png",
+    "context": "case_143_context.png"
+   },
+   "artifact_revision": "83321b57d630dbb2"
+  },
+  {
+   "display_order": 144,
+   "case_label": "Case 144",
+   "panels": {
+    "local": "case_144_local.png",
+    "context": "case_144_context.png"
+   },
+   "artifact_revision": "99c431ad9bcdaa79"
+  },
+  {
+   "display_order": 145,
+   "case_label": "Case 145",
+   "panels": {
+    "local": "case_145_local.png",
+    "context": "case_145_context.png"
+   },
+   "artifact_revision": "0919f582aa49c3e7"
+  },
+  {
+   "display_order": 146,
+   "case_label": "Case 146",
+   "panels": {
+    "local": "case_146_local.png",
+    "context": "case_146_context.png"
+   },
+   "artifact_revision": "139e5269d12c0477"
+  },
+  {
+   "display_order": 147,
+   "case_label": "Case 147",
+   "panels": {
+    "local": "case_147_local.png",
+    "context": "case_147_context.png"
+   },
+   "artifact_revision": "32248379b94a9193"
+  },
+  {
+   "display_order": 148,
+   "case_label": "Case 148",
+   "panels": {
+    "local": "case_148_local.png",
+    "context": "case_148_context.png"
+   },
+   "artifact_revision": "a8e48de6e02d1a03"
+  },
+  {
+   "display_order": 149,
+   "case_label": "Case 149",
+   "panels": {
+    "local": "case_149_local.png",
+    "context": "case_149_context.png"
+   },
+   "artifact_revision": "441120f39ebcdfd2"
+  },
+  {
+   "display_order": 150,
+   "case_label": "Case 150",
+   "panels": {
+    "local": "case_150_local.png",
+    "context": "case_150_context.png"
+   },
+   "artifact_revision": "a374440d37eaff48"
+  },
+  {
+   "display_order": 151,
+   "case_label": "Case 151",
+   "panels": {
+    "local": "case_151_local.png",
+    "context": "case_151_context.png"
+   },
+   "artifact_revision": "dde5131915cef9f4"
+  },
+  {
+   "display_order": 152,
+   "case_label": "Case 152",
+   "panels": {
+    "local": "case_152_local.png",
+    "context": "case_152_context.png"
+   },
+   "artifact_revision": "52e7017b3570a3c1"
+  },
+  {
+   "display_order": 153,
+   "case_label": "Case 153",
+   "panels": {
+    "local": "case_153_local.png",
+    "context": "case_153_context.png"
+   },
+   "artifact_revision": "b4fbd37e5853dd01"
+  },
+  {
+   "display_order": 154,
+   "case_label": "Case 154",
+   "panels": {
+    "local": "case_154_local.png",
+    "context": "case_154_context.png"
+   },
+   "artifact_revision": "38fdedde6533f16e"
+  },
+  {
+   "display_order": 155,
+   "case_label": "Case 155",
+   "panels": {
+    "local": "case_155_local.png",
+    "context": "case_155_context.png"
+   },
+   "artifact_revision": "356b5adcffefdd54"
+  },
+  {
+   "display_order": 156,
+   "case_label": "Case 156",
+   "panels": {
+    "local": "case_156_local.png",
+    "context": "case_156_context.png"
+   },
+   "artifact_revision": "df555a45dcf541ca"
+  },
+  {
+   "display_order": 157,
+   "case_label": "Case 157",
+   "panels": {
+    "local": "case_157_local.png",
+    "context": "case_157_context.png"
+   },
+   "artifact_revision": "4a3382ba1bf0c5d6"
+  },
+  {
+   "display_order": 158,
+   "case_label": "Case 158",
+   "panels": {
+    "local": "case_158_local.png",
+    "context": "case_158_context.png"
+   },
+   "artifact_revision": "5d8400513f5f8893"
+  },
+  {
+   "display_order": 159,
+   "case_label": "Case 159",
+   "panels": {
+    "local": "case_159_local.png",
+    "context": "case_159_context.png"
+   },
+   "artifact_revision": "d7fb0a92a45422fb"
+  },
+  {
+   "display_order": 160,
+   "case_label": "Case 160",
+   "panels": {
+    "local": "case_160_local.png",
+    "context": "case_160_context.png"
+   },
+   "artifact_revision": "03926f1c92a81f8c"
+  },
+  {
+   "display_order": 161,
+   "case_label": "Case 161",
+   "panels": {
+    "local": "case_161_local.png",
+    "context": "case_161_context.png"
+   },
+   "artifact_revision": "443ddce6d447a889"
+  },
+  {
+   "display_order": 162,
+   "case_label": "Case 162",
+   "panels": {
+    "local": "case_162_local.png",
+    "context": "case_162_context.png"
+   },
+   "artifact_revision": "a03a393ae5533f52"
+  },
+  {
+   "display_order": 163,
+   "case_label": "Case 163",
+   "panels": {
+    "local": "case_163_local.png",
+    "context": "case_163_context.png"
+   },
+   "artifact_revision": "49e06d6e96c4358c"
+  },
+  {
+   "display_order": 164,
+   "case_label": "Case 164",
+   "panels": {
+    "local": "case_164_local.png",
+    "context": "case_164_context.png"
+   },
+   "artifact_revision": "cab4c73455242539"
+  },
+  {
+   "display_order": 165,
+   "case_label": "Case 165",
+   "panels": {
+    "local": "case_165_local.png",
+    "context": "case_165_context.png"
+   },
+   "artifact_revision": "3e9197732e0ee670"
+  },
+  {
+   "display_order": 166,
+   "case_label": "Case 166",
+   "panels": {
+    "local": "case_166_local.png",
+    "context": "case_166_context.png"
+   },
+   "artifact_revision": "2a963eafd9a2031d"
+  },
+  {
+   "display_order": 167,
+   "case_label": "Case 167",
+   "panels": {
+    "local": "case_167_local.png",
+    "context": "case_167_context.png"
+   },
+   "artifact_revision": "0267054b8b89396f"
+  },
+  {
+   "display_order": 168,
+   "case_label": "Case 168",
+   "panels": {
+    "local": "case_168_local.png",
+    "context": "case_168_context.png"
+   },
+   "artifact_revision": "530b77bb94e73a94"
+  },
+  {
+   "display_order": 169,
+   "case_label": "Case 169",
+   "panels": {
+    "local": "case_169_local.png",
+    "context": "case_169_context.png"
+   },
+   "artifact_revision": "4b101d83774a7317"
+  },
+  {
+   "display_order": 170,
+   "case_label": "Case 170",
+   "panels": {
+    "local": "case_170_local.png",
+    "context": "case_170_context.png"
+   },
+   "artifact_revision": "19640f21108f92f7"
+  },
+  {
+   "display_order": 171,
+   "case_label": "Case 171",
+   "panels": {
+    "local": "case_171_local.png",
+    "context": "case_171_context.png"
+   },
+   "artifact_revision": "9462a9cbed0c7838"
+  },
+  {
+   "display_order": 172,
+   "case_label": "Case 172",
+   "panels": {
+    "local": "case_172_local.png",
+    "context": "case_172_context.png"
+   },
+   "artifact_revision": "34b1ad00da086ea4"
+  },
+  {
+   "display_order": 173,
+   "case_label": "Case 173",
+   "panels": {
+    "local": "case_173_local.png",
+    "context": "case_173_context.png"
+   },
+   "artifact_revision": "65800c57a0676bd1"
+  },
+  {
+   "display_order": 174,
+   "case_label": "Case 174",
+   "panels": {
+    "local": "case_174_local.png",
+    "context": "case_174_context.png"
+   },
+   "artifact_revision": "e64133211b42d7b2"
+  },
+  {
+   "display_order": 175,
+   "case_label": "Case 175",
+   "panels": {
+    "local": "case_175_local.png",
+    "context": "case_175_context.png"
+   },
+   "artifact_revision": "1aa77cddadb74e25"
+  },
+  {
+   "display_order": 176,
+   "case_label": "Case 176",
+   "panels": {
+    "local": "case_176_local.png",
+    "context": "case_176_context.png"
+   },
+   "artifact_revision": "61cb3bede9413a1d"
+  },
+  {
+   "display_order": 177,
+   "case_label": "Case 177",
+   "panels": {
+    "local": "case_177_local.png",
+    "context": "case_177_context.png"
+   },
+   "artifact_revision": "d01067964ac7e25b"
+  },
+  {
+   "display_order": 178,
+   "case_label": "Case 178",
+   "panels": {
+    "local": "case_178_local.png",
+    "context": "case_178_context.png"
+   },
+   "artifact_revision": "20f98879d43da574"
+  },
+  {
+   "display_order": 179,
+   "case_label": "Case 179",
+   "panels": {
+    "local": "case_179_local.png",
+    "context": "case_179_context.png"
+   },
+   "artifact_revision": "3c40860680a21a66"
+  },
+  {
+   "display_order": 180,
+   "case_label": "Case 180",
+   "panels": {
+    "local": "case_180_local.png",
+    "context": "case_180_context.png"
+   },
+   "artifact_revision": "e1b18b0ccf02286a"
+  },
+  {
+   "display_order": 181,
+   "case_label": "Case 181",
+   "panels": {
+    "local": "case_181_local.png",
+    "context": "case_181_context.png"
+   },
+   "artifact_revision": "b7f41faf9d9d77cc"
+  },
+  {
+   "display_order": 182,
+   "case_label": "Case 182",
+   "panels": {
+    "local": "case_182_local.png",
+    "context": "case_182_context.png"
+   },
+   "artifact_revision": "c9425aff3bae4219"
+  },
+  {
+   "display_order": 183,
+   "case_label": "Case 183",
+   "panels": {
+    "local": "case_183_local.png",
+    "context": "case_183_context.png"
+   },
+   "artifact_revision": "dd77277537d984c6"
+  },
+  {
+   "display_order": 184,
+   "case_label": "Case 184",
+   "panels": {
+    "local": "case_184_local.png",
+    "context": "case_184_context.png"
+   },
+   "artifact_revision": "277cc071289f2b5e"
+  },
+  {
+   "display_order": 185,
+   "case_label": "Case 185",
+   "panels": {
+    "local": "case_185_local.png",
+    "context": "case_185_context.png"
+   },
+   "artifact_revision": "5cdfeb37dfe3b969"
+  },
+  {
+   "display_order": 186,
+   "case_label": "Case 186",
+   "panels": {
+    "local": "case_186_local.png",
+    "context": "case_186_context.png"
+   },
+   "artifact_revision": "172f974060757b4c"
+  },
+  {
+   "display_order": 187,
+   "case_label": "Case 187",
+   "panels": {
+    "local": "case_187_local.png",
+    "context": "case_187_context.png"
+   },
+   "artifact_revision": "c865b43a240a461e"
+  },
+  {
+   "display_order": 188,
+   "case_label": "Case 188",
+   "panels": {
+    "local": "case_188_local.png",
+    "context": "case_188_context.png"
+   },
+   "artifact_revision": "1097b4a80b21b362"
+  }
+ ]
+}

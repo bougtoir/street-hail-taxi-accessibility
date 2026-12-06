@@ -1,0 +1,21 @@
+{
+ "source": "export",
+ "excluded_paths": [
+  "data/raw/zenodo_review",
+  "data/raw/journal",
+  "data/raw/anon_github",
+  "data/raw/github_privacy",
+  "data/raw/crossref_jtg",
+  "data/raw/human_audit",
+  "jtg/JTG_TASK_PROMPT.txt",
+  "jtg/JTG_WORKNOTES.md",
+  "analysis/review_access.json"
+ ],
+ "jtg/build/JTG_MANUSCRIPT_PLAIN.txt": true,
+ "jtg/build/manuscript_value_trace.json": true,
+ "jtg/build/final/JTG_FINAL_MANUSCRIPT_PLAIN.txt": true,
+ "figures_sha256_equal": true,
+ "registry_sha256_equal": true,
+ "raw_data_present_in_public_state": false,
+ "verdict": "PASS"
+}

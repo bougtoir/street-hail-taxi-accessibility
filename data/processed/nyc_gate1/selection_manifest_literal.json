@@ -1,0 +1,40 @@
+{
+ "stage": "B selection (outcome-blind)",
+ "created_utc": "2026-12-05T00:32:56+00:00",
+ "seed": 42,
+ "n_origins": 2000,
+ "n_perm": 0,
+ "radii": [
+  100,
+  200,
+  300,
+  500
+ ],
+ "periods": [
+  "weekday_08",
+  "weekday_13",
+  "weekday_17",
+  "weekday_21",
+  "weekday_23",
+  "weekend_08",
+  "weekend_13",
+  "weekend_17",
+  "weekend_21",
+  "weekend_23"
+ ],
+ "walk_cutoff_m": 500,
+ "walk_densify_m": 0.0,
+ "n_walk_nodes": 7241,
+ "candidate_ever_eligible_share": 0.21770334928229665,
+ "snap_m": 25.0,
+ "n_candidates": 5852,
+ "max_candidates_per_origin": 77,
+ "origin_in_own_set_share": 0.2305,
+ "sha256": {
+  "segments_nyc.parquet": "190a661ed9a9896c68d5a5a79077cd2d87750a65313f30b2ce946b4c8e604282",
+  "reach_nyc_literal.json": "2db9567d93b0abe0c17495f2e3adb6a3cc3e42b0b7708f1d0479692987bd4973",
+  "selections_nyc_literal.parquet": "d2474ab046f4be83c39c86ae03317cab23365d78eebea8ee330229abd1e2dc3d",
+  "transfer_nyc_literal.parquet": "eb1dbcee3f2f7848200c81632fbfb6f7a3307eadf4b22719778e21da764f591c",
+  "origin_eid_literal.npy": "78afe11d6e9ecc9df10e42aa0c0a1476d8e6149d2fd6619b65462b59a928c216"
+ }
+}

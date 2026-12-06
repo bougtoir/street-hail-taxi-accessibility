@@ -1,0 +1,9 @@
+{
+ "openshaw1984": "Openshaw S. The modifiable areal unit problem. Concepts and Techniques in Modern Geography No. 38. Norwich: Geo Books; 1984.",
+ "osm": "OpenStreetMap contributors. OpenStreetMap [data set; Open Database License]. Available from: https://www.openstreetmap.org (snapshots retrieved via the Overpass API and OSMnx).",
+ "monitor": "Tokyo Taxi Center. Taxi user monitor survey: FY2023 tabulation report. Tokyo: Tokyo Taxi Center; 2024. Available from: https://www.tokyo-tc.or.jp/center/uploads/monitor_2024.pdf",
+ "nlni": "Ministry of Land, Infrastructure, Transport and Tourism, Japan. National Land Numerical Information: railway data (N02), FY2023 [data set]. Available from: https://nlftp.mlit.go.jp/ksj/",
+ "tlc": "New York City Taxi and Limousine Commission. TLC trip record data: yellow taxi trip records, April and June 2016 [data set]. Available from: https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+ "sgtaxi": "Land Transport Authority, Singapore. Taxi availability [real-time application programming interface, data.gov.sg; Singapore Open Data Licence]. Available from: https://api.data.gov.sg/v1/transport/taxi-availability",
+ "lta": "Land Transport Authority, Singapore. Getting a ride: taxis and private hire cars. Available from: https://www.lta.gov.sg/content/ltagov/en/getting_around/taxis_and_private_hire_cars/getting_a_ride.html"
+}

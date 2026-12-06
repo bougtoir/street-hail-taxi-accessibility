@@ -1,0 +1,42 @@
+{
+ "rater": "one human rater (the author), blinded to earlier labels, automated flags, sampling strata and outcomes",
+ "n": 188,
+ "human_invalid": 29,
+ "human_valid": 159,
+ "human_uncertain": 0,
+ "devin_invalid": 122,
+ "agree_k": 89,
+ "agree_n": 188,
+ "agree": 0.4734042553191489,
+ "kappa": 0.1266891891891892,
+ "kappa_ci": [
+  0.05508320214285638,
+  0.198295176235522
+ ],
+ "n_disagree": 99,
+ "disagree_earlier_stricter": 96,
+ "disagree_human_stricter": 3,
+ "disagree_definition": 35,
+ "disagree_crossing": 56,
+ "disagree_other": 8,
+ "repaired_rejects_human_invalid": {
+  "k": 28,
+  "n": 29
+ },
+ "repaired_rejects_human_valid": {
+  "k": 120,
+  "n": 159
+ },
+ "flagged_selected_human_invalid": {
+  "k": 8,
+  "n": 50
+ },
+ "unflagged_selected_human_invalid": {
+  "k": 0,
+  "n": 25
+ },
+ "estimated_invalid_selected_human": 0.023112738088428755,
+ "estimated_invalid_selected_devin": 0.266896413658983,
+ "median_seconds_final": 4.2,
+ "responses_sha256": "5de2f95c87058edead386284790004159f3a4c1b90a9c07825149a2bd3f8cbfa"
+}
